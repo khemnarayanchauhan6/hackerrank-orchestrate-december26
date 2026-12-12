@@ -1,0 +1,20 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "C:\Users\khemn\.gemini\antigravity\brain\988639ed-102c-4ab5-bce2-7dbc291c19a5\scratch\check_samples.py", line 9, in <module>
+    agent = MarketingBudgetAgent(cfg)
+  File "d:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\code\agent\agent.py", line 35, in __init__
+    self.repo = DatasetRepository(self.config)
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\code\agent\data_loader.py", line 173, in __init__
+    self._load_all()
+    ~~~~~~~~~~~~~~^^
+  File "d:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\code\agent\data_loader.py", line 258, in _load_all
+    ad = AdRecord(**row)
+  File "C:\Users\khemn\AppData\Roaming\Python\Python314\site-packages\pydantic\main.py", line 263, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for AdRecord
+ad_copy
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type

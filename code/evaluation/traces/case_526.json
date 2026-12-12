@@ -1,0 +1,202 @@
+{
+  "trace": {
+    "case_id": "case_526",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_526"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_526"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_526",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_526"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_526",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 834
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "spend_usd": 960.41,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_526",
+        "detail": "Objective=cost_per_outcome, budget=$130.0, cutoff=2026-10-15, secondary=seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_990",
+        "detail": "Scope Colorado (Facebook), eligible=1, max_spend_usd=65.0."
+      },
+      {
+        "source_id": "scope_991",
+        "detail": "Scope Texas (Facebook), eligible=1, max_spend_usd=35.0."
+      },
+      {
+        "source_id": "ad-limit_407",
+        "detail": "Active limit for ad_97 in scope_990: $65.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "ad-limit_406",
+        "detail": "Active limit for ad_98 in scope_990: $65.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "delivery_1821",
+        "detail": "ad_98 in scope_990 on 2026-09-17: spend=$903.87, impressions=65138, clicks=2708."
+      },
+      {
+        "source_id": "outcome-report_3826",
+        "detail": "Qualifying outcome count=88 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1890",
+        "detail": "seven_day_uninstall_rate=7.91% (66/834, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1822",
+        "detail": "ad_97 in scope_990 on 2026-09-17: spend=$903.87, impressions=63170, clicks=2361."
+      },
+      {
+        "source_id": "outcome-report_3828",
+        "detail": "Qualifying outcome count=154 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1891",
+        "detail": "seven_day_uninstall_rate=5.88% (33/561, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1823",
+        "detail": "ad_98 in scope_991 on 2026-09-17: spend=$960.41, impressions=63847, clicks=1730."
+      },
+      {
+        "source_id": "outcome-report_3830",
+        "detail": "Qualifying outcome count=55 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1892",
+        "detail": "seven_day_uninstall_rate=6.25% (22/352, status=confirmed)."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Ad catalog record for ad_98 (PUMA, source=campaign, CTA=Install Now): \"Shopping PUMA on your phone? Open the app to browse what’s available and place y\""
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Ad catalog record for ad_97 (PUMA, source=campaign, CTA=Install Now): \"Looking for early-access drops? Check what’s available in the PUMA app before pl\""
+      }
+    ],
+    "rationale": "Allocated $100.0 to ad_97 in scope_990 ($65.0), ad_98 in scope_991 ($35.0) based on settled cost_per_outcome and passing seven_day_uninstall_rate (<= 10.0%) as of 2026-10-15; left $30 unallocated."
+  }
+}

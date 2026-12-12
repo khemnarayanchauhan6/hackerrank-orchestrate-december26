@@ -1,0 +1,150 @@
+{
+  "trace": {
+    "case_id": "case_254",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_254"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_254"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_254",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_254"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_254",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_454"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 80.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_454"
+        },
+        "spend_usd": 81.74,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 55
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_454"
+        },
+        "spend_usd": 81.74,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 74
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_254",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-05-05, secondary=featured_bar_substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_454",
+        "detail": "Scope Northeast (Instagram), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_97",
+        "detail": "Active limit for ad_128 in scope_454: $80.0 (Current approved ceiling for this delivery line.)."
+      },
+      {
+        "source_id": "delivery_1005",
+        "detail": "ad_127 in scope_454 on 2026-04-24: spend=$81.74, impressions=4844, clicks=142."
+      },
+      {
+        "source_id": "outcome-report_2070",
+        "detail": "Qualifying outcome count=None (status=pending)."
+      },
+      {
+        "source_id": "secondary-report_1074",
+        "detail": "featured_bar_substitution_rate=7.27% (4/55, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1006",
+        "detail": "ad_128 in scope_454 on 2026-04-24: spend=$81.74, impressions=5237, clicks=147."
+      },
+      {
+        "source_id": "outcome-report_2069",
+        "detail": "Qualifying outcome count=13 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1075",
+        "detail": "featured_bar_substitution_rate=8.11% (6/74, status=confirmed)."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Ad catalog record for ad_127 (Hershey’s, source=campaign, CTA=Shop Now): \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availa\""
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Ad catalog record for ad_128 (Hershey’s, source=campaign, CTA=Shop Now): \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato\""
+      }
+    ],
+    "rationale": "Allocated $80.0 to ad_128 in scope_454 ($80.0) based on settled cost_per_outcome and passing featured_bar_substitution_rate (<= 10.0%) as of 2026-05-05; left $80 unallocated."
+  }
+}

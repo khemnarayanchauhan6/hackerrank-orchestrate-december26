@@ -1,0 +1,170 @@
+{
+  "trace": {
+    "case_id": "case_413",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_413"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_413"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_413",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_413"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_413",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 333
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_413",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-05-09, secondary=featured_bar_substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1284",
+        "detail": "Scope Northeast (Facebook), eligible=1, max_spend_usd=160.0."
+      },
+      {
+        "source_id": "scope_1283",
+        "detail": "Scope Northeast (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_1285",
+        "detail": "Scope Midwest (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_2241",
+        "detail": "ad_127 in scope_1284 on 2026-04-28: spend=$923.49, impressions=74835, clicks=1431."
+      },
+      {
+        "source_id": "outcome-report_4709",
+        "detail": "Qualifying outcome count=198 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2269",
+        "detail": "featured_bar_substitution_rate=8.11% (27/333, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2242",
+        "detail": "ad_128 in scope_1284 on 2026-04-28: spend=$923.49, impressions=82692, clicks=1664."
+      },
+      {
+        "source_id": "outcome-report_4711",
+        "detail": "Qualifying outcome count=162 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2270",
+        "detail": "featured_bar_substitution_rate=7.81% (35/448, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2244",
+        "detail": "ad_127 in scope_1283 on 2026-04-07: spend=$872.28, impressions=70308, clicks=1332."
+      },
+      {
+        "source_id": "delivery_2243",
+        "detail": "ad_128 in scope_1285 on 2026-03-31: spend=$1087.65, impressions=105078, clicks=3277."
+      },
+      {
+        "source_id": "outcome-report_4713",
+        "detail": "Qualifying outcome count=288 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2271",
+        "detail": "featured_bar_substitution_rate=7.69% (63/819, status=confirmed)."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Ad catalog record for ad_127 (Hershey’s, source=campaign, CTA=Shop Now): \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availa\""
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Ad catalog record for ad_128 (Hershey’s, source=campaign, CTA=Shop Now): \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato\""
+      }
+    ],
+    "rationale": "Allocated $160.0 to ad_127 in scope_1284 ($160.0) based on settled cost_per_outcome and passing featured_bar_substitution_rate (<= 10.0%) as of 2026-05-09; left $0 unallocated."
+  }
+}

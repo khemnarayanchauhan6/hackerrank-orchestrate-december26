@@ -1,0 +1,202 @@
+{
+  "trace": {
+    "case_id": "case_213",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_213"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_213"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_213",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_213"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_213",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "spend_usd": 209.01,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 309
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "spend_usd": 209.01,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 171
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_213",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-04-10, secondary=two_channel_publication_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_774",
+        "detail": "Scope US Eastern (Fanout), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_775",
+        "detail": "Scope US Eastern (Fanout), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_776",
+        "detail": "Scope US Pacific (Fanout), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1499",
+        "detail": "ad_58 in scope_774 on 2026-03-27: spend=$209.01, impressions=21020, clicks=756."
+      },
+      {
+        "source_id": "outcome-report_3154",
+        "detail": "Qualifying outcome count=57 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1568",
+        "detail": "two_channel_publication_failure_rate=9.71% (30/309, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1500",
+        "detail": "ad_61 in scope_774 on 2026-03-27: spend=$209.01, impressions=22171, clicks=816."
+      },
+      {
+        "source_id": "outcome-report_3156",
+        "detail": "Qualifying outcome count=33 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1569",
+        "detail": "two_channel_publication_failure_rate=10.53% (18/171, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1501",
+        "detail": "ad_58 in scope_775 on 2026-03-27: spend=$209.01, impressions=25938, clicks=882."
+      },
+      {
+        "source_id": "outcome-report_3158",
+        "detail": "Qualifying outcome count=30 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1570",
+        "detail": "two_channel_publication_failure_rate=9.38% (18/192, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1502",
+        "detail": "ad_61 in scope_775 on 2026-03-27: spend=$209.01, impressions=17231, clicks=777."
+      },
+      {
+        "source_id": "outcome-report_3160",
+        "detail": "Qualifying outcome count=69 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1571",
+        "detail": "two_channel_publication_failure_rate=9.88% (24/243, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1503",
+        "detail": "ad_58 in scope_776 on 2026-03-27: spend=$557.37, impressions=45029, clicks=1261."
+      },
+      {
+        "source_id": "outcome-report_3162",
+        "detail": "Qualifying outcome count=66 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1572",
+        "detail": "two_channel_publication_failure_rate=8.93% (30/336, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1504",
+        "detail": "ad_61 in scope_776 on 2026-03-27: spend=$394.8, impressions=30601, clicks=1540."
+      },
+      {
+        "source_id": "outcome-report_3164",
+        "detail": "Qualifying outcome count=93 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1573",
+        "detail": "two_channel_publication_failure_rate=9.49% (45/474, status=confirmed)."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Ad catalog record for ad_58 (Fanout, source=campaign, CTA=Schedule a test post): \"Schedule a test post\nOpen on the calendar\""
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Ad catalog record for ad_61 (Fanout, source=campaign, CTA=Schedule a test post): \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\""
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_58 in scope_774 ($135.0) based on settled cost_per_outcome and passing two_channel_publication_failure_rate (<= 12.0%) as of 2026-04-10; left $0 unallocated."
+  }
+}

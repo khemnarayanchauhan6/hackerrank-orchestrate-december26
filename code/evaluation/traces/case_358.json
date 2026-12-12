@@ -1,0 +1,158 @@
+{
+  "trace": {
+    "case_id": "case_358",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_358"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_358"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_358",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_358"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_358",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496.0,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 78.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": false,
+          "numerator": 68,
+          "denominator": 87
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496.0,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 84.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true,
+          "numerator": 76,
+          "denominator": 90
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_358",
+        "detail": "Objective=cost_per_outcome, budget=$130.0, cutoff=2026-11-13, secondary=correct_practice_org_share_of_workflow_starts >= 82.0%."
+      },
+      {
+        "source_id": "scope_509",
+        "detail": "Scope Northeast (YouTube), eligible=1, max_spend_usd=130.0."
+      },
+      {
+        "source_id": "scope_510",
+        "detail": "Scope Warsaw (YouTube), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1089",
+        "detail": "ad_139 in scope_509 on 2026-10-29: spend=$496.0, impressions=55073, clicks=1754."
+      },
+      {
+        "source_id": "outcome-report_2263",
+        "detail": "Qualifying outcome count=120 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2520",
+        "detail": "correct_practice_org_share_of_workflow_starts=78.16% (68/87, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1090",
+        "detail": "ad_140 in scope_509 on 2026-10-29: spend=$496.0, impressions=34139, clicks=893."
+      },
+      {
+        "source_id": "outcome-report_2265",
+        "detail": "Qualifying outcome count=90 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2521",
+        "detail": "correct_practice_org_share_of_workflow_starts=84.44% (76/90, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1091",
+        "detail": "ad_139 in scope_510 on 2026-10-29: spend=$496.0, impressions=58392, clicks=2035."
+      },
+      {
+        "source_id": "outcome-report_2268",
+        "detail": "Qualifying outcome count=145 (status=confirmed)."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad catalog record for ad_139 (GitHub, source=campaign, CTA=Download): \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps\""
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad catalog record for ad_140 (GitHub, source=campaign, CTA=Download): \"Install the GitHub Copilot app, open the assigned workflow in your practice orga\""
+      }
+    ],
+    "rationale": "Allocated $130.0 to ad_140 in scope_509 ($130.0) based on settled cost_per_outcome and passing correct_practice_org_share_of_workflow_starts (>= 82.0%) as of 2026-11-13; left $0 unallocated."
+  }
+}

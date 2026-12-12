@@ -1,0 +1,7 @@
+Duration: 20s
+Command exited with code 0.
+
+Command output:
+Failures: []
+Sample exact allocation match: 37/37
+Sample exact unallocated match: 37/37

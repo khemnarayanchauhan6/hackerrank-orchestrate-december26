@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_85",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_85"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_85"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_85",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_85"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_85",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "spend_usd": 476.84,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 665
+        }
+      },
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "spend_usd": 476.84,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 791
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_85",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the PUMA control in Colorado. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-10-02."
+        ],
+        "finding": "arm_01 (ad_97, deliveries=delivery_654): $476.84 spend, 84 outcomes ($5.68/outcome), secondary 9.47% (63/665, pass); arm_02 (ad_174, deliveries=delivery_655): $476.84 spend, 147 outcomes ($3.24/outcome), secondary pending",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_97",
+          "ad_97 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and seven_day_uninstall_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_85",
+        "detail": "Objective=cost_per_outcome, budget=$130.0, cutoff=2026-10-17, secondary=seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_213",
+        "detail": "Scope Colorado (Instagram), eligible=1, max_spend_usd=130.0."
+      },
+      {
+        "source_id": "scope_214",
+        "detail": "Scope Texas (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_654",
+        "detail": "ad_97 in scope_213 on 2026-10-02: spend=$476.84, impressions=36804, clicks=2520."
+      },
+      {
+        "source_id": "outcome-report_1364",
+        "detail": "Qualifying outcome count=84 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_748",
+        "detail": "seven_day_uninstall_rate=9.47% (63/665, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_655",
+        "detail": "ad_174 in scope_213 on 2026-10-02: spend=$476.84, impressions=36804, clicks=2912."
+      },
+      {
+        "source_id": "outcome-report_1366",
+        "detail": "Qualifying outcome count=147 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_749",
+        "detail": "seven_day_uninstall_rate=None% (None/791, status=pending)."
+      },
+      {
+        "source_id": "delivery_656",
+        "detail": "ad_98 in scope_214 on 2026-10-02: spend=$405.37, impressions=32284, clicks=2520."
+      },
+      {
+        "source_id": "outcome-report_1368",
+        "detail": "Qualifying outcome count=182 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_751",
+        "detail": "seven_day_uninstall_rate=8.85% (70/791, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_85",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Ad catalog record for ad_97 (PUMA, source=campaign, CTA=Install Now): \"Looking for early-access drops? Check what’s available in the PUMA app before pl\""
+      },
+      {
+        "source_id": "ad_174",
+        "detail": "Ad catalog record for ad_174 (PUMA, source=campaign, CTA=Install Now): \"Check the PUMA app for products you can order during the drop.\nLooking for early\""
+      }
+    ],
+    "rationale": "Allocated $130.0 to ad_97 in scope_213 ($130.0) based on settled cost_per_outcome and passing seven_day_uninstall_rate (<= 10.0%) as of 2026-10-17; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

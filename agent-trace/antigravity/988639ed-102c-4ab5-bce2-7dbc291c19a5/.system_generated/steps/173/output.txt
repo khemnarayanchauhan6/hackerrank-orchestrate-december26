@@ -1,0 +1,17 @@
+Duration: 1m11s
+Command exited with code 0.
+
+Command output:
+Dataset loaded: 500 scored requests, 37 sample requests, 30 campaign briefs.
+Provider mode: local-deterministic-fallback (model=local-deterministic-fallback)
+
+=== Execution Summary ===
+Processed requests : 500
+Failed requests    : 0
+Output CSV         : D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\output.csv
+Evaluation         : 500/500 passed, 0 failed
+Evaluation MD      : D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\code\evaluation\evaluation.md
+Evaluation JSON    : D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\code\evaluation\evaluation_report.json
+Usage Report MD    : D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\code\evaluation\usage_report.md
+Model usage        : calls=500, total_tokens=0, est_cost=$0.000000
+Elapsed time       : 68.08s

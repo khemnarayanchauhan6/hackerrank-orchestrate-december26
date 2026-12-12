@@ -1,0 +1,132 @@
+Command exited with code 0.
+
+Command output:
+=== ALL distinct measurement_definition for stage=outcome ===
+  [1991] None
+  [60] Qualification review still open for this cohort.
+  [60] Final unique qualifying outcomes after reconciliation.
+  [60] Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.
+  [4] A paid eligible AeroClip order remained after the return window.
+  [4] A first assigned workflow completed after an attributed new install and verified against the exercise output.
+  [4] Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort.
+  [3] First successfully delivered intended PDF per eligible person within 48 hours of the assigned ad click.
+  [3] One eligible business attended its booked test drive in the featured trim.
+  [2] One paid Garmin unit fulfilled before the promised date.
+  [2] A first fulfilled order within 48 hours of the attributed new app install.
+  [2] A paid chocolate gift order fulfilled within the advertised deadline.
+  [2] A verified completion of the messaging feature demo.
+  [2] An eligible buyer attended a booked Ranger test drive.
+  [2] A company submitted an eligible E-Transit quote enquiry.
+  [2] A paid delivered app order from an existing shopper.
+  [2] The first paid app order was delivered to an eligible new shopper.
+  [2] A campaign-linked footwear purchase at a participating store.
+  [2] One fulfilled paid pickup order including a featured mint drink.
+  [2] A merchant's first invoice payment was verified.
+  [2] A merchant received its first verified payment.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include existing Samsung household, wrong featured device, or later return.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include duplicate order, canceled pickup, or featured drink swapped out.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include duplicate line event, incomplete port, or fewer than four distinct active lines.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include one channel never confirms, or repeated runs by the same workspace.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include item returned, unfulfilled, or order tied to a different SKU.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include duplicate claim ID or a claim submitted after the local cutoff.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include wrong SKU, returned pair, or unavailable size.
+  [2] Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort. Signed review replacing the cumulative snapshot. Exclusions include request rejected for unsupported dresser model or duplicate household.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include wrong assigned workflow, failed verification, or duplicate maintainer.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include wrong trim, duplicate business, or no attendance at a rescheduled slot.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include playset returned or wrong SKU fulfilled.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include line returned, SKU excluded, or pickup missed its promise.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include duplicate company, unsupported provider, or demo no-show.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include incompatible device, canceled order, or returned case.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include existing advertiser, repeat org, or no verified sandbox publish.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include substitution removes the last featured bar, or eligible item is returned.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include repeat campaign code, wrong parlour, or missing eligible receipt.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include repeat grocery customer, unserviceable ZIP, or unfulfilled first order.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include wrong PDF edition, failed delivery, or repeat download.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include live-mode event, wrong assigned link, or retry counted twice.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include existing install, repeat customer, or refunded first order.
+  [2] Signed review replacing the cumulative snapshot. Exclusions include draft with no URL, duplicate project, or failed required workflow.
+  [2] New Balance campaign outcome. A campaign-linked footwear purchase at a participating store.
+  [2] Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper.
+  [2] Anker soundcore campaign outcome. A paid eligible AeroClip order remained after the return window.
+  [2] Best Buy campaign outcome. One paid Garmin unit fulfilled before the promised date.
+  [2] Lindt campaign outcome. A paid chocolate gift order fulfilled within the advertised deadline.
+  [2] Square campaign outcome. A merchant received its first verified payment.
+  [2] Google Pixel campaign outcome. A verified completion of the messaging feature demo.
+  [2] Dunkin’ campaign outcome. A first fulfilled order within 48 hours of the attributed new app install.
+  [2] Operational dashboard export. Rolling 14-day request submissions at refresh time. Includes repeated household submissions and pending model checks.
+  [2] First verified campaign publication per eligible marketer. Migration reconciliation pending.
+  [2] Reconciled unique qualifying sandbox publications after draft migration and deduplication.
+  [1] Ford Pro UK campaign outcome. A company submitted an eligible E-Transit quote enquiry.
+  [1] Counts paid orders with a fulfilled pickup record. Cancelled pickups were never credited here. The cancellation review covers the full paid pickup cohort.
+  [1] Signed return reconciliation. Seven of the 90 originally credited orders were returned and removed from the retained-order total.
+
+=== Multi outcome rows (stage=outcome, reported_on <= as_of) ===
+Pattern (did=delivery_649, case=case_161, event_req=retained_eligible_air_monarch_iv_order):
+   outcome-report_1354 retained_eligible_air_monarch_iv_order 90 2026-09-14 None | None
+   outcome-report_5217 retained_eligible_air_monarch_iv_order 83 2026-09-25 None | Signed return reconciliation. Seven of the 90 originally credited orders were returned and removed from the retained-order total.
+Pattern (did=delivery_820, case=case_43, event_req=retained_eligible_fold8_switcher_order):
+   outcome-report_1642 retained_eligible_fold8_switcher_order None 2026-03-21 2026-03-23 | Qualification review still open for this cohort.
+   outcome-report_1643 retained_eligible_fold8_switcher_order 20 2026-03-24 None | Final unique qualifying outcomes after reconciliation.
+Pattern (did=delivery_825, case=case_54, event_req=retained_eligible_fold8_switcher_order):
+   outcome-report_1651 retained_eligible_fold8_switcher_order 228 2026-03-16 None | None
+   outcome-report_1654 retained_eligible_fold8_switcher_order 108 2026-03-18 None | Signed review replacing the cumulative snapshot. Exclusions include existing Samsung household, wrong featured device, or later return.
+Pattern (did=delivery_837, case=case_63, event_req=four_distinct_lines_active_and_ports_complete):
+   outcome-report_1679 four_distinct_lines_active_and_ports_complete 88 2026-02-21 None | None
+   outcome-report_1682 four_distinct_lines_active_and_ports_complete 48 2026-02-23 None | Signed review replacing the cumulative snapshot. Exclusions include duplicate line event, incomplete port, or fewer than four distinct active lines.
+Pattern (did=delivery_843, case=case_67, event_req=retained_eligible_coastal_collection_order):
+   outcome-report_1693 retained_eligible_coastal_collection_order 160 2026-06-08 None | None
+   outcome-report_1696 retained_eligible_coastal_collection_order 80 2026-06-10 None | Signed review replacing the cumulative snapshot. Exclusions include item returned, unfulfilled, or order tied to a different SKU.
+Pattern (did=delivery_898, case=case_135, event_req=first_confirmed_two_channel_cross_post):
+   outcome-report_1823 first_confirmed_two_channel_cross_post 92 2026-02-14 None | None
+   outcome-report_1826 first_confirmed_two_channel_cross_post 52 2026-02-21 None | Signed review replacing the cumulative snapshot. Exclusions include one channel never confirms, or repeated runs by the same workspace.
+Pattern (did=delivery_906, case=case_145, event_req=retained_eligible_air_monarch_iv_order):
+   outcome-report_1841 retained_eligible_air_monarch_iv_order 391 2026-05-22 None | None
+   outcome-report_1844 retained_eligible_air_monarch_iv_order 221 2026-05-24 None | Signed review replacing the cumulative snapshot. Exclusions include wrong SKU, returned pair, or unavailable size.
+Pattern (did=delivery_923, case=case_164, event_req=confirmed_eligible_kit_request):
+   outcome-report_1879 confirmed_eligible_kit_request 23 2026-01-26 None | Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort.
+   outcome-report_5212 confirmed_eligible_kit_request 27 2026-01-29 None | Operational dashboard export. Rolling 14-day request submissions at refresh time. Includes repeated household submissions and pending model checks.
+Pattern (did=delivery_952, case=case_199, event_req=retained_eligible_playset_order):
+   outcome-report_1945 retained_eligible_playset_order 260 2026-12-12 None | None
+   outcome-report_1948 retained_eligible_playset_order 160 2026-12-15 None | Signed review replacing the cumulative snapshot. Exclusions include playset returned or wrong SKU fulfilled.
+Pattern (did=delivery_997, case=case_245, event_req=retained_eligible_stack_case_order):
+   outcome-report_2049 retained_eligible_stack_case_order 140 2025-11-14 None | None
+   outcome-report_2052 retained_eligible_stack_case_order 90 2025-11-17 None | Signed review replacing the cumulative snapshot. Exclusions include incompatible device, canceled order, or returned case.
+Pattern (did=delivery_1019, case=case_272, event_req=net_fulfilled_featured_apple_unit):
+   outcome-report_2102 net_fulfilled_featured_apple_unit 273 2026-12-09 None | None
+   outcome-report_2105 net_fulfilled_featured_apple_unit 143 2026-12-14 None | Signed review replacing the cumulative snapshot. Exclusions include line returned, SKU excluded, or pickup missed its promise.
+Pattern (did=delivery_1061, case=case_323, event_req=confirmed_eligible_kit_request):
+   outcome-report_2197 confirmed_eligible_kit_request 23 2026-01-26 None | Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort.
+   outcome-report_2200 confirmed_eligible_kit_request 13 2026-01-28 None | Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort. Signed review replacing the cumulative snapshot. Exclusions include request rejected for unsupported dresser model or duplicate household.
+   outcome-report_5211 confirmed_eligible_kit_request 27 2026-01-29 None | Operational dashboard export. Rolling 14-day request submissions at refresh time. Includes repeated household submissions and pending model checks.
+Pattern (did=delivery_1218, case=case_518, event_req=retained_order_with_featured_creme_bar):
+   outcome-report_2548 retained_order_with_featured_creme_bar 196 2026-05-01 None | None
+   outcome-report_2551 retained_order_with_featured_creme_bar 126 2026-05-06 None | Signed review replacing the cumulative snapshot. Exclusions include substitution removes the last featured bar, or eligible item is returned.
+Pattern (did=delivery_1254, case=case_554, event_req=verified_first_published_working_project):
+   outcome-report_2630 verified_first_published_working_project 216 2025-06-04 None | None
+   outcome-report_2633 verified_first_published_working_project 96 2025-06-10 None | Signed review replacing the cumulative snapshot. Exclusions include draft with no URL, duplicate project, or failed required workflow.
+Pattern (did=delivery_1295, case=case_604, event_req=verified_eligible_in_store_purchase):
+   outcome-report_2723 verified_eligible_in_store_purchase 60 2026-01-17 None | None
+   outcome-report_2726 verified_eligible_in_store_purchase 30 2026-01-24 None | Signed review replacing the cumulative snapshot. Exclusions include repeat campaign code, wrong parlour, or missing eligible receipt.
+Pattern (did=delivery_1531, case=case_249, event_req=first_fulfilled_attributed_app_order):
+   outcome-report_3220 first_fulfilled_attributed_app_order 152 2026-05-22 None | None
+   outcome-report_5218 first_fulfilled_attributed_app_order 28 2026-06-05 None | Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.
+
+=== Check secondary_reports multi visible <= as_of ===
+Multi secondary same metric: ('delivery_211', 'qualified_demo_no_show_rate'), case=case_13, req_sec=qualified_demo_no_show_rate
+   {'report_id': 'secondary-report_235', 'delivery_id': 'delivery_211', 'metric': 'qualified_demo_no_show_rate', 'numerator': None, 'denominator': 10, 'window_days': 3, 'reported_on': '2026-01-19', 'settles_on': '2026-01-23'}
+   {'report_id': 'secondary-report_236', 'delivery_id': 'delivery_211', 'metric': 'qualified_demo_no_show_rate', 'numerator': None, 'denominator': 10, 'window_days': 3, 'reported_on': '2026-01-18', 'settles_on': '2026-01-23'}
+Multi secondary same metric: ('delivery_649', 'eligible_air_monarch_iv_return_rate'), case=case_161, req_sec=eligible_air_monarch_iv_return_rate
+   {'report_id': 'secondary-report_743', 'delivery_id': 'delivery_649', 'metric': 'eligible_air_monarch_iv_return_rate', 'numerator': 20, 'denominator': 215, 'window_days': 7, 'reported_on': '2026-09-17', 'settles_on': None}
+   {'report_id': 'secondary-report_2500', 'delivery_id': 'delivery_649', 'metric': 'eligible_air_monarch_iv_return_rate', 'numerator': 27, 'denominator': 215, 'window_days': 7, 'reported_on': '2026-09-25', 'settles_on': None}
+Multi secondary same metric: ('delivery_2296', 'paid_pickup_cancellation_rate'), case=case_513, req_sec=paid_pickup_cancellation_rate
+   {'report_id': 'secondary-report_2315', 'delivery_id': 'delivery_2296', 'metric': 'paid_pickup_cancellation_rate', 'numerator': 18, 'denominator': 348, 'window_days': 3, 'reported_on': '2026-07-14', 'settles_on': None}
+   {'report_id': 'secondary-report_2499', 'delivery_id': 'delivery_2296', 'metric': 'paid_pickup_cancellation_rate', 'numerator': 31, 'denominator': 348, 'window_days': 3, 'reported_on': '2026-07-23', 'settles_on': None}
+Multi secondary same metric: ('delivery_961', 'target_company_share_of_booked_demos'), case=case_209, req_sec=target_company_share_of_booked_demos
+   {'report_id': 'secondary-report_2506', 'delivery_id': 'delivery_961', 'metric': 'target_company_share_of_booked_demos', 'numerator': 93, 'denominator': 120, 'window_days': 7, 'reported_on': '2026-01-14', 'settles_on': None}
+   {'report_id': 'secondary-report_2507', 'delivery_id': 'delivery_961', 'metric': 'target_company_share_of_booked_demos', 'numerator': 101, 'denominator': 120, 'window_days': 7, 'reported_on': '2026-01-11', 'settles_on': None}
+Multi secondary same metric: ('delivery_1108', 'approved_poster_share_of_qr_entries'), case=case_380, req_sec=approved_poster_share_of_qr_entries
+   {'report_id': 'secondary-report_2514', 'delivery_id': 'delivery_1108', 'metric': 'approved_poster_share_of_qr_entries', 'numerator': 98, 'denominator': 120, 'window_days': 7, 'reported_on': '2026-12-10', 'settles_on': None}
+   {'report_id': 'secondary-report_2515', 'delivery_id': 'delivery_1108', 'metric': 'approved_poster_share_of_qr_entries', 'numerator': 107, 'denominator': 120, 'window_days': 7, 'reported_on': '2026-12-07', 'settles_on': None}
+Multi secondary same metric: ('delivery_947', 'correct_practice_org_share_of_workflow_starts'), case=case_189, req_sec=correct_practice_org_share_of_workflow_starts
+   {'report_id': 'secondary-report_2517', 'delivery_id': 'delivery_947', 'metric': 'correct_practice_org_share_of_workflow_starts', 'numerator': None, 'denominator': 98, 'window_days': 7, 'reported_on': '2026-11-12', 'settles_on': '2026-11-18'}
+   {'report_id': 'secondary-report_2518', 'delivery_id': 'delivery_947', 'metric': 'correct_practice_org_share_of_workflow_starts', 'numerator': 85, 'denominator': 98, 'window_days': 7, 'reported_on': '2026-11-09', 'settles_on': None}

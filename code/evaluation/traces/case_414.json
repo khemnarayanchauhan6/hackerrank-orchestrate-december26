@@ -1,0 +1,268 @@
+{
+  "trace": {
+    "case_id": "case_414",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_414"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_414"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_414",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_414"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_414",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "allocation_usd": 73.0
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 41.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 49
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "second sentence of the copy",
+        "proposed_change": "Test a clarified replacement for \"See available sizes for the Nike Air Monarch IV.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "See available sizes for the Nike Air Monarch IV",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_92"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_92",
+          "ad_92 with second sentence of the copy edit"
+        ],
+        "varied": [
+          "second sentence of the copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and eligible_air_monarch_iv_return_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_414",
+        "detail": "Objective=cost_per_outcome, budget=$184.0, cutoff=2026-09-23, secondary=eligible_air_monarch_iv_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_321",
+        "detail": "Scope California (Facebook), eligible=1, max_spend_usd=91.0."
+      },
+      {
+        "source_id": "scope_322",
+        "detail": "Scope New York (Facebook), eligible=1, max_spend_usd=70.0."
+      },
+      {
+        "source_id": "ad-limit_61",
+        "detail": "Active limit for ad_92 in scope_321: $73.0 (Signed placement clearance for the current rollout.)."
+      },
+      {
+        "source_id": "delivery_801",
+        "detail": "ad_92 in scope_321 on 2026-09-11: spend=$92.0, impressions=9450, clicks=250."
+      },
+      {
+        "source_id": "outcome-report_1601",
+        "detail": "Qualifying outcome count=26 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_870",
+        "detail": "eligible_air_monarch_iv_return_rate=7.55% (4/53, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_803",
+        "detail": "ad_93 in scope_321 on 2026-09-11: spend=$92.0, impressions=10270, clicks=328."
+      },
+      {
+        "source_id": "outcome-report_1605",
+        "detail": "Qualifying outcome count=33 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_872",
+        "detail": "eligible_air_monarch_iv_return_rate=13.11% (8/61, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_802",
+        "detail": "ad_93 in scope_322 on 2026-09-11: spend=$92.0, impressions=9860, clicks=289."
+      },
+      {
+        "source_id": "outcome-report_1603",
+        "detail": "Qualifying outcome count=19 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_871",
+        "detail": "eligible_air_monarch_iv_return_rate=8.16% (4/49, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_738",
+        "detail": "Peer delivery ad_95 in scope_275 on 2026-09-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1078",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_739",
+        "detail": "Peer delivery ad_95 in scope_276 on 2026-09-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1080",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_1977",
+        "detail": "Peer delivery ad_95 in scope_1091 on 2026-09-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4155",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2225",
+        "detail": "Peer delivery ad_95 in scope_1270 on 2026-09-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4677",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Ad catalog record for ad_92 (Nike, source=campaign, CTA=Shop Now): \"A trainer for days on and off the field. See available sizes for the Nike Air Mo\""
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Ad catalog record for ad_93 (Nike, source=campaign, CTA=See available sizes): \"Get the gear not afraid to put in the work. Nike Air Monarch IV\""
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "Peer ad catalog record for ad_95 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $143.0 to ad_92 in scope_321 ($73.0), ad_93 in scope_322 ($70.0) based on settled cost_per_outcome and passing eligible_air_monarch_iv_return_rate (<= 10.0%) as of 2026-09-23; left $41 unallocated. Included 1 comparison record(s) from available test/slot evidence."
+  }
+}

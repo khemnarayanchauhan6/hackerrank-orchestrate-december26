@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_250",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_250"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_250"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_250",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_250"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_250",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 208
+        }
+      },
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 110
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "element": "second sentence of the copy",
+        "proposed_change": "Test a clarified replacement for \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_161"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_250",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Ramp control in Northeast. The caption opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Ramp control ran on LinkedIn feed in Northeast on 2025-10-03."
+        ],
+        "finding": "arm_01 (ad_54, deliveries=delivery_596): $291.06 spend, 33 outcomes ($8.82/outcome), secondary 18.75% (39/208, pass); arm_02 (ad_161, deliveries=delivery_597): $291.06 spend, 75 outcomes ($3.88/outcome), secondary 19.09% (21/110, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_161",
+          "ad_161 with second sentence of the copy edit"
+        ],
+        "varied": [
+          "second sentence of the copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and qualified_demo_no_show_rate remains at or below 20.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_250",
+        "detail": "Objective=cost_per_outcome, budget=$130.0, cutoff=2026-01-16, secondary=qualified_demo_no_show_rate <= 20.0%."
+      },
+      {
+        "source_id": "scope_175",
+        "detail": "Scope Northeast (LinkedIn), eligible=1, max_spend_usd=130.0."
+      },
+      {
+        "source_id": "scope_176",
+        "detail": "Scope West Coast (LinkedIn), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_596",
+        "detail": "ad_54 in scope_175 on 2025-10-03: spend=$291.06, impressions=19584, clicks=751."
+      },
+      {
+        "source_id": "outcome-report_1248",
+        "detail": "Qualifying outcome count=33 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_688",
+        "detail": "qualified_demo_no_show_rate=18.75% (39/208, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_597",
+        "detail": "ad_161 in scope_175 on 2025-10-03: spend=$291.06, impressions=19584, clicks=958."
+      },
+      {
+        "source_id": "outcome-report_1250",
+        "detail": "Qualifying outcome count=75 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_689",
+        "detail": "qualified_demo_no_show_rate=19.09% (21/110, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_598",
+        "detail": "ad_55 in scope_176 on 2025-10-03: spend=$247.41, impressions=17533, clicks=894."
+      },
+      {
+        "source_id": "outcome-report_1252",
+        "detail": "Qualifying outcome count=90 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_690",
+        "detail": "qualified_demo_no_show_rate=19.54% (34/174, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_250",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Ad catalog record for ad_54 (Ramp, source=campaign, CTA=Learn More): \"Need to know which teams own your AI spend? See how Ramp Token Spend Management \""
+      },
+      {
+        "source_id": "ad_161",
+        "detail": "Ad catalog record for ad_161 (Ramp, source=campaign, CTA=See Details): \"See which team owns a charge before your next AI-spend review.\nNeed to know whic\""
+      }
+    ],
+    "rationale": "Allocated $130.0 to ad_161 in scope_175 ($130.0) based on settled cost_per_outcome and passing qualified_demo_no_show_rate (<= 20.0%) as of 2026-01-16; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

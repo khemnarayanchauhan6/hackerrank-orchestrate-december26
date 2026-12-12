@@ -1,0 +1,202 @@
+{
+  "trace": {
+    "case_id": "case_215",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_215"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_215"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_215",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_215"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_215",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "spend_usd": 479.75,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 205
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "spend_usd": 479.75,
+        "qualifying_outcomes": 115,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 265
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_215",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-07-04, secondary=substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_781",
+        "detail": "Scope Atlanta (Facebook), eligible=1, max_spend_usd=160.0."
+      },
+      {
+        "source_id": "scope_780",
+        "detail": "Scope Atlanta (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_782",
+        "detail": "Scope Chicago (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1513",
+        "detail": "ad_81 in scope_781 on 2026-06-18: spend=$479.75, impressions=31869, clicks=1090."
+      },
+      {
+        "source_id": "outcome-report_3182",
+        "detail": "Qualifying outcome count=50 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1582",
+        "detail": "substitution_rate=7.32% (15/205, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1514",
+        "detail": "ad_82 in scope_781 on 2026-06-18: spend=$479.75, impressions=41321, clicks=1170."
+      },
+      {
+        "source_id": "outcome-report_3184",
+        "detail": "Qualifying outcome count=115 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1583",
+        "detail": "substitution_rate=7.55% (20/265, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1511",
+        "detail": "ad_81 in scope_780 on 2026-06-18: spend=$479.75, impressions=32574, clicks=1305."
+      },
+      {
+        "source_id": "outcome-report_3178",
+        "detail": "Qualifying outcome count=95 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1580",
+        "detail": "substitution_rate=7.27% (40/550, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1512",
+        "detail": "ad_82 in scope_780 on 2026-06-18: spend=$479.75, impressions=42671, clicks=1290."
+      },
+      {
+        "source_id": "outcome-report_3180",
+        "detail": "Qualifying outcome count=55 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1581",
+        "detail": "substitution_rate=7.94% (45/567, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1515",
+        "detail": "ad_81 in scope_782 on 2026-06-18: spend=$1279.4, impressions=87383, clicks=2265."
+      },
+      {
+        "source_id": "outcome-report_3186",
+        "detail": "Qualifying outcome count=110 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1584",
+        "detail": "substitution_rate=7.74% (60/775, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1516",
+        "detail": "ad_82 in scope_782 on 2026-06-18: spend=$906.2, impressions=60244, clicks=2750."
+      },
+      {
+        "source_id": "outcome-report_3188",
+        "detail": "Qualifying outcome count=155 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1585",
+        "detail": "substitution_rate=7.75% (55/710, status=confirmed)."
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Ad catalog record for ad_81 (Amazon, source=campaign, CTA=Shop Now): \"Planning dinners for the week? Build your first Amazon Grocery basket and check \""
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Ad catalog record for ad_82 (Amazon, source=campaign, CTA=Shop Now): \"Restock the pantry with your first Amazon Grocery order. See which grocery stapl\""
+      }
+    ],
+    "rationale": "Allocated $160.0 to ad_82 in scope_781 ($160.0) based on settled cost_per_outcome and passing substitution_rate (<= 10.0%) as of 2026-07-04; left $0 unallocated."
+  }
+}

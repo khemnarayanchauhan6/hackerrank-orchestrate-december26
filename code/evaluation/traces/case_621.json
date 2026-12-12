@@ -1,0 +1,206 @@
+{
+  "trace": {
+    "case_id": "case_621",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_621"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_621"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_621",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_621"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_621",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_648"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_648"
+        },
+        "spend_usd": 98.05,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 113
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_648"
+        },
+        "spend_usd": 98.05,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 73
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_621",
+        "detail": "Objective=cost_per_outcome, budget=$120.0, cutoff=2026-11-17, secondary=first_order_delivery_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_648",
+        "detail": "Scope Hyderabad (Facebook), eligible=1, max_spend_usd=120.0."
+      },
+      {
+        "source_id": "ad-limit_128",
+        "detail": "Active limit for ad_86 in scope_648: $60.0 (Current approved ceiling for this delivery line.)."
+      },
+      {
+        "source_id": "delivery_1302",
+        "detail": "ad_85 in scope_648 on 2026-11-06: spend=$98.05, impressions=22198, clicks=685."
+      },
+      {
+        "source_id": "outcome-report_2743",
+        "detail": "Qualifying outcome count=22 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1371",
+        "detail": "first_order_delivery_failure_rate=7.08% (8/113, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1303",
+        "detail": "ad_86 in scope_648 on 2026-11-06: spend=$98.05, impressions=12269, clicks=354."
+      },
+      {
+        "source_id": "outcome-report_2741",
+        "detail": "Qualifying outcome count=13 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1372",
+        "detail": "first_order_delivery_failure_rate=8.22% (6/73, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_734",
+        "detail": "Peer delivery ad_88 in scope_271 on 2026-11-12 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1070",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_735",
+        "detail": "Peer delivery ad_88 in scope_272 on 2026-11-11 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1072",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_736",
+        "detail": "Peer delivery ad_91 in scope_273 on 2026-11-12 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1074",
+        "detail": "Peer qualifying outcome count=13 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_737",
+        "detail": "Peer delivery ad_91 in scope_274 on 2026-11-10 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1076",
+        "detail": "Peer qualifying outcome count=45 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1984",
+        "detail": "Peer delivery ad_91 in scope_1096 on 2026-11-10 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4170",
+        "detail": "Peer qualifying outcome count=154 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2187",
+        "detail": "Peer delivery ad_91 in scope_1242 on 2026-11-10 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4595",
+        "detail": "Peer qualifying outcome count=44 (status=confirmed)."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Ad catalog record for ad_85 (Flipkart, source=campaign, CTA=Shop Now): \"New to Flipkart? Check the first-order offer in the app and shop styles that can\""
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Ad catalog record for ad_86 (Flipkart, source=campaign, CTA=Shop Now): \"Start with something for your home. Check delivery to your PIN code and review t\""
+      },
+      {
+        "source_id": "ad_88",
+        "detail": "Peer ad catalog record for ad_88 cited as benchmark context."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer ad catalog record for ad_91 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $120.0 to ad_85 in scope_648 ($120.0) based on settled cost_per_outcome and passing first_order_delivery_failure_rate (<= 10.0%) as of 2026-11-17; left $0 unallocated."
+  }
+}

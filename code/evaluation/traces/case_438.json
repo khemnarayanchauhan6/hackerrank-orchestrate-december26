@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_438",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_438"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_438"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_438",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_438"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_438",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 534
+        }
+      },
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 666
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_163",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Open the preview and check both publishing destinations.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Open the preview and check both publishing destinations",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_163"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_438",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Schedule a test post” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-09-29."
+        ],
+        "finding": "arm_01 (ad_58, deliveries=delivery_602): $597.9 spend, 72 outcomes ($8.3/outcome), secondary 11.24% (60/534, pass); arm_02 (ad_163, deliveries=delivery_603): $597.9 spend, 156 outcomes ($3.83/outcome), secondary 10.81% (72/666, pass); Multiple creative elements varied simultaneously; lift cannot be credited to a single element.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_163",
+          "ad_163 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and two_channel_publication_failure_rate remains at or below 12.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_438",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-04-10, secondary=two_channel_publication_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_179",
+        "detail": "Scope US Eastern (Fanout), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_180",
+        "detail": "Scope US Pacific (Fanout), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_602",
+        "detail": "ad_58 in scope_179 on 2025-09-29: spend=$597.9, impressions=46173, clicks=1296."
+      },
+      {
+        "source_id": "outcome-report_1260",
+        "detail": "Qualifying outcome count=72 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_694",
+        "detail": "two_channel_publication_failure_rate=11.24% (60/534, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_603",
+        "detail": "ad_163 in scope_179 on 2025-09-29: spend=$597.9, impressions=46173, clicks=1552."
+      },
+      {
+        "source_id": "outcome-report_1262",
+        "detail": "Qualifying outcome count=156 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_695",
+        "detail": "two_channel_publication_failure_rate=10.81% (72/666, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_604",
+        "detail": "ad_61 in scope_180 on 2025-09-29: spend=$508.2, impressions=43352, clicks=1889."
+      },
+      {
+        "source_id": "outcome-report_1264",
+        "detail": "Qualifying outcome count=186 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_696",
+        "detail": "two_channel_publication_failure_rate=11.11% (66/594, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_438",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Ad catalog record for ad_58 (Fanout, source=campaign, CTA=Schedule a test post): \"Schedule a test post\nOpen on the calendar\""
+      },
+      {
+        "source_id": "ad_163",
+        "detail": "Ad catalog record for ad_163 (Fanout, source=campaign, CTA=Learn More): \"Open the preview and check both publishing destinations.\nSchedule a test post\nOp\""
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_163 in scope_179 ($135.0) based on settled cost_per_outcome and passing two_channel_publication_failure_rate (<= 12.0%) as of 2026-04-10; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

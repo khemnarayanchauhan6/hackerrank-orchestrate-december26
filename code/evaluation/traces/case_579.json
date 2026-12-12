@@ -1,0 +1,228 @@
+{
+  "trace": {
+    "case_id": "case_579",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_579"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_579"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_579",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_579"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_579",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Download the assigned Postman guide to managing API sprawl.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Download the assigned Postman guide to managing API sprawl",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_210"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_579",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset."
+        ],
+        "finding": "arm_01 (ad_211, deliveries=delivery_2322): $558.46 spend, 68 outcomes ($8.21/outcome), secondary 5.56% (20/360, pass); arm_02 (ad_210, deliveries=delivery_2323): $558.46 spend, 92 outcomes ($6.07/outcome), secondary 5.88% (17/289, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_210",
+          "ad_210 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and failed_guide_delivery_rate remains at or below 8.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_579",
+        "detail": "Objective=cost_per_outcome, budget=$140.0, cutoff=2026-02-20, secondary=failed_guide_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1342",
+        "detail": "Scope United States (LinkedIn), eligible=1, max_spend_usd=140.0."
+      },
+      {
+        "source_id": "scope_1343",
+        "detail": "Scope Canada (LinkedIn), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_886",
+        "detail": "Active limit for ad_210 in scope_1342: $140.0 (Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-service)."
+      },
+      {
+        "source_id": "ad-limit_885",
+        "detail": "Active limit for ad_211 in scope_1342: $140.0 (Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-service)."
+      },
+      {
+        "source_id": "delivery_2322",
+        "detail": "ad_211 in scope_1342 on 2025-11-21: spend=$558.46, impressions=31402, clicks=821."
+      },
+      {
+        "source_id": "outcome-report_5256",
+        "detail": "Qualifying outcome count=68 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2338",
+        "detail": "failed_guide_delivery_rate=5.56% (20/360, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2323",
+        "detail": "ad_210 in scope_1342 on 2025-11-21: spend=$558.46, impressions=25901, clicks=638."
+      },
+      {
+        "source_id": "outcome-report_5257",
+        "detail": "Qualifying outcome count=92 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2339",
+        "detail": "failed_guide_delivery_rate=5.88% (17/289, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2324",
+        "detail": "ad_26 in scope_1343 on 2025-11-07: spend=$466.15, impressions=25655, clicks=1893."
+      },
+      {
+        "source_id": "outcome-report_4881",
+        "detail": "Qualifying outcome count=125 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2340",
+        "detail": "failed_guide_delivery_rate=6.02% (40/665, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_579",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_211",
+        "detail": "Ad catalog record for ad_211 (Postman, source=campaign, CTA=Download): \"Download the assigned Postman guide to managing API sprawl.\""
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "Ad catalog record for ad_210 (Postman, source=campaign, CTA=Download): \"Download the assigned Postman guide to managing API sprawl.\""
+      }
+    ],
+    "rationale": "Allocated $140.0 to ad_210 in scope_1342 ($140.0) based on settled cost_per_outcome and passing failed_guide_delivery_rate (<= 8.0%) as of 2026-02-20; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

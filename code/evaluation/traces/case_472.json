@@ -1,0 +1,202 @@
+{
+  "trace": {
+    "case_id": "case_472",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_472"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_472"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_472",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_472"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_472",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 28.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2982.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 510
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "net_value",
+          "value": 4230.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "spend_usd": 588.16,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 2323.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 903
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_472",
+        "detail": "Objective=net_value, budget=$125.0, cutoff=2026-12-17, secondary=late_gift_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_949",
+        "detail": "Scope Northeast (Instagram), eligible=1, max_spend_usd=62.0."
+      },
+      {
+        "source_id": "scope_950",
+        "detail": "Scope Midwest (Instagram), eligible=1, max_spend_usd=35.0."
+      },
+      {
+        "source_id": "ad-limit_368",
+        "detail": "Active limit for ad_50 in scope_949: $62.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "ad-limit_369",
+        "detail": "Active limit for ad_51 in scope_949: $62.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "delivery_1766",
+        "detail": "ad_50 in scope_949 on 2026-12-01: spend=$553.6, impressions=50573, clicks=1227."
+      },
+      {
+        "source_id": "outcome-report_3711",
+        "detail": "Qualifying outcome count=136 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1835",
+        "detail": "late_gift_delivery_rate=5.88% (30/510, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1767",
+        "detail": "ad_51 in scope_949 on 2026-12-01: spend=$553.6, impressions=45246, clicks=1605."
+      },
+      {
+        "source_id": "outcome-report_3713",
+        "detail": "Qualifying outcome count=184 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1836",
+        "detail": "late_gift_delivery_rate=5.45% (36/660, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1768",
+        "detail": "ad_51 in scope_950 on 2026-12-01: spend=$588.16, impressions=45088, clicks=1953."
+      },
+      {
+        "source_id": "outcome-report_3715",
+        "detail": "Qualifying outcome count=112 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1837",
+        "detail": "late_gift_delivery_rate=5.43% (49/903, status=confirmed)."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Ad catalog record for ad_50 (Barnes & Noble, source=campaign, CTA=Shop now): \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage plays\""
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Ad catalog record for ad_51 (Barnes & Noble, source=campaign, CTA=Shop Now): \"Set the scene for a new story with the Calico Critters Country Home playset. See\""
+      }
+    ],
+    "rationale": "Allocated $97.0 to ad_51 in scope_949 ($62.0), ad_51 in scope_950 ($35.0) based on settled net_value and passing late_gift_delivery_rate (<= 8.0%) as of 2026-12-17; left $28 unallocated."
+  }
+}

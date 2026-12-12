@@ -1,0 +1,223 @@
+{
+  "trace": {
+    "case_id": "case_50",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_50"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_50"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_50",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_50"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_50",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "allocation_usd": 47.0
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "allocation_usd": 68.0
+      }
+    ],
+    "unallocated_budget_usd": 51.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 45
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current rollout creative",
+          "Single-element creative edit"
+        ],
+        "varied": [
+          "single creative element"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and kit_eligibility_rejection_rate remains at or below 12.0% once both arms settle.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 51.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_50",
+        "detail": "Objective=cost_per_outcome, budget=$166.0, cutoff=2026-01-27, secondary=kit_eligibility_rejection_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_287",
+        "detail": "Scope New York City (Facebook), eligible=1, max_spend_usd=99.0."
+      },
+      {
+        "source_id": "scope_288",
+        "detail": "Scope Chicago (Facebook), eligible=1, max_spend_usd=68.0."
+      },
+      {
+        "source_id": "ad-limit_10",
+        "detail": "Active limit for ad_01 in scope_287: $47.0 (Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floo)."
+      },
+      {
+        "source_id": "delivery_750",
+        "detail": "ad_01 in scope_287 on 2026-01-16: spend=$91.0, impressions=5365, clicks=174."
+      },
+      {
+        "source_id": "outcome-report_1499",
+        "detail": "Qualifying outcome count=21 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_819",
+        "detail": "kit_eligibility_rejection_rate=8.33% (4/48, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_752",
+        "detail": "ad_05 in scope_287 on 2026-01-16: spend=$91.0, impressions=6185, clicks=252."
+      },
+      {
+        "source_id": "outcome-report_1503",
+        "detail": "Qualifying outcome count=28 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_821",
+        "detail": "kit_eligibility_rejection_rate=14.29% (8/56, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_751",
+        "detail": "ad_05 in scope_288 on 2026-01-16: spend=$91.0, impressions=5775, clicks=213."
+      },
+      {
+        "source_id": "outcome-report_1501",
+        "detail": "Qualifying outcome count=15 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_820",
+        "detail": "kit_eligibility_rejection_rate=8.89% (4/45, status=confirmed)."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Ad catalog record for ad_01 (IKEA, source=campaign, CTA=Learn More): \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your mode\""
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Ad catalog record for ad_05 (IKEA, source=campaign, CTA=Learn More): \"Anchoring furniture keeps homes safer Make your home safer Safer homes start her\""
+      }
+    ],
+    "rationale": "Allocated $115.0 to ad_01 in scope_287 ($47.0), ad_05 in scope_288 ($68.0) based on settled cost_per_outcome and passing kit_eligibility_rejection_rate (<= 12.0%) as of 2026-01-27; left $51 unallocated. Included 1 comparison record(s) from available test/slot evidence."
+  }
+}

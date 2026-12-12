@@ -1,0 +1,162 @@
+{
+  "trace": {
+    "case_id": "case_497",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_497"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_497"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_497",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_497"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_497",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "spend_usd": 680.48,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 800
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "spend_usd": 680.48,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_497",
+        "detail": "Objective=cost_per_outcome, budget=$145.0, cutoff=2026-02-08, secondary=post_publish_verification_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_581",
+        "detail": "Scope Northeast (LinkedIn), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_582",
+        "detail": "Scope West Coast (LinkedIn), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1198",
+        "detail": "ad_113 in scope_581 on 2025-09-25: spend=$680.48, impressions=49519, clicks=1382."
+      },
+      {
+        "source_id": "outcome-report_2506",
+        "detail": "Qualifying outcome count=152 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1267",
+        "detail": "post_publish_verification_failure_rate=10.0% (80/800, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1199",
+        "detail": "ad_114 in scope_581 on 2025-09-25: spend=$680.48, impressions=41851, clicks=832."
+      },
+      {
+        "source_id": "outcome-report_2508",
+        "detail": "Qualifying outcome count=112 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1268",
+        "detail": "post_publish_verification_failure_rate=8.0% (40/500, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1200",
+        "detail": "ad_113 in scope_582 on 2025-09-13: spend=$850.56, impressions=40085, clicks=1025."
+      },
+      {
+        "source_id": "outcome-report_2510",
+        "detail": "Qualifying outcome count=200 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1269",
+        "detail": "post_publish_verification_failure_rate=9.0% (54/600, status=confirmed)."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Ad catalog record for ad_113 (Lovable, source=campaign, CTA=None): \"Ready to share your first Lovable project? Verify that the required workflow wor\""
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Ad catalog record for ad_114 (Lovable, source=campaign, CTA=None): \"Start with the example brief and build a working version in Lovable. Check the s\""
+      }
+    ],
+    "rationale": "Allocated $145.0 to ad_113 in scope_581 ($145.0) based on settled cost_per_outcome and passing post_publish_verification_failure_rate (<= 10.0%) as of 2026-02-08; left $0 unallocated."
+  }
+}

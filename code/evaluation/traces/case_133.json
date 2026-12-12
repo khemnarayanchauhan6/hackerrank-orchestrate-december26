@@ -1,0 +1,170 @@
+{
+  "trace": {
+    "case_id": "case_133",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_133"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_133"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_133",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_133"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_133",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 114
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 102
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_133",
+        "detail": "Objective=cost_per_outcome, budget=$130.0, cutoff=2026-01-17, secondary=qualified_demo_no_show_rate <= 20.0%."
+      },
+      {
+        "source_id": "scope_1130",
+        "detail": "Scope Northeast (Facebook), eligible=1, max_spend_usd=130.0."
+      },
+      {
+        "source_id": "scope_1129",
+        "detail": "Scope Northeast (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_1131",
+        "detail": "Scope West Coast (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_2028",
+        "detail": "ad_54 in scope_1130 on 2026-01-06: spend=$276.24, impressions=20466, clicks=246."
+      },
+      {
+        "source_id": "outcome-report_4261",
+        "detail": "Qualifying outcome count=60 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2089",
+        "detail": "qualified_demo_no_show_rate=18.42% (21/114, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2029",
+        "detail": "ad_55 in scope_1130 on 2026-01-06: spend=$276.24, impressions=22527, clicks=578."
+      },
+      {
+        "source_id": "outcome-report_4263",
+        "detail": "Qualifying outcome count=48 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2090",
+        "detail": "qualified_demo_no_show_rate=15.69% (16/102, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2031",
+        "detail": "ad_54 in scope_1129 on 2025-12-16: spend=$260.88, impressions=20856, clicks=375."
+      },
+      {
+        "source_id": "delivery_2030",
+        "detail": "ad_55 in scope_1131 on 2025-12-09: spend=$325.35, impressions=19166, clicks=562."
+      },
+      {
+        "source_id": "outcome-report_4265",
+        "detail": "Qualifying outcome count=90 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2091",
+        "detail": "qualified_demo_no_show_rate=17.89% (34/190, status=confirmed)."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Ad catalog record for ad_54 (Ramp, source=campaign, CTA=Learn More): \"Need to know which teams own your AI spend? See how Ramp Token Spend Management \""
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Ad catalog record for ad_55 (Ramp, source=campaign, CTA=Request a demo): \"Give Finance a clearer view of connected AI spend across supported providers wit\""
+      }
+    ],
+    "rationale": "Allocated $130.0 to ad_54 in scope_1130 ($130.0) based on settled cost_per_outcome and passing qualified_demo_no_show_rate (<= 20.0%) as of 2026-01-17; left $0 unallocated."
+  }
+}

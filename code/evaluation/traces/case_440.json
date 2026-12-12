@@ -1,0 +1,170 @@
+{
+  "trace": {
+    "case_id": "case_440",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_440"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_440"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_440",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_440"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_440",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_556"
+        },
+        "allocation_usd": 138.0
+      }
+    ],
+    "unallocated_budget_usd": 7.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_556"
+        },
+        "spend_usd": 447.08,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 88.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 468
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_556"
+        },
+        "spend_usd": 447.08,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 64.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 268
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_440",
+        "detail": "Objective=max_confirmed_outcomes, budget=$145.0, cutoff=2026-03-13, secondary=number_transfer_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_556",
+        "detail": "Scope Dallas–Fort Worth (Instagram), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_557",
+        "detail": "Scope Monterrey (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_710",
+        "detail": "Active limit for ad_28 in scope_556: $65.0 (Signed indivisible booking for the next flight: $65 total, one market and ad. This is the full block price, not a per-ar)."
+      },
+      {
+        "source_id": "ad-limit_712",
+        "detail": "Active limit for ad_29 in scope_556: $138.0 (Signed indivisible booking for the next flight: $138 total, one market and ad. This is the full block price, not a per-a)."
+      },
+      {
+        "source_id": "delivery_1160",
+        "detail": "ad_28 in scope_556 on 2026-02-27: spend=$447.08, impressions=35305, clicks=1439."
+      },
+      {
+        "source_id": "outcome-report_2424",
+        "detail": "Qualifying outcome count=88 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1229",
+        "detail": "number_transfer_failure_rate=7.69% (36/468, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1161",
+        "detail": "ad_29 in scope_556 on 2026-02-27: spend=$447.08, impressions=32624, clicks=1121."
+      },
+      {
+        "source_id": "outcome-report_2426",
+        "detail": "Qualifying outcome count=64 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1230",
+        "detail": "number_transfer_failure_rate=7.46% (20/268, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1162",
+        "detail": "ad_28 in scope_557 on 2026-02-27: spend=$447.08, impressions=37156, clicks=946."
+      },
+      {
+        "source_id": "outcome-report_2429",
+        "detail": "Qualifying outcome count=108 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1231",
+        "detail": "number_transfer_failure_rate=7.26% (27/372, status=confirmed)."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Ad catalog record for ad_28 (AT&T, source=campaign, CTA=Shop Now): \"Bring four eligible phones and see whether your household qualifies for the adve\""
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Ad catalog record for ad_29 (AT&T, source=campaign, CTA=Learn More): \"Moving four lines to AT&T? Check which of your household's unlocked phones work \""
+      }
+    ],
+    "rationale": "Allocated $138.0 to ad_29 in scope_556 ($138.0) based on settled max_confirmed_outcomes and passing number_transfer_failure_rate (<= 10.0%) as of 2026-03-13; left $7 unallocated."
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "trace": {
+    "case_id": "case_416",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_416"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_416"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_416",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_416"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_416",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1429"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1430"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1429"
+        },
+        "spend_usd": 361.72,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 497
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1430"
+        },
+        "spend_usd": 361.72,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 416
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_416",
+        "detail": "Objective=cost_per_outcome, budget=$140.0, cutoff=2026-10-21, secondary=live_mode_misrouting_rate <= 2.0%."
+      },
+      {
+        "source_id": "scope_1429",
+        "detail": "Scope US Eastern (Facebook), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_1430",
+        "detail": "Scope US Pacific (Facebook), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_582",
+        "detail": "Active limit for ad_107 in scope_1429: $80.0 (Current signed spend clearance for this placement.)."
+      },
+      {
+        "source_id": "ad-limit_583",
+        "detail": "Active limit for ad_108 in scope_1430: $60.0 (Current signed spend clearance for this placement.)."
+      },
+      {
+        "source_id": "delivery_2436",
+        "detail": "ad_107 in scope_1429 on 2026-07-10: spend=$361.72, impressions=38445, clicks=1192."
+      },
+      {
+        "source_id": "outcome-report_5108",
+        "detail": "Qualifying outcome count=100 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2447",
+        "detail": "live_mode_misrouting_rate=0.0% (0/497, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2437",
+        "detail": "ad_108 in scope_1430 on 2026-07-10: spend=$361.72, impressions=29577, clicks=1208."
+      },
+      {
+        "source_id": "outcome-report_5110",
+        "detail": "Qualifying outcome count=76 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2448",
+        "detail": "live_mode_misrouting_rate=0.0% (0/416, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_744",
+        "detail": "Peer delivery ad_110 in scope_281 on 2026-10-14 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1090",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_745",
+        "detail": "Peer delivery ad_110 in scope_282 on 2026-10-12 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1092",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2057",
+        "detail": "Peer delivery ad_110 in scope_1148 on 2026-10-14 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4323",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2159",
+        "detail": "Peer delivery ad_110 in scope_1222 on 2026-10-14 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4536",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_742",
+        "detail": "Peer delivery ad_109 in scope_279 on 2026-10-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1086",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_743",
+        "detail": "Peer delivery ad_109 in scope_280 on 2026-10-13 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1088",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Ad catalog record for ad_107 (Stripe, source=campaign, CTA=Sign Up): \"Try the Payment Link workflow in test mode. Share your link, open it as a custom\""
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Ad catalog record for ad_108 (Stripe, source=campaign, CTA=Sign Up): \"Start with a Payment Link instead of building a checkout page. Create a link and\""
+      },
+      {
+        "source_id": "ad_110",
+        "detail": "Peer ad catalog record for ad_110 cited as benchmark context."
+      },
+      {
+        "source_id": "ad_109",
+        "detail": "Peer ad catalog record for ad_109 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $140.0 to ad_107 in scope_1429 ($80.0), ad_108 in scope_1430 ($60.0) based on settled cost_per_outcome and passing live_mode_misrouting_rate (<= 2.0%) as of 2026-10-21; left $0 unallocated."
+  }
+}

@@ -1,0 +1,64 @@
+Command exited with code 0.
+
+Command output:
+Total output rows: 500
+Exact case_id match: True
+
+Zero-allocation cases: 4
+  case_103 (budget=$130.0): Left full $130.0 unallocated as of 2026-01-15. Excluded ad_54 in scope_1115: creative clearance failed (Placement requires CTA 'Request a de
+  case_429 (budget=$140.0): Left full $140.0 unallocated as of 2026-10-23. Excluded ad_107 in scope_548: secondary metric status='confirmed', meets_limit=False.; Exclud
+  case_470 (budget=$135.0): Left full $135.0 unallocated as of 2026-07-24. Skipped ad_102 in scope_564: projected net value $-44.0 <= 0.; Skipped ad_101 in scope_564: p
+  case_513 (budget=$135.0): Left full $135.0 unallocated as of 2026-07-24. Excluded ad_102 in scope_1323: creative clearance failed (Image lacks green matcha tones requ
+
+Cases with creative_recommendations_json: 313/500
+Cases with comparisons_json: 147/500
+
+=== Objective net_value (52 cases) ===
+  case_36 bud=125.0 alloc=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_1379"},"allocation_usd":125}] unalloc=0
+    dm=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_1379"},"spend_usd":1340.64,"qualifying_outcomes":280,"primary":{"name":"net_value","unit":"USD","value":4819.36,"status":"confirmed"},"secondary":{"name":"late_gift_fu
+    q=We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limi
+  case_44 bud=125.0 alloc=[{"ad_variant_id":"ad_50","scope":{"scope_id":"scope_1380"},"allocation_usd":125}] unalloc=0
+    dm=[{"ad_variant_id":"ad_50","scope":{"scope_id":"scope_1380"},"spend_usd":775.1,"qualifying_outcomes":200,"primary":{"name":"net_value","unit":"USD","value":3624.9,"status":"confirmed"},"secondary":{"name":"late_gift_deliv
+    q=We can run one more $125 block for Barnes & Noble. This request is to maximize the contribution from retained eligible units while preserving our serv
+  case_59 bud=135.0 alloc=[{"ad_variant_id":"ad_101","scope":{"scope_id":"scope_340"},"allocation_usd":135}] unalloc=0
+    dm=[{"ad_variant_id":"ad_102","scope":{"scope_id":"scope_340"},"spend_usd":1024.2,"qualifying_outcomes":220,"primary":{"name":"net_value","unit":"USD","value":240.8,"status":"confirmed"},"secondary":{"name":"paid_pickup_can
+    q=CHAGEE has one Los Angeles pickup placement and finance now cares about contribution from the whole pickup basket. Use the signed contribution terms f
+  case_67 bud=155.0 alloc=[{"ad_variant_id":"ad_124","scope":{"scope_id":"scope_349"},"allocation_usd":155}] unalloc=0
+    dm=[{"ad_variant_id":"ad_123","scope":{"scope_id":"scope_349"},"spend_usd":958.08,"qualifying_outcomes":80,"primary":{"name":"net_value","unit":"USD","value":2401.92,"status":"confirmed"},"secondary":{"name":"coastal_collec
+    q=The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders
+  case_81 bud=155.0 alloc=[{"ad_variant_id":"ad_123","scope":{"scope_id":"scope_355"},"allocation_usd":155}] unalloc=0
+    dm=[{"ad_variant_id":"ad_123","scope":{"scope_id":"scope_355"},"spend_usd":96.14,"qualifying_outcomes":21,"primary":{"name":"net_value","unit":"USD","value":785.86,"status":"confirmed"},"secondary":{"name":"coastal_collecti
+    q=Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadl
+  case_145 bud=125.0 alloc=[{"ad_variant_id":"ad_92","scope":{"scope_id":"scope_389"},"allocation_usd":125}] unalloc=0
+    dm=[{"ad_variant_id":"ad_92","scope":{"scope_id":"scope_389"},"spend_usd":1480.87,"qualifying_outcomes":221,"primary":{"name":"net_value","unit":"USD","value":4265.13,"status":"confirmed"},"secondary":{"name":"eligible_air_
+    q=The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the inc
+
+=== Objective max_confirmed_outcomes (30 cases) ===
+  case_54 bud=160.0 alloc=[{"ad_variant_id":"ad_41","scope":{"scope_id":"scope_336"},"allocation_usd":150}] unalloc=10
+    dm=[{"ad_variant_id":"ad_41","scope":{"scope_id":"scope_336"},"spend_usd":1453.08,"qualifying_outcomes":108,"primary":{"name":"max_confirmed_outcomes","unit":"count","value":108,"status":"confirmed"},"secondary":{"name":"el
+    q=Samsung can take one California Fold8 switcher booking before the return-window review. Which signed booking supports more retained orders after you c
+  case_63 bud=145.0 alloc=[{"ad_variant_id":"ad_28","scope":{"scope_id":"scope_345"},"allocation_usd":131}] unalloc=14
+    dm=[{"ad_variant_id":"ad_28","scope":{"scope_id":"scope_345"},"spend_usd":414.16,"qualifying_outcomes":48,"primary":{"name":"max_confirmed_outcomes","unit":"count","value":48,"status":"confirmed"},"secondary":{"name":"numbe
+    q=AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before the cutoff for this offer? Use
+  case_90 bud=125.0 alloc=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_683"},"allocation_usd":125}] unalloc=0
+    dm=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_683"},"spend_usd":188.62,"qualifying_outcomes":38,"primary":{"name":"max_confirmed_outcomes","unit":"count","value":38,"status":"confirmed"},"secondary":{"name":"late_
+    q=Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters.
+  case_115 bud=125.0 alloc=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_704"},"allocation_usd":125}] unalloc=0
+    dm=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_704"},"spend_usd":801.44,"qualifying_outcomes":128,"primary":{"name":"max_confirmed_outcomes","unit":"count","value":128,"status":"confirmed"},"secondary":{"name":"lat
+    q=Which additional spend can we actually use for net fulfilled featured Apple units before the next operating cutoff? Count individual featured Apple un
+  case_128 bud=125.0 alloc=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_133"},"allocation_usd":125}] unalloc=0
+    dm=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_133"},"spend_usd":814.87,"qualifying_outcomes":91,"primary":{"name":"max_confirmed_outcomes","unit":"count","value":91,"status":"confirmed"},"secondary":{"name":"late_
+    q=Review the A/B report for net fulfilled featured Apple units. Can the team apply the proposed creative edit in Twin Cities before the next flight? Cou
+  case_131 bud=125.0 alloc=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_1125"},"allocation_usd":125}] unalloc=0
+    dm=[{"ad_variant_id":"ad_09","scope":{"scope_id":"scope_1125"},"spend_usd":815.2,"qualifying_outcomes":200,"primary":{"name":"max_confirmed_outcomes","unit":"count","value":200,"status":"confirmed"},"secondary":{"name":"lat
+    q=Can we use Best Buy to set an engagement target for the next creative test? Which client spend still makes sense for net fulfilled featured Apple unit
+
+Proposed comparisons count: 131
+  case_41: est=None avail=None fits_b=None fits_d=None arms=['Current ad_147', 'ad_147 with opening copy / visual hook edit']
+  case_47: est=None avail=None fits_b=None fits_d=None arms=['Current ad_162', 'ad_162 with opening copy / visual hook edit']
+  case_48: est=None avail=None fits_b=None fits_d=None arms=['Current ad_160', 'ad_160 with opening copy / visual hook edit']
+  case_50: est=50 avail=51 fits_b=True fits_d=True arms=['Current rollout creative', 'Single-element creative edit']
+  case_55: est=None avail=None fits_b=None fits_d=None arms=['Current ad_47', 'ad_47 with opening copy / visual hook edit']
+  case_71: est=None avail=None fits_b=None fits_d=None arms=['Current ad_201', 'ad_201 with video opening segment edit']
+  case_77: est=None avail=None fits_b=None fits_d=None arms=['Current ad_158', 'ad_158 with opening copy / visual hook edit']
+  case_78: est=None avail=None fits_b=None fits_d=None arms=['Current ad_219', 'ad_219 with opening copy / visual hook edit']

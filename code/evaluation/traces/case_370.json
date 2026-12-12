@@ -1,0 +1,194 @@
+{
+  "trace": {
+    "case_id": "case_370",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_370"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_370"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_370",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_370"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_370",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_884"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 80.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_883"
+        },
+        "spend_usd": 679.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_884"
+        },
+        "spend_usd": 679.84,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 328
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_370",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-03-25, secondary=eligible_fold8_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_883",
+        "detail": "Scope California (Instagram), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_884",
+        "detail": "Scope Texas (Instagram), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_309",
+        "detail": "Active limit for ad_41 in scope_883: $0.0 (Updated operations approval for inventory for eligible Fold8 switchers. Availability is local and cannot be transferred.)."
+      },
+      {
+        "source_id": "ad-limit_311",
+        "detail": "Active limit for ad_42 in scope_884: $80.0 (Approved local backup capacity.)."
+      },
+      {
+        "source_id": "delivery_1668",
+        "detail": "ad_41 in scope_883 on 2026-02-19: spend=$679.84, impressions=38339, clicks=1678."
+      },
+      {
+        "source_id": "outcome-report_3507",
+        "detail": "Qualifying outcome count=168 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1737",
+        "detail": "eligible_fold8_return_rate=7.94% (25/315, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1669",
+        "detail": "ad_42 in scope_884 on 2026-02-19: spend=$679.84, impressions=50046, clicks=1506."
+      },
+      {
+        "source_id": "outcome-report_3509",
+        "detail": "Qualifying outcome count=120 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1738",
+        "detail": "eligible_fold8_return_rate=4.88% (16/328, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_728",
+        "detail": "Peer delivery ad_44 in scope_265 on 2026-03-19 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1058",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_729",
+        "detail": "Peer delivery ad_44 in scope_266 on 2026-03-18 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1060",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2064",
+        "detail": "Peer delivery ad_44 in scope_1153 on 2026-03-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4338",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2143",
+        "detail": "Peer delivery ad_44 in scope_1209 on 2026-03-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4501",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Ad catalog record for ad_41 (Samsung, source=campaign, CTA=Learn More): \"Curious what happens to your group chats when you switch? See how conversations \""
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Ad catalog record for ad_42 (Samsung, source=campaign, CTA=Learn More): \"Share photos with your friends on different phones. See how Quick Share works on\""
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Peer ad catalog record for ad_44 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $80.0 to ad_42 in scope_884 ($80.0) based on settled cost_per_outcome and passing eligible_fold8_return_rate (<= 10.0%) as of 2026-03-25; left $80 unallocated."
+  }
+}

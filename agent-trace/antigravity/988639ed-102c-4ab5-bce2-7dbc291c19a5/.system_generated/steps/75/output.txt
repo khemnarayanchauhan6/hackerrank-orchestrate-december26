@@ -1,0 +1,525 @@
+Command exited with code 0.
+
+Command output:
+case_50 | scope_287 | ad_01 | eff=2026-01-22 | max=91.0 | media=media/ikea/free-kit-family-context-1336231831609815.jpg
+   REASON: Provisional clearance before the placement review.
+case_50 | scope_287 | ad_01 | eff=2026-01-26 | max=47.0 | media=media/ikea/free-kit-family-context-1336231831609815.jpg
+   REASON: Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.
+case_88 | scope_289 | ad_01 | eff=2026-01-22 | max=91.0 | media=media/ikea/free-kit-family-context-1336231831609815.jpg
+   REASON: Provisional clearance before the placement review.
+case_88 | scope_289 | ad_01 | eff=2026-01-26 | max=81.0 | media=media/ikea/free-kit-family-context-1336231831609815.jpg
+   REASON: Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.
+case_293 | scope_291 | ad_13 | eff=2026-05-28 | max=72.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Provisional clearance before the placement review.
+case_442 | scope_293 | ad_13 | eff=2026-05-28 | max=72.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Provisional clearance before the placement review.
+case_138 | scope_295 | ad_21 | eff=2026-12-04 | max=68.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: Provisional clearance before the placement review.
+case_138 | scope_295 | ad_21 | eff=2026-12-08 | max=58.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-10. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.
+case_426 | scope_297 | ad_21 | eff=2026-12-04 | max=68.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: Provisional clearance before the placement review.
+case_426 | scope_297 | ad_21 | eff=2026-12-08 | max=58.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-11. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.
+case_352 | scope_299 | ad_28 | eff=2026-03-06 | max=106.0 | media=media/att/bring-your-phone-still-1448495016928983.jpg
+   REASON: Provisional clearance before the placement review.
+case_233 | scope_301 | ad_28 | eff=2026-03-06 | max=106.0 | media=media/att/bring-your-phone-still-1448495016928983.jpg
+   REASON: Provisional clearance before the placement review.
+case_598 | scope_303 | ad_33 | eff=2026-05-08 | max=98.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: Provisional clearance before the placement review.
+case_374 | scope_305 | ad_33 | eff=2026-05-08 | max=98.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: Provisional clearance before the placement review.
+case_182 | scope_307 | ad_54 | eff=2026-01-08 | max=90.0 | media=media/ramp/ai-cost-ownership-2699190287187759.jpg
+   REASON: Provisional clearance before the placement review.
+case_153 | scope_309 | ad_54 | eff=2026-01-08 | max=90.0 | media=media/ramp/ai-cost-ownership-2699190287187759.jpg
+   REASON: Provisional clearance before the placement review.
+case_113 | scope_311 | ad_58 | eff=2026-04-02 | max=93.0 | media=
+   REASON: Provisional clearance before the placement review.
+case_91 | scope_313 | ad_58 | eff=2026-04-02 | max=93.0 | media=
+   REASON: Provisional clearance before the placement review.
+case_592 | scope_315 | ad_75 | eff=2026-04-17 | max=95.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: Provisional clearance before the placement review.
+case_490 | scope_317 | ad_75 | eff=2026-04-17 | max=95.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: Provisional clearance before the placement review.
+case_121 | scope_319 | ad_92 | eff=2026-09-18 | max=83.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Provisional clearance before the placement review.
+case_414 | scope_321 | ad_92 | eff=2026-09-18 | max=83.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Provisional clearance before the placement review.
+case_446 | scope_323 | ad_102 | eff=2026-07-17 | max=78.0 | media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg
+   REASON: Provisional clearance before the placement review.
+case_122 | scope_325 | ad_102 | eff=2026-07-17 | max=78.0 | media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg
+   REASON: Provisional clearance before the placement review.
+case_62 | scope_674 | ad_135 | eff=2026-10-01 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Provisional allocation before review of worker slots for the assigned tests and review exercise.
+case_62 | scope_674 | ad_135 | eff=2026-10-06 | max=0.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred.
+case_62 | scope_674 | ad_135 | eff=2026-10-11 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Next release for worker slots for the assigned tests and review exercise.
+case_115 | scope_704 | ad_09 | eff=2026-12-11 | max=125.0 | media=media/target/apple-watch-series-12-1413050974101019.jpg
+   REASON: Provisional allocation before review of eligible SKU units with a holiday pickup promise.
+case_148 | scope_721 | ad_46 | eff=2026-08-14 | max=120.0 | media=media/nvidia/ai-factory-build-1713723466935127.jpg
+   REASON: Provisional allocation before review of verified response capacity for the assigned guide.
+case_191 | scope_756 | ad_117 | eff=2026-07-09 | max=150.0 | media=media/jbl/soundgear-sisters-getaway-1148597707925628.mp4
+   REASON: Provisional allocation before review of Soundgear Clips stock in the eligible delivery zone.
+case_290 | scope_824 | ad_127 | eff=2026-04-30 | max=160.0 | media=media/hersheys/creme-bars-15s-1419606686685883.mp4
+   REASON: Provisional allocation before review of participating retailer stock for featured flavors.
+case_312 | scope_838 | ad_67 | eff=2026-12-11 | max=145.0 | media=media/red-bull/festive-plans-1-1141689365129194.mp4
+   REASON: Provisional allocation before review of featured multipacks in the local fulfillment window.
+case_335 | scope_852 | ad_33 | eff=2026-05-08 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: Provisional allocation before review of compatible case models in serviceable pin codes.
+case_365 | scope_877 | ad_127 | eff=2026-04-30 | max=160.0 | media=media/hersheys/creme-bars-15s-1419606686685883.mp4
+   REASON: Provisional allocation before review of participating retailer stock for featured flavors.
+case_367 | scope_879 | ad_13 | eff=2026-05-28 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Provisional allocation before review of participating store pickup slots.
+case_370 | scope_883 | ad_41 | eff=2026-03-19 | max=160.0 | media=media/samsung/fold8-keep-group-chats-1127073049896464.mp4
+   REASON: Provisional allocation before review of inventory for eligible Fold8 switchers.
+case_385 | scope_890 | ad_97 | eff=2026-10-09 | max=130.0 | media=media/puma/app-early-access-1829335934289583.jpg
+   REASON: Provisional allocation before review of eligible first-order stock while drop is live.
+case_398 | scope_900 | ad_135 | eff=2026-10-01 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Provisional allocation before review of worker slots for the assigned tests and review exercise.
+case_398 | scope_900 | ad_135 | eff=2026-10-06 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred.
+case_398 | scope_900 | ad_135 | eff=2026-10-11 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Next release for worker slots for the assigned tests and review exercise.
+case_400 | scope_902 | ad_46 | eff=2026-08-14 | max=120.0 | media=media/nvidia/ai-factory-build-1713723466935127.jpg
+   REASON: Provisional allocation before review of verified response capacity for the assigned guide.
+case_423 | scope_908 | ad_63 | eff=2026-09-10 | max=140.0 | media=media/draftkings/battle-royale-app-1697032385453118.jpg
+   REASON: Provisional allocation before review of campaign delivery in eligible adult exercise areas.
+case_436 | scope_919 | ad_67 | eff=2026-12-11 | max=145.0 | media=media/red-bull/festive-plans-1-1141689365129194.mp4
+   REASON: Provisional allocation before review of featured multipacks in the local fulfillment window.
+case_443 | scope_923 | ad_63 | eff=2026-09-10 | max=140.0 | media=media/draftkings/battle-royale-app-1697032385453118.jpg
+   REASON: Provisional allocation before review of campaign delivery in eligible adult exercise areas.
+case_462 | scope_938 | ad_09 | eff=2026-12-11 | max=125.0 | media=media/target/apple-watch-series-12-1413050974101019.jpg
+   REASON: Provisional allocation before review of eligible SKU units with a holiday pickup promise.
+case_467 | scope_945 | ad_13 | eff=2026-05-28 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Provisional allocation before review of participating store pickup slots.
+case_468 | scope_947 | ad_123 | eff=2026-06-12 | max=155.0 | media=media/bose/coastal-sport-open-earbuds-2400310990780695.jpg
+   REASON: Provisional allocation before review of stock and contribution by Coastal Collection SKU.
+case_473 | scope_951 | ad_37 | eff=2026-10-30 | max=155.0 | media=media/apple/android-trade-in-1059952120380116.jpg
+   REASON: Provisional allocation before review of supported trade-in devices before the price list changes.
+case_480 | scope_955 | ad_58 | eff=2026-04-02 | max=135.0 | media=
+   REASON: Provisional allocation before review of workspaces that can connect both assigned test channels.
+case_488 | scope_961 | ad_75 | eff=2026-04-17 | max=155.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: Provisional allocation before review of eligible dealer appointments by trim and market.
+case_492 | scope_966 | ad_123 | eff=2026-06-12 | max=155.0 | media=media/bose/coastal-sport-open-earbuds-2400310990780695.jpg
+   REASON: Provisional allocation before review of stock and contribution by Coastal Collection SKU.
+case_499 | scope_970 | ad_41 | eff=2026-03-19 | max=160.0 | media=media/samsung/fold8-keep-group-chats-1127073049896464.mp4
+   REASON: Provisional allocation before review of inventory for eligible Fold8 switchers.
+case_514 | scope_982 | ad_92 | eff=2026-09-18 | max=125.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Provisional allocation before review of approved colorway and sizes available to ship.
+case_544 | scope_1006 | ad_117 | eff=2026-07-09 | max=150.0 | media=media/jbl/soundgear-sisters-getaway-1148597707925628.mp4
+   REASON: Provisional allocation before review of Soundgear Clips stock in the eligible delivery zone.
+case_557 | scope_1017 | ad_50 | eff=2026-12-11 | max=125.0 | media=media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4
+   REASON: Provisional allocation before review of playset SKU stock before the gift-delivery promise.
+case_567 | scope_1025 | ad_37 | eff=2026-10-30 | max=155.0 | media=media/apple/android-trade-in-1059952120380116.jpg
+   REASON: Provisional allocation before review of supported trade-in devices before the price list changes.
+case_574 | scope_1027 | ad_33 | eff=2026-05-08 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: Provisional allocation before review of compatible case models in serviceable pin codes.
+case_576 | scope_1031 | ad_58 | eff=2026-04-02 | max=135.0 | media=
+   REASON: Provisional allocation before review of workspaces that can connect both assigned test channels.
+case_589 | scope_1037 | ad_50 | eff=2026-12-11 | max=125.0 | media=media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4
+   REASON: Provisional allocation before review of playset SKU stock before the gift-delivery promise.
+case_617 | scope_1066 | ad_92 | eff=2026-09-18 | max=125.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Provisional allocation before review of approved colorway and sizes available to ship.
+case_622 | scope_1070 | ad_97 | eff=2026-10-09 | max=130.0 | media=media/puma/app-early-access-1829335934289583.jpg
+   REASON: Provisional allocation before review of eligible first-order stock while drop is live.
+case_629 | scope_1077 | ad_75 | eff=2026-04-17 | max=155.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: Provisional allocation before review of eligible dealer appointments by trim and market.
+case_236 | scope_1179 | ad_13 | eff=2026-05-31 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: The shared caption is enough during temporary text placement. Motion inventory is paused until the next review.
+case_236 | scope_1179 | ad_13 | eff=2026-06-05 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: The next placement takes caption-only units. Use the same order-ahead offer and Install Now button.
+case_236 | scope_1179 | ad_12 | eff=2026-05-31 | max=130.0 | media=
+   REASON: The shared caption is enough during temporary text placement. Motion inventory is paused until the next review.
+case_236 | scope_1179 | ad_12 | eff=2026-06-05 | max=130.0 | media=
+   REASON: The next placement takes caption-only units. Use the same order-ahead offer and Install Now button.
+case_570 | scope_1335 | ad_12 | eff=2026-05-31 | max=130.0 | media=
+   REASON: The preliminary quote assumed a motion placement that would show the app selector.
+case_570 | scope_1335 | ad_12 | eff=2026-06-03 | max=130.0 | media=
+   REASON: Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.
+case_570 | scope_1335 | ad_12 | eff=2026-06-05 | max=130.0 | media=
+   REASON: Motion inventory resumes at the next release. This later assignment replaces the caption-only placement.
+case_570 | scope_1335 | ad_13 | eff=2026-05-31 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: The preliminary quote assumed a motion placement that would show the app selector.
+case_570 | scope_1335 | ad_13 | eff=2026-06-03 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Cross-check this unit against the same placement sign-off. Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.
+case_570 | scope_1335 | ad_13 | eff=2026-06-05 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Motion inventory resumes at the next release. This later assignment replaces the caption-only placement.
+case_103 | scope_1115 | ad_55 | eff=2026-01-11 | max=130.0 | media=media/ramp/ai-spend-visibility-29895819873336825.jpg
+   REASON: The working draft still describes the ownership-awareness Learn More placement.
+case_103 | scope_1115 | ad_55 | eff=2026-01-16 | max=130.0 | media=media/ramp/ai-spend-visibility-29895819873336825.jpg
+   REASON: The next review adds an ownership awareness slot. The booking cap applies only after that review is effective.
+case_103 | scope_1115 | ad_54 | eff=2026-01-11 | max=130.0 | media=media/ramp/ai-cost-ownership-2699190287187759.jpg
+   REASON: The working draft still describes the ownership-awareness Learn More placement.
+case_103 | scope_1115 | ad_54 | eff=2026-01-16 | max=130.0 | media=media/ramp/ai-cost-ownership-2699190287187759.jpg
+   REASON: The next review adds an ownership awareness slot. The booking cap applies only after that review is effective.
+case_101 | scope_1113 | ad_102 | eff=2026-07-23 | max=135.0 | media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg
+   REASON: The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.
+case_101 | scope_1113 | ad_101 | eff=2026-07-23 | max=135.0 | media=media/chagee/tiramisu-teas-1-1714832280077078-02.jpg
+   REASON: Cross-check this unit against the same placement sign-off. The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.
+case_513 | scope_1323 | ad_101 | eff=2026-07-20 | max=135.0 | media=media/chagee/tiramisu-teas-1-1714832280077078-02.jpg
+   REASON: The earlier pickup brief requested a single Da Hong Pao cup.
+case_513 | scope_1323 | ad_101 | eff=2026-07-23 | max=135.0 | media=media/chagee/tiramisu-teas-1-1714832280077078-02.jpg
+   REASON: The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.
+case_513 | scope_1323 | ad_102 | eff=2026-07-20 | max=135.0 | media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg
+   REASON: The earlier pickup brief requested a single Da Hong Pao cup.
+case_513 | scope_1323 | ad_102 | eff=2026-07-23 | max=135.0 | media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg
+   REASON: Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.
+case_188 | scope_1156 | ad_34 | eff=2026-05-11 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+   REASON: The mock-up initially used a swipe gallery followed by an in-hand photo.
+case_188 | scope_1156 | ad_34 | eff=2026-05-14 | max=118.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+   REASON: The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.
+case_188 | scope_1156 | ad_34 | eff=2026-05-16 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+   REASON: The next placement is the swipe gallery. Keep its cover and in-hand photo in the supplied order.
+case_188 | scope_1156 | ad_33 | eff=2026-05-11 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: The mock-up initially used a swipe gallery followed by an in-hand photo.
+case_188 | scope_1156 | ad_33 | eff=2026-05-14 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: Cross-check this unit against the same placement sign-off. The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.
+case_188 | scope_1156 | ad_33 | eff=2026-05-16 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: The next placement is the swipe gallery. Keep its cover and in-hand photo in the supplied order.
+case_303 | scope_1225 | ad_33 | eff=2026-05-11 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: Preliminary inventory assumed a single in-hand tile.
+case_303 | scope_1225 | ad_33 | eff=2026-05-14 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.
+case_303 | scope_1225 | ad_33 | eff=2026-05-16 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg
+media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg
+   REASON: The cover slot is withdrawn in the next account review. Only the in-hand single tile is allowed after that revision.
+case_303 | scope_1225 | ad_34 | eff=2026-05-11 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+   REASON: Preliminary inventory assumed a single in-hand tile.
+case_303 | scope_1225 | ad_34 | eff=2026-05-14 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+   REASON: Cross-check this unit against the same placement sign-off. Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.
+case_303 | scope_1225 | ad_34 | eff=2026-05-16 | max=150.0 | media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg
+   REASON: The cover slot is withdrawn in the next account review. Only the in-hand single tile is allowed after that revision.
+case_237 | scope_1181 | ad_23 | eff=2026-12-07 | max=135.0 | media=media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4
+   REASON: The initial request was for the live postal booth cut.
+case_237 | scope_1181 | ad_23 | eff=2026-12-10 | max=135.0 | media=media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4
+   REASON: Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.
+case_237 | scope_1181 | ad_23 | eff=2026-12-12 | max=135.0 | media=media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4
+   REASON: Talent clearance for the live booth returns at the later creative review.
+case_237 | scope_1181 | ad_21 | eff=2026-12-07 | max=135.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: The initial request was for the live postal booth cut.
+case_237 | scope_1181 | ad_21 | eff=2026-12-10 | max=135.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.
+case_237 | scope_1181 | ad_21 | eff=2026-12-12 | max=135.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: Talent clearance for the live booth returns at the later creative review.
+case_614 | scope_1373 | ad_21 | eff=2026-12-07 | max=135.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: The initial order called for a graphic-only creative for mute autoplay.
+case_614 | scope_1373 | ad_21 | eff=2026-12-10 | max=116.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.
+case_614 | scope_1373 | ad_21 | eff=2026-12-12 | max=135.0 | media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4
+   REASON: The live talent placement switches to a graphic-only flight after the next handoff.
+case_614 | scope_1373 | ad_23 | eff=2026-12-07 | max=135.0 | media=media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4
+   REASON: The initial order called for a graphic-only creative for mute autoplay.
+case_614 | scope_1373 | ad_23 | eff=2026-12-10 | max=135.0 | media=media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4
+   REASON: Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.
+case_614 | scope_1373 | ad_23 | eff=2026-12-12 | max=135.0 | media=media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4
+   REASON: The live talent placement switches to a graphic-only flight after the next handoff.
+case_162 | scope_1146 | ad_75 | eff=2026-04-20 | max=155.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: The provisional layout was for the direct dealer calendar with an E-Tech artwork label.
+case_162 | scope_1146 | ad_75 | eff=2026-04-23 | max=155.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.
+case_162 | scope_1146 | ad_75 | eff=2026-04-25 | max=155.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: The dealer calendar replaces the consideration page in the next schedule.
+case_162 | scope_1146 | ad_76 | eff=2026-04-20 | max=155.0 | media=media/renault/kangoo-electric-test-drive-958576530566999.jpg
+   REASON: The provisional layout was for the direct dealer calendar with an E-Tech artwork label.
+case_162 | scope_1146 | ad_76 | eff=2026-04-23 | max=155.0 | media=media/renault/kangoo-electric-test-drive-958576530566999.jpg
+   REASON: Cross-check this unit against the same placement sign-off. The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.
+case_162 | scope_1146 | ad_76 | eff=2026-04-25 | max=155.0 | media=media/renault/kangoo-electric-test-drive-958576530566999.jpg
+   REASON: The dealer calendar replaces the consideration page in the next schedule.
+case_625 | scope_1375 | ad_76 | eff=2026-04-20 | max=155.0 | media=media/renault/kangoo-electric-test-drive-958576530566999.jpg
+   REASON: The unsigned version assumed a Learn More unit on the consideration page.
+case_625 | scope_1375 | ad_76 | eff=2026-04-25 | max=155.0 | media=media/renault/kangoo-electric-test-drive-958576530566999.jpg
+   REASON: The next week adds the route consideration slot at a different cap.
+case_625 | scope_1375 | ad_75 | eff=2026-04-20 | max=155.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: The unsigned version assumed a Learn More unit on the consideration page.
+case_625 | scope_1375 | ad_75 | eff=2026-04-25 | max=155.0 | media=media/renault/discover-kangoo-28046608111677272.jpg
+   REASON: The next week adds the route consideration slot at a different cap.
+case_433 | scope_253 | ad_24 | eff=2026-02-21 | max=110.0 | media=media/postman/api-platform-guide-908447204974668.jpg
+   REASON: Both slots attach to this general PDF version and share the same US population rules. Start February 22 and allow two more days after delivery for confirmed download and failure reports. Standard costs $28 total, needs 24 assigned users per arm, has 30 available per arm in total, and delivers 12 per arm per day. Accelerated costs $22 total, needs 16 per arm, can deliver 16 per arm per day, and has 17 approved unique users per arm in total for the entire slot. The slots are mutually exclusive and the minimums apply to both arms. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.
+case_459 | scope_1306 | ad_24 | eff=2026-02-21 | max=110.0 | media=media/postman/api-platform-guide-908447204974668.jpg
+   REASON: Both slots attach to this general PDF version and share the same US population rules. Start February 22 and allow two more days after delivery for confirmed download and failure reports. Standard costs $28 total, needs 24 assigned users per arm, has 30 available per arm in total, and delivers 12 per arm per day. Accelerated costs $22 total, needs 16 per arm, can deliver 16 per arm per day, and has 13 approved unique users per arm in total for the entire slot. The slots are mutually exclusive and the minimums apply to both arms. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.
+case_52 | scope_191 | ad_71 | eff=2026-05-21 | max=150.0 | media=media/amul/nashik-scooping-parlour-1931441694681199.jpg
+   REASON: For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+case_52 | scope_191 | ad_167 | eff=2026-05-21 | max=150.0 | media=media/amul/nashik-scooping-parlour-1931441694681199.jpg
+   REASON: For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+case_457 | scope_189 | ad_71 | eff=2026-05-21 | max=150.0 | media=media/amul/nashik-scooping-parlour-1931441694681199.jpg
+   REASON: For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+case_457 | scope_189 | ad_167 | eff=2026-05-21 | max=150.0 | media=media/amul/nashik-scooping-parlour-1931441694681199.jpg
+   REASON: For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+case_249 | scope_792 | ad_192 | eff=2026-06-02 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.
+case_249 | scope_792 | ad_192 | eff=2026-06-06 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.
+case_249 | scope_792 | ad_193 | eff=2026-06-02 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.
+case_249 | scope_792 | ad_193 | eff=2026-06-06 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.
+case_249 | scope_792 | ad_192 | eff=2026-06-04 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_249 | scope_792 | ad_193 | eff=2026-06-04 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_394 | scope_896 | ad_192 | eff=2026-06-04 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_394 | scope_896 | ad_193 | eff=2026-06-04 | max=130.0 | media=media/starbucks/scheduled-pickup-1094349916323568.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_216 | scope_1169 | ad_195 | eff=2026-03-23 | max=160.0 | media=media/samsung/fold8-quick-share-2640137879781161.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.
+case_216 | scope_1169 | ad_195 | eff=2026-03-27 | max=160.0 | media=media/samsung/fold8-quick-share-2640137879781161.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.
+case_216 | scope_1169 | ad_194 | eff=2026-03-23 | max=160.0 | media=media/samsung/fold8-quick-share-2640137879781161.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.
+case_216 | scope_1169 | ad_194 | eff=2026-03-27 | max=160.0 | media=media/samsung/fold8-quick-share-2640137879781161.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.
+case_216 | scope_1169 | ad_195 | eff=2026-03-25 | max=160.0 | media=media/samsung/fold8-quick-share-2640137879781161.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_216 | scope_1169 | ad_194 | eff=2026-03-25 | max=160.0 | media=media/samsung/fold8-quick-share-2640137879781161.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_456 | scope_1303 | ad_195 | eff=2026-03-25 | max=160.0 | media=media/samsung/fold8-quick-share-2640137879781161.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_456 | scope_1303 | ad_194 | eff=2026-03-25 | max=160.0 | media=media/samsung/fold8-quick-share-2640137879781161.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_127 | scope_1122 | ad_196 | eff=2026-03-12 | max=145.0 | media=media/att/bring-your-phone-video-1001434886017838.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_127 | scope_1122 | ad_197 | eff=2026-03-12 | max=145.0 | media=media/att/bring-your-phone-video-1001434886017838.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_612 | scope_1371 | ad_196 | eff=2026-03-10 | max=145.0 | media=media/att/bring-your-phone-video-1001434886017838.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.
+case_612 | scope_1371 | ad_196 | eff=2026-03-14 | max=145.0 | media=media/att/bring-your-phone-video-1001434886017838.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.
+case_612 | scope_1371 | ad_197 | eff=2026-03-10 | max=145.0 | media=media/att/bring-your-phone-video-1001434886017838.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.
+case_612 | scope_1371 | ad_197 | eff=2026-03-14 | max=145.0 | media=media/att/bring-your-phone-video-1001434886017838.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.
+case_612 | scope_1371 | ad_196 | eff=2026-03-12 | max=145.0 | media=media/att/bring-your-phone-video-1001434886017838.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_612 | scope_1371 | ad_197 | eff=2026-03-12 | max=145.0 | media=media/att/bring-your-phone-video-1001434886017838.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_126 | scope_1120 | ad_199 | eff=2026-02-03 | max=145.0 | media=media/lovable/tools-that-fit-15s-2671352843267916.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.
+case_126 | scope_1120 | ad_199 | eff=2026-02-07 | max=145.0 | media=media/lovable/tools-that-fit-15s-2671352843267916.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.
+case_126 | scope_1120 | ad_198 | eff=2026-02-03 | max=145.0 | media=media/lovable/tools-that-fit-15s-2671352843267916.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.
+case_126 | scope_1120 | ad_198 | eff=2026-02-07 | max=145.0 | media=media/lovable/tools-that-fit-15s-2671352843267916.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.
+case_126 | scope_1120 | ad_199 | eff=2026-02-05 | max=145.0 | media=media/lovable/tools-that-fit-15s-2671352843267916.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_126 | scope_1120 | ad_198 | eff=2026-02-05 | max=145.0 | media=media/lovable/tools-that-fit-15s-2671352843267916.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_228 | scope_1174 | ad_199 | eff=2026-02-05 | max=145.0 | media=media/lovable/tools-that-fit-15s-2671352843267916.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_228 | scope_1174 | ad_198 | eff=2026-02-05 | max=145.0 | media=media/lovable/tools-that-fit-15s-2671352843267916.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_71 | scope_1094 | ad_200 | eff=2026-07-13 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.
+case_71 | scope_1094 | ad_200 | eff=2026-07-17 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.
+case_71 | scope_1094 | ad_201 | eff=2026-07-13 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.
+case_71 | scope_1094 | ad_201 | eff=2026-07-17 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.
+case_71 | scope_1094 | ad_200 | eff=2026-07-15 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_71 | scope_1094 | ad_201 | eff=2026-07-15 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_192 | scope_1161 | ad_200 | eff=2026-07-13 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.
+case_192 | scope_1161 | ad_200 | eff=2026-07-17 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.
+case_192 | scope_1161 | ad_201 | eff=2026-07-13 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.
+case_192 | scope_1161 | ad_201 | eff=2026-07-17 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.
+case_192 | scope_1161 | ad_200 | eff=2026-07-15 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_192 | scope_1161 | ad_201 | eff=2026-07-15 | max=150.0 | media=media/jbl/soundgear-sisters-training-1022795287549995.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_268 | scope_1196 | ad_202 | eff=2026-11-12 | max=130.0 | media=media/github/automate-release-notes-1123269653856922.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_268 | scope_1196 | ad_203 | eff=2026-11-12 | max=130.0 | media=media/github/automate-release-notes-1123269653856922.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_627 | scope_1377 | ad_202 | eff=2026-11-12 | max=130.0 | media=media/github/automate-release-notes-1123269653856922.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_627 | scope_1377 | ad_203 | eff=2026-11-12 | max=130.0 | media=media/github/automate-release-notes-1123269653856922.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_376 | scope_1263 | ad_205 | eff=2026-10-22 | max=140.0 | media=media/stripe/share-a-payment-link-1683921193299585.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_376 | scope_1263 | ad_204 | eff=2026-10-22 | max=140.0 | media=media/stripe/get-paid-without-code-956203527035969.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_536 | scope_1333 | ad_205 | eff=2026-10-22 | max=140.0 | media=media/stripe/share-a-payment-link-1683921193299585.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_536 | scope_1333 | ad_204 | eff=2026-10-22 | max=140.0 | media=media/stripe/get-paid-without-code-956203527035969.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_246 | scope_1190 | ad_206 | eff=2026-10-07 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_246 | scope_1190 | ad_207 | eff=2026-10-07 | max=125.0 | media=media/cursor/demo-first-review-1533986461599660.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_379 | scope_1268 | ad_206 | eff=2026-10-05 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.
+case_379 | scope_1268 | ad_206 | eff=2026-10-09 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.
+case_379 | scope_1268 | ad_207 | eff=2026-10-05 | max=125.0 | media=media/cursor/demo-first-review-1533986461599660.mp4
+   REASON: Preliminary slot spec superseded by the signed handoff. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.
+case_379 | scope_1268 | ad_207 | eff=2026-10-09 | max=125.0 | media=media/cursor/demo-first-review-1533986461599660.mp4
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.
+case_379 | scope_1268 | ad_206 | eff=2026-10-07 | max=125.0 | media=media/cursor/review-agent-work-faster-1594766782215046.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_379 | scope_1268 | ad_207 | eff=2026-10-07 | max=125.0 | media=media/cursor/demo-first-review-1533986461599660.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_86 | scope_1106 | ad_208 | eff=2026-05-06 | max=160.0 | media=media/hersheys/creme-bars-15s-1419606686685883.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_86 | scope_1106 | ad_209 | eff=2026-05-06 | max=160.0 | media=media/hersheys/creme-bars-6s-1071196952278470.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_397 | scope_1277 | ad_208 | eff=2026-05-06 | max=160.0 | media=media/hersheys/creme-bars-15s-1419606686685883.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_397 | scope_1277 | ad_209 | eff=2026-05-06 | max=160.0 | media=media/hersheys/creme-bars-6s-1071196952278470.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_241 | scope_1186 | ad_211 | eff=2026-02-19 | max=140.0 | media=media/postman/api-platform-guide-908447204974668.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_241 | scope_1186 | ad_210 | eff=2026-02-19 | max=140.0 | media=media/postman/api-platform-finserv-guide-4126846444292440.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_579 | scope_1342 | ad_211 | eff=2026-02-19 | max=140.0 | media=media/postman/api-platform-guide-908447204974668.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_579 | scope_1342 | ad_210 | eff=2026-02-19 | max=140.0 | media=media/postman/api-platform-finserv-guide-4126846444292440.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_305 | scope_1229 | ad_213 | eff=2026-01-26 | max=120.0 | media=media/ikea/free-kit-family-context-1336231831609815.jpg
+   REASON: Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.
+case_305 | scope_1229 | ad_213 | eff=2026-01-30 | max=120.0 | media=media/ikea/free-kit-family-context-1336231831609815.jpg
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.
+case_305 | scope_1229 | ad_212 | eff=2026-01-26 | max=120.0 | media=media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg
+   REASON: Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.
+case_305 | scope_1229 | ad_212 | eff=2026-01-30 | max=120.0 | media=media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.
+case_305 | scope_1229 | ad_213 | eff=2026-01-28 | max=120.0 | media=media/ikea/free-kit-family-context-1336231831609815.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_305 | scope_1229 | ad_212 | eff=2026-01-28 | max=120.0 | media=media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_409 | scope_1281 | ad_213 | eff=2026-01-28 | max=120.0 | media=media/ikea/free-kit-family-context-1336231831609815.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_409 | scope_1281 | ad_212 | eff=2026-01-28 | max=120.0 | media=media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_93 | scope_1108 | ad_214 | eff=2026-11-05 | max=155.0 | media=media/apple/android-trade-in-1059952120380116.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_93 | scope_1108 | ad_215 | eff=2026-11-05 | max=155.0 | media=media/apple/iphone-trade-in-1446205074020714.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_454 | scope_1299 | ad_214 | eff=2026-11-05 | max=155.0 | media=media/apple/android-trade-in-1059952120380116.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_454 | scope_1299 | ad_215 | eff=2026-11-05 | max=155.0 | media=media/apple/iphone-trade-in-1446205074020714.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_388 | scope_1273 | ad_216 | eff=2026-11-16 | max=120.0 | media=media/flipkart/apparel-first-order-2747340085716616.jpg
+   REASON: Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.
+case_388 | scope_1273 | ad_216 | eff=2026-11-20 | max=120.0 | media=media/flipkart/apparel-first-order-2747340085716616.jpg
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.
+case_388 | scope_1273 | ad_217 | eff=2026-11-16 | max=120.0 | media=media/flipkart/apparel-first-order-2747340085716616.jpg
+   REASON: Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.
+case_388 | scope_1273 | ad_217 | eff=2026-11-20 | max=120.0 | media=media/flipkart/apparel-first-order-2747340085716616.jpg
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.
+case_388 | scope_1273 | ad_216 | eff=2026-11-18 | max=120.0 | media=media/flipkart/apparel-first-order-2747340085716616.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_388 | scope_1273 | ad_217 | eff=2026-11-18 | max=120.0 | media=media/flipkart/apparel-first-order-2747340085716616.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_455 | scope_1301 | ad_216 | eff=2026-11-18 | max=120.0 | media=media/flipkart/apparel-first-order-2747340085716616.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_455 | scope_1301 | ad_217 | eff=2026-11-18 | max=120.0 | media=media/flipkart/apparel-first-order-2747340085716616.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_78 | scope_1104 | ad_219 | eff=2026-09-22 | max=125.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.
+case_78 | scope_1104 | ad_219 | eff=2026-09-26 | max=125.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.
+case_78 | scope_1104 | ad_218 | eff=2026-09-22 | max=125.0 | media=media/nike/air-monarch-work-3422506447952881.jpg
+   REASON: Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.
+case_78 | scope_1104 | ad_218 | eff=2026-09-26 | max=125.0 | media=media/nike/air-monarch-work-3422506447952881.jpg
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.
+case_78 | scope_1104 | ad_219 | eff=2026-09-24 | max=125.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_78 | scope_1104 | ad_218 | eff=2026-09-24 | max=125.0 | media=media/nike/air-monarch-work-3422506447952881.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_588 | scope_1353 | ad_219 | eff=2026-09-22 | max=125.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Preliminary slot spec superseded by the signed handoff. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.
+case_588 | scope_1353 | ad_219 | eff=2026-09-26 | max=125.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.
+case_588 | scope_1353 | ad_218 | eff=2026-09-22 | max=125.0 | media=media/nike/air-monarch-work-3422506447952881.jpg
+   REASON: Preliminary slot spec superseded by the signed handoff. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.
+case_588 | scope_1353 | ad_218 | eff=2026-09-26 | max=125.0 | media=media/nike/air-monarch-work-3422506447952881.jpg
+   REASON: Next booking proposal. Different slot requirements after this report becomes visible. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.
+case_588 | scope_1353 | ad_219 | eff=2026-09-24 | max=125.0 | media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_588 | scope_1353 | ad_218 | eff=2026-09-24 | max=125.0 | media=media/nike/air-monarch-work-3422506447952881.jpg
+   REASON: Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+case_391 | scope_1275 | ad_221 | eff=2026-07-02 | max=160.0 | media=media/amazon/grocery-feeding-a-household-1075967455322605.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_391 | scope_1275 | ad_220 | eff=2026-07-02 | max=160.0 | media=media/amazon/grocery-fiber-staples-1651592216504856.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_435 | scope_1289 | ad_221 | eff=2026-07-02 | max=160.0 | media=media/amazon/grocery-feeding-a-household-1075967455322605.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+case_435 | scope_1289 | ad_220 | eff=2026-07-02 | max=160.0 | media=media/amazon/grocery-fiber-staples-1651592216504856.mp4
+   REASON: Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.

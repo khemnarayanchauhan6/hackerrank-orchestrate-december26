@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 4
+    rows = con.execute('SELECT DISTINCT reason FROM ad_limits WHERE reason LIKE " %handoff%\
+                       ^
+SyntaxError: unterminated string literal (detected at line 4)

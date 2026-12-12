@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+IMG media/nike/air-monarch-on-and-off-field-1362780035846833.jpg: 600x600, mean_rgb=[237.6, 238.0, 239.4], bright=0.897, dark=0.026
+IMG media/nike/air-monarch-work-3422506447952881.jpg: 600x600, mean_rgb=[208.2, 208.2, 208.2], bright=0.780, dark=0.181
+IMG media/chagee/tiramisu-teas-1-1714832280077078-01.jpg: 480x600, mean_rgb=[186.4, 170.9, 162.0], bright=0.657, dark=0.174
+IMG media/chagee/tiramisu-teas-1-1714832280077078-02.jpg: 480x600, mean_rgb=[169.2, 160.1, 150.5], bright=0.594, dark=0.259
+IMG media/amul/nashik-scooping-parlour-1931441694681199.jpg: 480x600, mean_rgb=[102.3, 126.8, 172.9], bright=0.287, dark=0.008
+VID media/jbl/soundgear-sisters-training-1022795287549995.mp4: 360x640, fps=30.00, frames=1618, dur=53.93s
+  seg 400-4400ms: mean_rgb=[124.1, 104.1, 72.9], motion=41.29
+  seg 31700-35800ms: mean_rgb=[116.3, 112.0, 121.9], motion=69.60

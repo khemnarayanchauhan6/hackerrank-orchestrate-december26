@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_503",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_503"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_503"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_503",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_503"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_503",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_186",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "spend_usd": 324.68,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 309
+        }
+      },
+      {
+        "ad_variant_id": "ad_186",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "spend_usd": 324.68,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 384
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_186",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Run the starter tests before submitting your first agent-change review.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Run the starter tests before submitting your first agent-change review",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_186"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_503",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Open the starter exercise” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cursor control ran on LinkedIn feed in Northeast on 2026-08-03."
+        ],
+        "finding": "arm_01 (ad_135, deliveries=delivery_704): $324.68 spend, 48 outcomes ($6.76/outcome), secondary 10.68% (33/309, pass); arm_02 (ad_186, deliveries=delivery_705): $324.68 spend, 104 outcomes ($3.12/outcome), secondary 11.46% (44/384, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_186",
+          "ad_186 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and first_exercise_test_failure_rate remains at or below 12.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_503",
+        "detail": "Objective=cost_per_outcome, budget=$125.0, cutoff=2026-10-09, secondary=first_exercise_test_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_246",
+        "detail": "Scope Northeast (LinkedIn), eligible=1, max_spend_usd=125.0."
+      },
+      {
+        "source_id": "scope_247",
+        "detail": "Scope West Coast (LinkedIn), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_704",
+        "detail": "ad_135 in scope_246 on 2026-08-03: spend=$324.68, impressions=18306, clicks=684."
+      },
+      {
+        "source_id": "outcome-report_1464",
+        "detail": "Qualifying outcome count=48 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_802",
+        "detail": "first_exercise_test_failure_rate=10.68% (33/309, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_705",
+        "detail": "ad_186 in scope_246 on 2026-08-03: spend=$324.68, impressions=18306, clicks=915."
+      },
+      {
+        "source_id": "outcome-report_1466",
+        "detail": "Qualifying outcome count=104 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_803",
+        "detail": "first_exercise_test_failure_rate=11.46% (44/384, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_706",
+        "detail": "ad_136 in scope_247 on 2026-08-03: spend=$276.0, impressions=19648, clicks=1377."
+      },
+      {
+        "source_id": "outcome-report_1468",
+        "detail": "Qualifying outcome count=124 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_804",
+        "detail": "first_exercise_test_failure_rate=11.2% (56/500, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_503",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad catalog record for ad_135 (Cursor, source=campaign, CTA=Open the starter exercise): \"Run one prompt across multiple models. Pick the best output, then ship. Review y\""
+      },
+      {
+        "source_id": "ad_186",
+        "detail": "Ad catalog record for ad_186 (Cursor, source=campaign, CTA=Learn More): \"Run the starter tests before submitting your first agent-change review.\nRun one \""
+      }
+    ],
+    "rationale": "Allocated $125.0 to ad_186 in scope_246 ($125.0) based on settled cost_per_outcome and passing first_exercise_test_failure_rate (<= 12.0%) as of 2026-10-09; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

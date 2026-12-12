@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 44
+    print(f'Pattern (case={cid}, event_req={cases.get(cid,{}).get(" success_event\)}):')
+                                                                  ^
+SyntaxError: unterminated string literal (detected at line 44)

@@ -1,0 +1,162 @@
+{
+  "trace": {
+    "case_id": "case_553",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_553"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_553"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_553",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_553"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_553",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "spend_usd": 386.16,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 12.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 375
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "spend_usd": 386.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 390
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_553",
+        "detail": "Objective=cost_per_outcome, budget=$130.0, cutoff=2026-11-15, secondary=workflow_verification_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_615",
+        "detail": "Scope Northeast (YouTube), eligible=1, max_spend_usd=130.0."
+      },
+      {
+        "source_id": "scope_616",
+        "detail": "Scope West Coast (YouTube), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1251",
+        "detail": "ad_139 in scope_615 on 2026-09-25: spend=$386.16, impressions=36715, clicks=908."
+      },
+      {
+        "source_id": "outcome-report_2624",
+        "detail": "Qualifying outcome count=84 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1320",
+        "detail": "workflow_verification_failure_rate=12.0% (45/375, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1252",
+        "detail": "ad_140 in scope_615 on 2026-09-25: spend=$386.16, impressions=29408, clicks=1223."
+      },
+      {
+        "source_id": "outcome-report_2626",
+        "detail": "Qualifying outcome count=64 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1321",
+        "detail": "workflow_verification_failure_rate=10.0% (39/390, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1253",
+        "detail": "ad_139 in scope_616 on 2026-09-13: spend=$482.72, impressions=45761, clicks=1108."
+      },
+      {
+        "source_id": "outcome-report_2628",
+        "detail": "Qualifying outcome count=108 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1322",
+        "detail": "workflow_verification_failure_rate=11.0% (44/400, status=confirmed)."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad catalog record for ad_139 (GitHub, source=campaign, CTA=Download): \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps\""
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad catalog record for ad_140 (GitHub, source=campaign, CTA=Download): \"Install the GitHub Copilot app, open the assigned workflow in your practice orga\""
+      }
+    ],
+    "rationale": "Allocated $130.0 to ad_139 in scope_615 ($130.0) based on settled cost_per_outcome and passing workflow_verification_failure_rate (<= 12.0%) as of 2026-11-15; left $0 unallocated."
+  }
+}

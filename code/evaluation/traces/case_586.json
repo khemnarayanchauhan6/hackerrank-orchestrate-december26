@@ -1,0 +1,218 @@
+{
+  "trace": {
+    "case_id": "case_586",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_586"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_586"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_586",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_586"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_586",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 139.0
+      }
+    ],
+    "unallocated_budget_usd": 16.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 96.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 415
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 120.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 392
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_586",
+        "detail": "Objective=max_confirmed_outcomes, budget=$155.0, cutoff=2026-04-24, secondary=dealer_no_show_rate <= 18.0%."
+      },
+      {
+        "source_id": "scope_638",
+        "detail": "Scope Greater London (Instagram), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_639",
+        "detail": "Scope Lyon (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_728",
+        "detail": "Active limit for ad_75 in scope_638: $139.0 (Signed indivisible booking for the next flight: $139 total, one market and ad. This is the full block price, not a per-a)."
+      },
+      {
+        "source_id": "ad-limit_730",
+        "detail": "Active limit for ad_76 in scope_638: $73.0 (Signed indivisible booking for the next flight: $73 total, one market and ad. This is the full block price, not a per-ar)."
+      },
+      {
+        "source_id": "delivery_1287",
+        "detail": "ad_75 in scope_638 on 2025-10-01: spend=$454.8, impressions=41694, clicks=1922."
+      },
+      {
+        "source_id": "outcome-report_2708",
+        "detail": "Qualifying outcome count=96 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1356",
+        "detail": "dealer_no_show_rate=15.66% (65/415, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1288",
+        "detail": "ad_76 in scope_638 on 2025-10-01: spend=$454.8, impressions=55548, clicks=1541."
+      },
+      {
+        "source_id": "outcome-report_2707",
+        "detail": "Qualifying outcome count=120 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1357",
+        "detail": "dealer_no_show_rate=15.31% (60/392, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1289",
+        "detail": "ad_75 in scope_639 on 2025-10-01: spend=$454.8, impressions=51195, clicks=2471."
+      },
+      {
+        "source_id": "outcome-report_2710",
+        "detail": "Qualifying outcome count=186 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1358",
+        "detail": "dealer_no_show_rate=15.38% (84/546, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_730",
+        "detail": "Peer delivery ad_77 in scope_267 on 2026-04-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1062",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_731",
+        "detail": "Peer delivery ad_77 in scope_268 on 2026-04-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1064",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_732",
+        "detail": "Peer delivery ad_78 in scope_269 on 2026-04-13 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1066",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_733",
+        "detail": "Peer delivery ad_78 in scope_270 on 2026-04-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1068",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2211",
+        "detail": "Peer delivery ad_78 in scope_1260 on 2026-04-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4647",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Ad catalog record for ad_75 (Renault, source=campaign, CTA=Learn More): \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at \""
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Ad catalog record for ad_76 (Renault, source=campaign, CTA=Book Now): \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating\""
+      },
+      {
+        "source_id": "ad_77",
+        "detail": "Peer ad catalog record for ad_77 cited as benchmark context."
+      },
+      {
+        "source_id": "ad_78",
+        "detail": "Peer ad catalog record for ad_78 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $139.0 to ad_75 in scope_638 ($139.0) based on settled max_confirmed_outcomes and passing dealer_no_show_rate (<= 18.0%) as of 2026-04-24; left $16 unallocated."
+  }
+}

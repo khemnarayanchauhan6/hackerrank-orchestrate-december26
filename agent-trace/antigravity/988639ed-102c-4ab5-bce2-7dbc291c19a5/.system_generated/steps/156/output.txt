@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 1
+    import sqlite3; con=sqlite3.connect('dataset/ad_limits.sqlite'); print([r for r in con.execute('SELECT limit_id, scope_id, ad_id, reason FROM ad_limits WHERE reason LIKE " %accepts exactly one%\').fetchall()]);
+                                                                                                   ^
+SyntaxError: unterminated string literal (detected at line 1); perhaps you escaped the end quote?

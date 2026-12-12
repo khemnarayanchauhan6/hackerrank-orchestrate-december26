@@ -1,0 +1,252 @@
+{
+  "trace": {
+    "case_id": "case_86",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_86"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_86"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_86",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_86"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_86",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_209",
+        "element": "video opening segment",
+        "proposed_change": "Test opening with the high-engagement segment (00:02.2–00:03.1) while holding copy, CTA, and audience fixed.",
+        "reference": "00:02.2–00:03.1",
+        "reason": "Later segment drew 0.84 CTA clicks per 100 starts vs 0.39 in the opening (00:00–00:01).",
+        "source_id": "video-segment_605"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_86",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_209, deliveries=delivery_1996): $791.44 spend, 75 outcomes ($10.55/outcome), secondary 7.41% (32/432, pass); arm_02 (ad_208, deliveries=delivery_1995): $791.44 spend, 101 outcomes ($7.84/outcome), secondary 6.52% (24/368, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_209",
+          "ad_209 with video opening segment edit"
+        ],
+        "varied": [
+          "video opening segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and featured_bar_substitution_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_86",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-05-07, secondary=featured_bar_substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1106",
+        "detail": "Scope Northeast (YouTube), eligible=1, max_spend_usd=160.0."
+      },
+      {
+        "source_id": "scope_1107",
+        "detail": "Scope Midwest (YouTube), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_867",
+        "detail": "Active limit for ad_208 in scope_1106: $160.0 (Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the ba)."
+      },
+      {
+        "source_id": "ad-limit_868",
+        "detail": "Active limit for ad_209 in scope_1106: $160.0 (Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the ba)."
+      },
+      {
+        "source_id": "delivery_1995",
+        "detail": "ad_208 in scope_1106 on 2026-04-24: spend=$791.44, impressions=65523, clicks=1581."
+      },
+      {
+        "source_id": "outcome-report_5250",
+        "detail": "Qualifying outcome count=101 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2059",
+        "detail": "featured_bar_substitution_rate=6.52% (24/368, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1996",
+        "detail": "ad_209 in scope_1106 on 2026-04-24: spend=$791.44, impressions=68196, clicks=2059."
+      },
+      {
+        "source_id": "outcome-report_5251",
+        "detail": "Qualifying outcome count=75 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2060",
+        "detail": "featured_bar_substitution_rate=7.41% (32/432, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1997",
+        "detail": "ad_130 in scope_1107 on 2026-04-10: spend=$835.44, impressions=78368, clicks=3713."
+      },
+      {
+        "source_id": "outcome-report_4196",
+        "detail": "Qualifying outcome count=168 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2061",
+        "detail": "featured_bar_substitution_rate=7.19% (80/1112, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_86",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_208",
+        "detail": "Ad catalog record for ad_208 (Hershey’s, source=campaign, CTA=Shop Now): \"Check which featured HERSHEY’S Creme Bars are available at a participating retai\""
+      },
+      {
+        "source_id": "ad_209",
+        "detail": "Ad catalog record for ad_209 (Hershey’s, source=campaign, CTA=Shop Now): \"Check which featured HERSHEY’S Creme Bars are available at a participating retai\""
+      },
+      {
+        "source_id": "video-segment_605",
+        "detail": "Video segment evidence for the video opening segment recommendation on ad_209."
+      },
+      {
+        "source_id": "video-segment_606",
+        "detail": "Video segment 00:00–00:01 for ad_208: 0.31 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_607",
+        "detail": "Video segment 00:01–00:02.2 for ad_208: 0.66 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_608",
+        "detail": "Video segment 00:02.2–00:03.1 for ad_208: 0.67 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_603",
+        "detail": "Video segment 00:00–00:01 for ad_209: 0.39 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_604",
+        "detail": "Video segment 00:01–00:02.2 for ad_209: 0.82 CTA clicks per 100 starts."
+      }
+    ],
+    "rationale": "Allocated $160.0 to ad_208 in scope_1106 ($160.0) based on settled cost_per_outcome and passing featured_bar_substitution_rate (<= 10.0%) as of 2026-05-07; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

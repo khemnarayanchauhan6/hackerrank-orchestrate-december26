@@ -1,0 +1,288 @@
+{
+  "trace": {
+    "case_id": "case_538",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_538"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_538"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_538",
+          "count": 4
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_538"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_538",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 549
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 232
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 712
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 456
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_538",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-12-12, secondary=rejected_eligible_area_claim_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_998",
+        "detail": "Scope Greater London (Facebook), eligible=1, max_spend_usd=0.0."
+      },
+      {
+        "source_id": "scope_999",
+        "detail": "Scope Greater London (Facebook), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_1000",
+        "detail": "Scope West Midlands (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1832",
+        "detail": "ad_21 in scope_998 on 2026-11-24: spend=$533.84, impressions=48968, clicks=983."
+      },
+      {
+        "source_id": "outcome-report_3851",
+        "detail": "Qualifying outcome count=136 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1901",
+        "detail": "rejected_eligible_area_claim_rate=4.92% (27/549, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1833",
+        "detail": "ad_23 in scope_998 on 2026-11-24: spend=$533.84, impressions=39486, clicks=870."
+      },
+      {
+        "source_id": "outcome-report_3853",
+        "detail": "Qualifying outcome count=72 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1902",
+        "detail": "rejected_eligible_area_claim_rate=3.45% (8/232, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1834",
+        "detail": "ad_21 in scope_999 on 2026-11-24: spend=$533.84, impressions=42585, clicks=1143."
+      },
+      {
+        "source_id": "outcome-report_3855",
+        "detail": "Qualifying outcome count=64 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1903",
+        "detail": "rejected_eligible_area_claim_rate=5.62% (40/712, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1835",
+        "detail": "ad_23 in scope_999 on 2026-11-24: spend=$533.84, impressions=35730, clicks=1239."
+      },
+      {
+        "source_id": "outcome-report_3857",
+        "detail": "Qualifying outcome count=168 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1904",
+        "detail": "rejected_eligible_area_claim_rate=3.51% (16/456, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1836",
+        "detail": "ad_21 in scope_1000 on 2026-11-24: spend=$1423.6, impressions=95912, clicks=2453."
+      },
+      {
+        "source_id": "outcome-report_3859",
+        "detail": "Qualifying outcome count=160 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1905",
+        "detail": "rejected_eligible_area_claim_rate=4.69% (24/512, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1837",
+        "detail": "ad_23 in scope_1000 on 2026-11-24: spend=$1008.32, impressions=75640, clicks=2048."
+      },
+      {
+        "source_id": "outcome-report_3861",
+        "detail": "Qualifying outcome count=232 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1906",
+        "detail": "rejected_eligible_area_claim_rate=5.0% (32/640, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_726",
+        "detail": "Peer delivery ad_20 in scope_263 on 2026-12-01 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1054",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_727",
+        "detail": "Peer delivery ad_20 in scope_264 on 2026-12-03 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1056",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2050",
+        "detail": "Peer delivery ad_20 in scope_1143 on 2026-12-02 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4308",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2096",
+        "detail": "Peer delivery ad_20 in scope_1176 on 2026-12-02 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4404",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Ad catalog record for ad_21 (Cadbury, source=campaign, CTA=Learn More): \"What if you could send a free gift, in secret, to someone special? Look out for \""
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Ad catalog record for ad_23 (Cadbury, source=campaign, CTA=Learn More): \"What if you could send a free gift, in secret, to someone special? Look out for \""
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Peer ad catalog record for ad_20 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_23 in scope_999 ($135.0) based on settled cost_per_outcome and passing rejected_eligible_area_claim_rate (<= 8.0%) as of 2026-12-12; left $0 unallocated."
+  }
+}

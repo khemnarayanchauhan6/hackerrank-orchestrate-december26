@@ -1,0 +1,228 @@
+{
+  "trace": {
+    "case_id": "case_305",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_305"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_305"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_305",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_305"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_305",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 476
+        }
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 357
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_212",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_212"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_305",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_213, deliveries=delivery_2166): $689.43 spend, 49 outcomes ($14.07/outcome), secondary 8.82% (42/476, pass); arm_02 (ad_212, deliveries=delivery_2167): $689.43 spend, 36 outcomes ($19.15/outcome), secondary 9.8% (35/357, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_212",
+          "ad_212 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and kit_eligibility_rejection_rate remains at or below 12.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_305",
+        "detail": "Objective=cost_per_outcome, budget=$120.0, cutoff=2026-01-29, secondary=kit_eligibility_rejection_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_1229",
+        "detail": "Scope New York City (Google Ads), eligible=1, max_spend_usd=120.0."
+      },
+      {
+        "source_id": "scope_1230",
+        "detail": "Scope Chicago (Google Ads), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_892",
+        "detail": "Active limit for ad_212 in scope_1229: $120.0 (Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written a)."
+      },
+      {
+        "source_id": "ad-limit_891",
+        "detail": "Active limit for ad_213 in scope_1229: $120.0 (Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written a)."
+      },
+      {
+        "source_id": "delivery_2166",
+        "detail": "ad_213 in scope_1229 on 2026-01-02: spend=$689.43, impressions=61055, clicks=1192."
+      },
+      {
+        "source_id": "outcome-report_5258",
+        "detail": "Qualifying outcome count=49 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2206",
+        "detail": "kit_eligibility_rejection_rate=8.82% (42/476, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2167",
+        "detail": "ad_212 in scope_1229 on 2026-01-02: spend=$689.43, impressions=57679, clicks=1258."
+      },
+      {
+        "source_id": "outcome-report_5259",
+        "detail": "Qualifying outcome count=36 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2207",
+        "detail": "kit_eligibility_rejection_rate=9.8% (35/357, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2168",
+        "detail": "ad_02 in scope_1230 on 2025-12-31: spend=$818.65, impressions=86888, clicks=2593."
+      },
+      {
+        "source_id": "outcome-report_4554",
+        "detail": "Qualifying outcome count=161 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2208",
+        "detail": "kit_eligibility_rejection_rate=10.1% (70/693, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_305",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_213",
+        "detail": "Ad catalog record for ad_213 (IKEA, source=campaign, CTA=Learn More): \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\""
+      },
+      {
+        "source_id": "ad_212",
+        "detail": "Ad catalog record for ad_212 (IKEA, source=campaign, CTA=Learn More): \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\""
+      }
+    ],
+    "rationale": "Allocated $120.0 to ad_212 in scope_1229 ($120.0) based on settled cost_per_outcome and passing kit_eligibility_rejection_rate (<= 12.0%) as of 2026-01-29; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

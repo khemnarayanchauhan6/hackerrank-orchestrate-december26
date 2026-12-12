@@ -1,0 +1,308 @@
+{
+  "trace": {
+    "case_id": "case_71",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_71"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_71"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_71",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_71"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_71",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_200",
+        "element": "video opening segment",
+        "proposed_change": "Test opening with the high-engagement segment (00:03.2–00:04.4) while holding copy, CTA, and audience fixed.",
+        "reference": "00:03.2–00:04.4",
+        "reason": "Later segment drew 0.79 CTA clicks per 100 starts vs 0.36 in the opening (00:00.4–00:01.7).",
+        "source_id": "video-segment_557"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_71",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_200, deliveries=delivery_1978): $685.71 spend, 51 outcomes ($13.45/outcome), secondary 6.67% (20/300, pass); arm_02 (ad_201, deliveries=delivery_1979): $685.71 spend, 69 outcomes ($9.94/outcome), secondary 6.35% (20/315, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_200",
+          "ad_200 with video opening segment edit"
+        ],
+        "varied": [
+          "video opening segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and eligible_soundgear_clips_return_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_71",
+        "detail": "Objective=cost_per_outcome, budget=$150.0, cutoff=2026-07-16, secondary=eligible_soundgear_clips_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1094",
+        "detail": "Scope California (Instagram), eligible=1, max_spend_usd=150.0."
+      },
+      {
+        "source_id": "scope_1095",
+        "detail": "Scope Florida (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_819",
+        "detail": "Active limit for ad_200 in scope_1094: $150.0 (Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing o)."
+      },
+      {
+        "source_id": "ad-limit_820",
+        "detail": "Active limit for ad_201 in scope_1094: $150.0 (Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing o)."
+      },
+      {
+        "source_id": "delivery_1978",
+        "detail": "ad_200 in scope_1094 on 2026-06-23: spend=$685.71, impressions=58936, clicks=1659."
+      },
+      {
+        "source_id": "outcome-report_5234",
+        "detail": "Qualifying outcome count=51 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2044",
+        "detail": "eligible_soundgear_clips_return_rate=6.67% (20/300, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1979",
+        "detail": "ad_201 in scope_1094 on 2026-06-23: spend=$685.71, impressions=64839, clicks=1576."
+      },
+      {
+        "source_id": "outcome-report_5235",
+        "detail": "Qualifying outcome count=69 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2045",
+        "detail": "eligible_soundgear_clips_return_rate=6.35% (20/315, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1980",
+        "detail": "ad_181 in scope_1095 on 2026-06-17: spend=$757.35, impressions=54094, clicks=2118."
+      },
+      {
+        "source_id": "outcome-report_4161",
+        "detail": "Qualifying outcome count=162 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2046",
+        "detail": "eligible_soundgear_clips_return_rate=7.08% (32/452, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_71",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "delivery_748",
+        "detail": "Peer delivery ad_122 in scope_285 on 2026-07-07 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1098",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_749",
+        "detail": "Peer delivery ad_122 in scope_286 on 2026-07-08 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1100",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2014",
+        "detail": "Peer delivery ad_122 in scope_1117 on 2026-07-07 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4232",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2203",
+        "detail": "Peer delivery ad_122 in scope_1254 on 2026-07-07 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4629",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_746",
+        "detail": "Peer delivery ad_119 in scope_283 on 2026-07-07 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1094",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_747",
+        "detail": "Peer delivery ad_119 in scope_284 on 2026-07-08 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1096",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_200",
+        "detail": "Ad catalog record for ad_200 (JBL, source=campaign, CTA=Shop now): \"See how JBL Soundgear Clips sit on the ear during an everyday workout.\""
+      },
+      {
+        "source_id": "ad_201",
+        "detail": "Ad catalog record for ad_201 (JBL, source=campaign, CTA=Shop now): \"See how JBL Soundgear Clips sit on the ear during an everyday workout.\""
+      },
+      {
+        "source_id": "ad_122",
+        "detail": "Peer ad catalog record for ad_122 cited as benchmark context."
+      },
+      {
+        "source_id": "ad_119",
+        "detail": "Peer ad catalog record for ad_119 cited as benchmark context."
+      },
+      {
+        "source_id": "video-segment_557",
+        "detail": "Video segment evidence for the video opening segment recommendation on ad_200."
+      },
+      {
+        "source_id": "video-segment_558",
+        "detail": "Video segment 00:31.7–00:33 for ad_201: 0.32 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_559",
+        "detail": "Video segment 00:33–00:34.6 for ad_201: 0.66 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_560",
+        "detail": "Video segment 00:34.6–00:35.8 for ad_201: 0.68 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_555",
+        "detail": "Video segment 00:00.4–00:01.7 for ad_200: 0.36 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_556",
+        "detail": "Video segment 00:01.7–00:03.2 for ad_200: 0.77 CTA clicks per 100 starts."
+      }
+    ],
+    "rationale": "Allocated $150.0 to ad_201 in scope_1094 ($150.0) based on settled cost_per_outcome and passing eligible_soundgear_clips_return_rate (<= 10.0%) as of 2026-07-16; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

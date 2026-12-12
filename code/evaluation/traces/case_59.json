@@ -1,0 +1,190 @@
+{
+  "trace": {
+    "case_id": "case_59",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_59"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_59"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_59",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_59"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_59",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 220,
+        "primary": {
+          "name": "net_value",
+          "value": 240.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 47,
+          "denominator": 799
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 359.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 970
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_59",
+        "detail": "Objective=net_value, budget=$135.0, cutoff=2026-07-24, secondary=paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_340",
+        "detail": "Scope Los Angeles (Instagram), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_341",
+        "detail": "Scope Ho Chi Minh City (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_737",
+        "detail": "Active limit for ad_101 in scope_340: $135.0 (Signed account finance terms for this full $135 booking. Contribution is $9.20 per qualifying order, after merchandise a)."
+      },
+      {
+        "source_id": "ad-limit_739",
+        "detail": "Active limit for ad_102 in scope_340: $135.0 (Signed account finance terms for this full $135 booking. Contribution is $6.30 per qualifying order, after merchandise a)."
+      },
+      {
+        "source_id": "delivery_831",
+        "detail": "ad_102 in scope_340 on 2026-07-10: spend=$1024.2, impressions=88982, clicks=1658."
+      },
+      {
+        "source_id": "outcome-report_1666",
+        "detail": "Qualifying outcome count=220 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_900",
+        "detail": "paid_pickup_cancellation_rate=5.88% (47/799, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_832",
+        "detail": "ad_101 in scope_340 on 2026-07-10: spend=$1024.2, impressions=71155, clicks=2996."
+      },
+      {
+        "source_id": "outcome-report_1668",
+        "detail": "Qualifying outcome count=160 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_901",
+        "detail": "paid_pickup_cancellation_rate=6.19% (60/970, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_833",
+        "detail": "ad_102 in scope_341 on 2026-07-10: spend=$1024.2, impressions=120744, clicks=3127."
+      },
+      {
+        "source_id": "outcome-report_1671",
+        "detail": "Qualifying outcome count=270 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_902",
+        "detail": "paid_pickup_cancellation_rate=5.38% (50/930, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_740",
+        "detail": "Peer delivery ad_105 in scope_277 on 2026-07-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1082",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_741",
+        "detail": "Peer delivery ad_105 in scope_278 on 2026-07-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1084",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad catalog record for ad_102 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad catalog record for ad_101 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer ad catalog record for ad_105 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_101 in scope_340 ($135.0) based on settled net_value and passing paid_pickup_cancellation_rate (<= 8.0%) as of 2026-07-24; left $0 unallocated."
+  }
+}

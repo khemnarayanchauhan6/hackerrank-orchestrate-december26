@@ -1,0 +1,252 @@
+{
+  "trace": {
+    "case_id": "case_246",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_246"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_246"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_246",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_246"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_246",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "video opening segment",
+        "proposed_change": "Test opening with the high-engagement segment (00:01–00:02.1) while holding copy, CTA, and audience fixed.",
+        "reference": "00:01–00:02.1",
+        "reason": "Later segment drew 0.73 CTA clicks per 100 starts vs 0.33 in the opening (00:00–00:01).",
+        "source_id": "video-segment_592"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_246",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_207, deliveries=delivery_2114): $473.16 spend, 42 outcomes ($11.27/outcome), secondary 8.7% (36/414, pass); arm_02 (ad_206, deliveries=delivery_2113): $473.16 spend, 31 outcomes ($15.26/outcome), secondary 8.96% (36/402, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_207",
+          "ad_207 with video opening segment edit"
+        ],
+        "varied": [
+          "video opening segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and first_exercise_test_failure_rate remains at or below 12.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_246",
+        "detail": "Objective=cost_per_outcome, budget=$125.0, cutoff=2026-10-08, secondary=first_exercise_test_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_1190",
+        "detail": "Scope Northeast (LinkedIn), eligible=1, max_spend_usd=125.0."
+      },
+      {
+        "source_id": "scope_1191",
+        "detail": "Scope West Coast (LinkedIn), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_855",
+        "detail": "Active limit for ad_206 in scope_1190: $125.0 (Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweate)."
+      },
+      {
+        "source_id": "ad-limit_856",
+        "detail": "Active limit for ad_207 in scope_1190: $125.0 (Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweate)."
+      },
+      {
+        "source_id": "delivery_2113",
+        "detail": "ad_206 in scope_1190 on 2026-09-18: spend=$473.16, impressions=32013, clicks=710."
+      },
+      {
+        "source_id": "outcome-report_5246",
+        "detail": "Qualifying outcome count=31 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2161",
+        "detail": "first_exercise_test_failure_rate=8.96% (36/402, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2114",
+        "detail": "ad_207 in scope_1190 on 2026-09-18: spend=$473.16, impressions=36415, clicks=960."
+      },
+      {
+        "source_id": "outcome-report_5247",
+        "detail": "Qualifying outcome count=42 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2162",
+        "detail": "first_exercise_test_failure_rate=8.7% (36/414, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2115",
+        "detail": "ad_137 in scope_1191 on 2026-09-13: spend=$561.84, impressions=32212, clicks=1360."
+      },
+      {
+        "source_id": "outcome-report_4443",
+        "detail": "Qualifying outcome count=102 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2163",
+        "detail": "first_exercise_test_failure_rate=10.31% (60/582, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_246",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_206",
+        "detail": "Ad catalog record for ad_206 (Cursor, source=campaign, CTA=Open the starter exercise): \"Open the assigned starter repository, run the tests, then submit your first revi\""
+      },
+      {
+        "source_id": "ad_207",
+        "detail": "Ad catalog record for ad_207 (Cursor, source=campaign, CTA=Sign Up): \"Open the assigned starter repository, run the tests, then submit your first revi\""
+      },
+      {
+        "source_id": "video-segment_592",
+        "detail": "Video segment evidence for the video opening segment recommendation on ad_207."
+      },
+      {
+        "source_id": "video-segment_594",
+        "detail": "Video segment 00:00–00:00.9 for ad_206: 0.29 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_595",
+        "detail": "Video segment 00:00.9–00:02.1 for ad_206: 0.6 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_596",
+        "detail": "Video segment 00:02.1–00:02.9 for ad_206: 0.61 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_591",
+        "detail": "Video segment 00:00–00:01 for ad_207: 0.33 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_593",
+        "detail": "Video segment 00:02.1–00:03 for ad_207: 0.73 CTA clicks per 100 starts."
+      }
+    ],
+    "rationale": "Allocated $125.0 to ad_206 in scope_1190 ($125.0) based on settled cost_per_outcome and passing first_exercise_test_failure_rate (<= 12.0%) as of 2026-10-08; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

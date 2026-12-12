@@ -1,0 +1,199 @@
+{
+  "trace": {
+    "case_id": "case_193",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_193"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_193"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_193",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_193"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_193",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "spend_usd": 596.32,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 13,
+          "denominator": 299
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "spend_usd": 596.32,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_193",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-07-26, secondary=paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1164",
+        "detail": "Scope Los Angeles (Facebook), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_1163",
+        "detail": "Scope Los Angeles (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_1165",
+        "detail": "Scope Orange County (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_2075",
+        "detail": "ad_102 in scope_1164 on 2026-07-15: spend=$596.32, impressions=34952, clicks=560."
+      },
+      {
+        "source_id": "outcome-report_4360",
+        "detail": "Qualifying outcome count=152 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2128",
+        "detail": "paid_pickup_cancellation_rate=4.35% (13/299, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2076",
+        "detail": "ad_101 in scope_1164 on 2026-07-15: spend=$596.32, impressions=48939, clicks=1495."
+      },
+      {
+        "source_id": "outcome-report_4362",
+        "detail": "Qualifying outcome count=120 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2129",
+        "detail": "paid_pickup_cancellation_rate=5.56% (24/432, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2078",
+        "detail": "ad_102 in scope_1163 on 2026-06-24: spend=$563.2, impressions=44880, clicks=1408."
+      },
+      {
+        "source_id": "delivery_2077",
+        "detail": "ad_101 in scope_1165 on 2026-06-17: spend=$702.32, impressions=53654, clicks=1248."
+      },
+      {
+        "source_id": "outcome-report_4364",
+        "detail": "Qualifying outcome count=232 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2130",
+        "detail": "paid_pickup_cancellation_rate=5.05% (30/594, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_740",
+        "detail": "Peer delivery ad_105 in scope_277 on 2026-07-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1082",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_741",
+        "detail": "Peer delivery ad_105 in scope_278 on 2026-07-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1084",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad catalog record for ad_102 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad catalog record for ad_101 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer ad catalog record for ad_105 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_102 in scope_1164 ($135.0) based on settled cost_per_outcome and passing paid_pickup_cancellation_rate (<= 8.0%) as of 2026-07-26; left $0 unallocated."
+  }
+}

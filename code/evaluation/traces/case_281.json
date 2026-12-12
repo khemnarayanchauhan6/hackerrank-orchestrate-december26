@@ -1,0 +1,200 @@
+{
+  "trace": {
+    "case_id": "case_281",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_281"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_281"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_281",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_281"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_281",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "spend_usd": 440.28,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 512
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "spend_usd": 522.84,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 344
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "element": "second sentence of the copy",
+        "proposed_change": "Test a clarified replacement for \"Check that the assigned change passes the exercise tests before submitting your first review.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Check that the assigned change passes the exercise tests before submitting your first review",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_136"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_136",
+          "ad_136 with second sentence of the copy edit"
+        ],
+        "varied": [
+          "second sentence of the copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and first_exercise_test_failure_rate remains at or below 12.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_281",
+        "detail": "Objective=cost_per_outcome, budget=$125.0, cutoff=2026-10-06, secondary=first_exercise_test_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_469",
+        "detail": "Scope Northeast (YouTube), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_470",
+        "detail": "Scope West Coast (YouTube), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_100",
+        "detail": "Active limit for ad_136 in scope_469: $62.0 (Current approved ceiling for this delivery line.)."
+      },
+      {
+        "source_id": "delivery_1028",
+        "detail": "ad_135 in scope_469 on 2026-09-22: spend=$440.28, impressions=36623, clicks=1080."
+      },
+      {
+        "source_id": "outcome-report_2125",
+        "detail": "Qualifying outcome count=0 (status=unavailable)."
+      },
+      {
+        "source_id": "secondary-report_1097",
+        "detail": "first_exercise_test_failure_rate=10.16% (52/512, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1029",
+        "detail": "ad_136 in scope_469 on 2026-09-22: spend=$522.84, impressions=30261, clicks=1105."
+      },
+      {
+        "source_id": "outcome-report_2123",
+        "detail": "Qualifying outcome count=44 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1098",
+        "detail": "first_exercise_test_failure_rate=10.47% (36/344, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1030",
+        "detail": "ad_135 in scope_470 on 2026-09-13: spend=$220.16, impressions=21210, clicks=570."
+      },
+      {
+        "source_id": "outcome-report_2127",
+        "detail": "Qualifying outcome count=8 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1099",
+        "detail": "first_exercise_test_failure_rate=8.47% (20/236, status=confirmed)."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad catalog record for ad_135 (Cursor, source=campaign, CTA=Open the starter exercise): \"Run one prompt across multiple models. Pick the best output, then ship. Review y\""
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Ad catalog record for ad_136 (Cursor, source=campaign, CTA=Sign Up): \"Try Cursor on the starter repository. Check that the assigned change passes the \""
+      }
+    ],
+    "rationale": "Allocated $62.0 to ad_136 in scope_469 ($62.0) based on settled cost_per_outcome and passing first_exercise_test_failure_rate (<= 12.0%) as of 2026-10-06; left $63 unallocated. Included 1 comparison record(s) from available test/slot evidence."
+  }
+}

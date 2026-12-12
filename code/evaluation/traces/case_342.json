@@ -1,0 +1,272 @@
+{
+  "trace": {
+    "case_id": "case_342",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_342"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_342"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_342",
+          "count": 4
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_342"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_342",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_859"
+        },
+        "spend_usd": 1006.48,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 472
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_859"
+        },
+        "spend_usd": 1006.48,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1200
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "spend_usd": 1006.48,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 464
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "spend_usd": 1006.48,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.58,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 1165
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_342",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-07-25, secondary=paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_859",
+        "detail": "Scope Los Angeles (Facebook), eligible=1, max_spend_usd=0.0."
+      },
+      {
+        "source_id": "scope_860",
+        "detail": "Scope Los Angeles (Facebook), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_861",
+        "detail": "Scope Orange County (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1630",
+        "detail": "ad_102 in scope_859 on 2026-07-08: spend=$1006.48, impressions=72701, clicks=2749."
+      },
+      {
+        "source_id": "outcome-report_3429",
+        "detail": "Qualifying outcome count=120 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1699",
+        "detail": "paid_pickup_cancellation_rate=5.08% (24/472, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1631",
+        "detail": "ad_101 in scope_859 on 2026-07-08: spend=$1006.48, impressions=91113, clicks=3961."
+      },
+      {
+        "source_id": "outcome-report_3431",
+        "detail": "Qualifying outcome count=56 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1700",
+        "detail": "paid_pickup_cancellation_rate=5.5% (66/1200, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1632",
+        "detail": "ad_102 in scope_860 on 2026-07-08: spend=$1006.48, impressions=62087, clicks=2567."
+      },
+      {
+        "source_id": "outcome-report_3433",
+        "detail": "Qualifying outcome count=48 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1701",
+        "detail": "paid_pickup_cancellation_rate=5.17% (24/464, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1633",
+        "detail": "ad_101 in scope_860 on 2026-07-08: spend=$1006.48, impressions=93375, clicks=4245."
+      },
+      {
+        "source_id": "outcome-report_3435",
+        "detail": "Qualifying outcome count=152 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1702",
+        "detail": "paid_pickup_cancellation_rate=5.58% (65/1165, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1634",
+        "detail": "ad_102 in scope_861 on 2026-07-08: spend=$2683.84, impressions=138500, clicks=4941."
+      },
+      {
+        "source_id": "outcome-report_3437",
+        "detail": "Qualifying outcome count=144 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1703",
+        "detail": "paid_pickup_cancellation_rate=4.76% (24/504, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1635",
+        "detail": "ad_101 in scope_861 on 2026-07-08: spend=$1901.04, impressions=72550, clicks=1753."
+      },
+      {
+        "source_id": "outcome-report_3439",
+        "detail": "Qualifying outcome count=216 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1704",
+        "detail": "paid_pickup_cancellation_rate=3.92% (16/408, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_740",
+        "detail": "Peer delivery ad_105 in scope_277 on 2026-07-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1082",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_741",
+        "detail": "Peer delivery ad_105 in scope_278 on 2026-07-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1084",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad catalog record for ad_102 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad catalog record for ad_101 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer ad catalog record for ad_105 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_101 in scope_860 ($135.0) based on settled cost_per_outcome and passing paid_pickup_cancellation_rate (<= 8.0%) as of 2026-07-25; left $0 unallocated."
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "trace": {
+    "case_id": "case_260",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_260"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_260"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_260",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_260"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_260",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 160.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 290
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 190.41,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 226
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_47"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_47",
+          "ad_47 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and failed_guide_delivery_rate remains at or below 8.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_260",
+        "detail": "Objective=cost_per_outcome, budget=$120.0, cutoff=2026-08-19, secondary=failed_guide_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_457",
+        "detail": "Scope Northeast (Facebook), eligible=1, max_spend_usd=120.0."
+      },
+      {
+        "source_id": "scope_458",
+        "detail": "Scope West Coast (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_98",
+        "detail": "Active limit for ad_47 in scope_457: $60.0 (Current approved ceiling for this delivery line.)."
+      },
+      {
+        "source_id": "delivery_1010",
+        "detail": "ad_46 in scope_457 on 2026-08-06: spend=$160.35, impressions=16150, clicks=821."
+      },
+      {
+        "source_id": "outcome-report_2082",
+        "detail": "Qualifying outcome count=None (status=pending)."
+      },
+      {
+        "source_id": "secondary-report_1079",
+        "detail": "failed_guide_delivery_rate=5.52% (16/290, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1011",
+        "detail": "ad_47 in scope_457 on 2026-08-06: spend=$190.41, impressions=15498, clicks=547."
+      },
+      {
+        "source_id": "outcome-report_2081",
+        "detail": "Qualifying outcome count=36 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1080",
+        "detail": "failed_guide_delivery_rate=5.31% (12/226, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1012",
+        "detail": "ad_46 in scope_458 on 2026-07-28: spend=$80.16, impressions=8133, clicks=668."
+      },
+      {
+        "source_id": "outcome-report_2085",
+        "detail": "Qualifying outcome count=6 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1081",
+        "detail": "failed_guide_delivery_rate=5.17% (9/174, status=confirmed)."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Ad catalog record for ad_46 (NVIDIA, source=campaign, CTA=Learn more): \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems\""
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Ad catalog record for ad_47 (NVIDIA, source=campaign, CTA=Download): \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost an\""
+      }
+    ],
+    "rationale": "Allocated $60.0 to ad_47 in scope_457 ($60.0) based on settled cost_per_outcome and passing failed_guide_delivery_rate (<= 8.0%) as of 2026-08-19; left $60 unallocated. Included 1 comparison record(s) from available test/slot evidence."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "trace": {
+    "case_id": "case_171",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_171"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_171"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_171",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_171"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_171",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 420
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 350
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_171",
+        "detail": "Objective=cost_per_outcome, budget=$145.0, cutoff=2026-12-18, secondary=stock_related_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1151",
+        "detail": "Scope Greater London (Facebook), eligible=1, max_spend_usd=145.0."
+      },
+      {
+        "source_id": "scope_1152",
+        "detail": "Scope West Midlands (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_2058",
+        "detail": "ad_67 in scope_1151 on 2026-12-04: spend=$546.98, impressions=41100, clicks=1745."
+      },
+      {
+        "source_id": "outcome-report_4325",
+        "detail": "Qualifying outcome count=119 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2113",
+        "detail": "stock_related_cancellation_rate=5.0% (21/420, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2059",
+        "detail": "ad_68 in scope_1151 on 2026-12-04: spend=$546.98, impressions=40784, clicks=1469."
+      },
+      {
+        "source_id": "outcome-report_4327",
+        "detail": "Qualifying outcome count=119 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2114",
+        "detail": "stock_related_cancellation_rate=6.0% (21/350, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2060",
+        "detail": "ad_70 in scope_1152 on 2026-11-20: spend=$649.53, impressions=60491, clicks=4209."
+      },
+      {
+        "source_id": "outcome-report_4329",
+        "detail": "Qualifying outcome count=161 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2115",
+        "detail": "stock_related_cancellation_rate=5.79% (49/847, status=confirmed)."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Ad catalog record for ad_67 (Red Bull, source=campaign, CTA=Learn more): \"Getting together over the holidays? Look for the featured Red Bull multipack at \""
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Ad catalog record for ad_68 (Red Bull, source=campaign, CTA=Learn more): \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack\""
+      }
+    ],
+    "rationale": "Allocated $145.0 to ad_67 in scope_1151 ($145.0) based on settled cost_per_outcome and passing stock_related_cancellation_rate (<= 8.0%) as of 2026-12-18; left $0 unallocated."
+  }
+}

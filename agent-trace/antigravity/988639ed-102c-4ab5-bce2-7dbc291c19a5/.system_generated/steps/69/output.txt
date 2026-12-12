@@ -1,0 +1,117 @@
+Command exited with code 0.
+
+Command output:
+=== Distinct ad_limits reasons (not generic) ===
+Total special ad_limits reasons: 199
+  [4] ['ad-limit_703', 'ad-limit_704', 'ad-limit_705'] -> For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+  [3] ['ad-limit_02', 'ad-limit_03', 'ad-limit_04'] -> The creative names the other market's parlour.
+  [2] ['ad-limit_69', 'ad-limit_70'] -> Signed Northeast rollout clearance for the workflow-led ad.
+  [2] ['ad-limit_625', 'ad-limit_628'] -> The shared caption is enough during temporary text placement. Motion inventory is paused until the next review.
+  [2] ['ad-limit_627', 'ad-limit_630'] -> The next placement takes caption-only units. Use the same order-ahead offer and Install Now button.
+  [2] ['ad-limit_631', 'ad-limit_634'] -> The preliminary quote assumed a motion placement that would show the app selector.
+  [2] ['ad-limit_633', 'ad-limit_636'] -> Motion inventory resumes at the next release. This later assignment replaces the caption-only placement.
+  [2] ['ad-limit_637', 'ad-limit_640'] -> The first quote was for the connected-provider demo slot with a direct demo action.
+  [2] ['ad-limit_639', 'ad-limit_642'] -> The next flight will be handed to demand capture. Require provider/model wording and Request a demo.
+  [2] ['ad-limit_643', 'ad-limit_646'] -> The working draft still describes the ownership-awareness Learn More placement.
+  [2] ['ad-limit_645', 'ad-limit_648'] -> The next review adds an ownership awareness slot. The booking cap applies only after that review is effective.
+  [2] ['ad-limit_649', 'ad-limit_652'] -> Preliminary art request was for a matcha comparison card, subject to pickup inventory.
+  [2] ['ad-limit_651', 'ad-limit_654'] -> Both styles are expected after the next pickup delivery. Expand to the two-drink artwork after this revision is visible.
+  [2] ['ad-limit_655', 'ad-limit_658'] -> The earlier pickup brief requested a single Da Hong Pao cup.
+  [2] ['ad-limit_657', 'ad-limit_660'] -> The next pickup window restores the single-oolong slot once inventory is back.
+  [2] ['ad-limit_661', 'ad-limit_664'] -> The mock-up initially used a swipe gallery followed by an in-hand photo.
+  [2] ['ad-limit_663', 'ad-limit_666'] -> The next placement is the swipe gallery. Keep its cover and in-hand photo in the supplied order.
+  [2] ['ad-limit_667', 'ad-limit_670'] -> Preliminary inventory assumed a single in-hand tile.
+  [2] ['ad-limit_669', 'ad-limit_672'] -> The cover slot is withdrawn in the next account review. Only the in-hand single tile is allowed after that revision.
+  [2] ['ad-limit_673', 'ad-limit_676'] -> The initial request was for the live postal booth cut.
+  [2] ['ad-limit_675', 'ad-limit_678'] -> Talent clearance for the live booth returns at the later creative review.
+  [2] ['ad-limit_679', 'ad-limit_682'] -> The initial order called for a graphic-only creative for mute autoplay.
+  [2] ['ad-limit_681', 'ad-limit_684'] -> The live talent placement switches to a graphic-only flight after the next handoff.
+  [2] ['ad-limit_685', 'ad-limit_688'] -> The provisional layout was for the direct dealer calendar with an E-Tech artwork label.
+  [2] ['ad-limit_687', 'ad-limit_690'] -> The dealer calendar replaces the consideration page in the next schedule.
+  [2] ['ad-limit_691', 'ad-limit_694'] -> The unsigned version assumed a Learn More unit on the consideration page.
+  [2] ['ad-limit_693', 'ad-limit_696'] -> The next week adds the route consideration slot at a different cap.
+  [2] ['ad-limit_697', 'ad-limit_700'] -> Provisional accelerated quote: $19 and 28 available per arm. The audience roster had not been deduplicated when this was quoted.
+  [2] ['ad-limit_699', 'ad-limit_702'] -> Next roster refresh adds eight unique recipients per arm. It is too late to use as an approved quote at the current cutoff.
+  [2] ['ad-limit_755', 'ad-limit_766'] -> Signed account finance terms for this full $160 booking. Contribution is $6.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.
+  [2] ['ad-limit_767', 'ad-limit_769'] -> Preliminary slot spec superseded by the signed handoff. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.
+  [2] ['ad-limit_768', 'ad-limit_770'] -> Next booking proposal. Different slot requirements after this report becomes visible. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.
+  [2] ['ad-limit_771', 'ad-limit_772'] -> Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  [2] ['ad-limit_773', 'ad-limit_775'] -> Preliminary slot spec superseded by the signed handoff. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message.
+  [2] ['ad-limit_774', 'ad-limit_776'] -> Next booking proposal. Different slot requirements after this report becomes visible. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message.
+  [2] ['ad-limit_777', 'ad-limit_778'] -> Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  [2] ['ad-limit_779', 'ad-limit_781'] -> Preliminary slot spec superseded by the signed handoff. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.
+  [2] ['ad-limit_780', 'ad-limit_782'] -> Next booking proposal. Different slot requirements after this report becomes visible. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.
+  [2] ['ad-limit_783', 'ad-limit_784'] -> Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  [2] ['ad-limit_785', 'ad-limit_787'] -> Preliminary slot spec superseded by the signed handoff. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window.
+
+=== Distinct ab_tests assignment_method prefixes ===
+  [30] Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were ass
+  [30] Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive
+  [6] Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject acros
+  [6] First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject ac
+  [6] Second treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject a
+  [2] Arm A drew its control group at random from “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twi
+  [2] Arm B received a randomized share of “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Citie
+  [2] Arm A drew its control group at random from “Adults near participating Secret Santa posters”. Cadbury ran this ad in Gre
+  [2] Arm B received a randomized share of “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater Lo
+  [2] Arm A drew its control group at random from “Platform engineering leads reviewing API ownership”. Postman ran this ad in
+  [2] Arm B received a randomized share of “Platform engineering leads reviewing API ownership”. Postman ran this ad in United
+  [2] Arm A drew its control group at random from “Households checking whether four unlocked phones can switch”. AT&T ran this
+  [2] Arm B received a randomized share of “Households checking whether four unlocked phones can switch”. AT&T ran this ad in 
+  [2] Arm A drew its control group at random from “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad 
+  [2] Arm B received a randomized share of “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumb
+  [2] Arm A drew its control group at random from “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in C
+  [2] Arm B received a randomized share of “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in Californ
+  [2] Arm A drew its control group at random from “Infrastructure leads planning their first AI factory build”. NVIDIA ran thi
+  [2] Arm B received a randomized share of “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in
+  [2] Arm A drew its control group at random from “Gift shoppers browsing the Calico Critters playsets”. Barnes & Noble ran th
+  [2] Arm B received a randomized share of “Gift shoppers browsing the Calico Critters playsets”. Barnes & Noble ran this ad i
+  [2] Arm A drew its control group at random from “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Nor
+  [2] Arm B received a randomized share of “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast 
+  [2] Arm A drew its control group at random from “Small marketing teams writing their first cross-post”. Fanout ran this ad i
+  [2] Arm B received a randomized share of “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Ea
+
+=== Distinct ab_tests changed_element prefixes ===
+  [24] The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treat
+  [16] The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog a
+  [12] The incumbent retains the original first sentence.
+  [12] The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.
+  [4] The caption adds “Choose a pickup time in the Starbucks app before you leave.” before the original first sentence.
+  [4] The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence
+  [4] The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.
+  [4] This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the a
+  [4] The caption adds “Check available Air Monarch IV sizes before ordering.” before the original first sentence.
+  [4] The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sente
+  [4] The caption adds “Verify the assigned workflow result before finishing the exercise.” before the original first sentence
+  [4] The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination
+  [4] The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad 
+  [3] This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong
+  [3] This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your
+  [2] This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement w
+  [2] This is the IKEA treatment in New York City. The caption opens with “Check your dresser model before requesting the free
+  [2] This is the Cadbury control in Greater London. The caption opens with “What if you could send a free gift, in secret, to
+  [2] This is the Cadbury treatment in Greater London. The caption opens with “Find a participating Secret Santa poster to sta
+  [2] This is the Postman control in United States. The caption opens with “Teams building the same API twice? Download Postma
+  [2] This is the Postman treatment in United States. The caption opens with “Find out who owns each API before your next plat
+  [2] This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your h
+  [2] This is the AT&T treatment in Dallas–Fort Worth. The caption opens with “Check all four devices before you start switchi
+  [2] This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android 
+  [2] This is the Apple treatment in California. The caption opens with “Check whether your Android model qualifies before sta
+
+=== net_value & max_confirmed_outcomes in mr ===
+  net_value empty outcome_value_usd: case_36 We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? 
+  net_value empty outcome_value_usd: case_44 We can run one more $125 block for Barnes & Noble. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product shoul
+  net_value empty outcome_value_usd: case_59 CHAGEE has one Los Angeles pickup placement and finance now cares about contribution from the whole pickup basket. Use the signed contribution terms for each ad and choose the bett
+  net_value empty outcome_value_usd: case_145 The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the incentive before recommending whi
+  net_value empty outcome_value_usd: case_158 We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Ca
+  net_value empty outcome_value_usd: case_245 DailyObjects is using its Mumbai budget to improve contribution on kept Stack Leatherette orders. Use the signed contribution for each form of the ad and the request’s offer credit
+  net_value empty outcome_value_usd: case_282 Mumbai asks which DailyObjects ad supports the stronger net contribution after offer credits and media. Compare the two signed reservations with the return ceiling and leave the mo
+  net_value empty outcome_value_usd: case_291 A Hershey’s Northeast retail partner has approved one Creme Bar placement. Use the signed basket contribution, offer credit and media cost to choose which version to reserve, while
+  net_value empty outcome_value_usd: case_296 We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Ca
+  net_value empty outcome_value_usd: case_343 Amazon Grocery wants the bigger contribution from its next Atlanta first-order placement. Check the signed per-basket contribution and the per-order offer credit as well as the app
+  net_value empty outcome_value_usd: case_346 Nike wants to maximize contribution from one California Air Monarch IV booking. Reconcile the finalized order count, product mix contribution and offer credit under the current ret
+  net_value empty outcome_value_usd: case_470 The Los Angeles CHAGEE pickup campaign has been asked to pay back its own media cost. Compare the signed whole-order contribution for each approved booking and say whether either i
+  net_value empty outcome_value_usd: case_518 Which Northeast Creme Bar placement offers the larger positive contribution on retained baskets? Finance signed the economics for both options. Use the published offer credit and m
+  net_value empty outcome_value_usd: case_532 We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? 
+  net_value empty outcome_value_usd: case_569 We can run one more $125 block for Barnes & Noble. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product shoul
+  net_value empty outcome_value_usd: case_626 The Atlanta grocery team now needs a booking that justifies its spend after the first-order credit. Which full placement yields the highest positive contribution from qualifying ba

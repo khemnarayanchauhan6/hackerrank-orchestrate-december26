@@ -1,0 +1,364 @@
+Command exited with code 0.
+
+Command output:
+Cases with active creative handoff/gating at <= as_of: 44
+
+case_101 (campaign_22): LA store ops has sent the final pickup availability note for CHAGEE. Which image can we put into the placement today, and what visual elemen
+  scope_1113 ad_101 max=135.0 media='media/chagee/tiramisu-teas-1-1714832280077078-02.jpg'
+    copy='Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat' | Cross-check this unit against the same placement sign-off. The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.
+
+case_103 (campaign_12): Finance wants to reserve the Northeast Ramp follow-up before the review closes. Which supplied ad is actually eligible for that slot and wha
+  scope_1115 ad_54 max=130.0 media='media/ramp/ai-cost-ownership-2699190287187759.jpg'
+    copy='Need to know which teams own your AI spend? See how Ramp Token Spend Management helps fina' | Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.
+
+case_126 (campaign_24): The Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually r
+  scope_1120 ad_199 max=145.0 media='media/lovable/tools-that-fit-15s-2671352843267916.mp4'
+    copy='Build the assigned starter workflow, check that it works, and verify the URL after you pub' | Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.
+  scope_1120 ad_198 max=145.0 media='media/lovable/tools-that-fit-15s-2671352843267916.mp4'
+    copy='Build the assigned starter workflow, check that it works, and verify the URL after you pub' | Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.
+  scope_1120 ad_199 max=145.0 media='media/lovable/tools-that-fit-15s-2671352843267916.mp4'
+    copy='Build the assigned starter workflow, check that it works, and verify the URL after you pub' | Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1120 ad_198 max=145.0 media='media/lovable/tools-that-fit-15s-2671352843267916.mp4'
+    copy='Build the assigned starter workflow, check that it works, and verify the URL after you pub' | Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_127 (campaign_06): AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile
+  scope_1122 ad_196 max=145.0 media='media/att/bring-your-phone-video-1001434886017838.mp4'
+    copy='Check which of your household’s unlocked phones qualify before transferring four lines.' | Preliminary slot spec superseded by the signed handoff. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.
+  scope_1122 ad_197 max=145.0 media='media/att/bring-your-phone-video-1001434886017838.mp4'
+    copy='Check which of your household’s unlocked phones qualify before transferring four lines.' | Preliminary slot spec superseded by the signed handoff. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.
+  scope_1122 ad_196 max=145.0 media='media/att/bring-your-phone-video-1001434886017838.mp4'
+    copy='Check which of your household’s unlocked phones qualify before transferring four lines.' | Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1122 ad_197 max=145.0 media='media/att/bring-your-phone-video-1001434886017838.mp4'
+    copy='Check which of your household’s unlocked phones qualify before transferring four lines.' | Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_162 (campaign_17): The Renault client is opening a Greater London consideration slot. Use its signed creative and destination conditions to decide which existi
+  scope_1146 ad_76 max=155.0 media='media/renault/kangoo-electric-test-drive-958576530566999.jpg'
+    copy='Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault d' | Cross-check this unit against the same placement sign-off. The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.
+
+case_188 (campaign_07): The Mumbai DailyObjects team needs a recommendation for the mobile placement before trafficking. The product and caption are shared. Check t
+  scope_1156 ad_33 max=150.0 media='media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg'
+    copy='Find the Stack Leatherette case for your phone model and pick the colour that suits you.' | Cross-check this unit against the same placement sign-off. The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.
+
+case_192 (campaign_25): JBL has one California open-ear placement. Look at the framing of the actual clips against the latest inventory note. Which version can we b
+  scope_1161 ad_200 max=150.0 media='media/jbl/soundgear-sisters-training-1022795287549995.mp4'
+    copy='See how JBL Soundgear Clips sit on the ear during an everyday workout.' | Preliminary slot spec superseded by the signed handoff. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.
+  scope_1161 ad_201 max=150.0 media='media/jbl/soundgear-sisters-training-1022795287549995.mp4'
+    copy='See how JBL Soundgear Clips sit on the ear during an everyday workout.' | Preliminary slot spec superseded by the signed handoff. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.
+  scope_1161 ad_200 max=150.0 media='media/jbl/soundgear-sisters-training-1022795287549995.mp4'
+    copy='See how JBL Soundgear Clips sit on the ear during an everyday workout.' | Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1161 ad_201 max=150.0 media='media/jbl/soundgear-sisters-training-1022795287549995.mp4'
+    copy='See how JBL Soundgear Clips sit on the ear during an everyday workout.' | Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_216 (campaign_09): The California Fold8 team wants to renew one of the two edits actually shown to switchers. Check the video playback window and check the cur
+  scope_1169 ad_195 max=160.0 media='media/samsung/fold8-quick-share-2640137879781161.mp4'
+    copy='Explore what you can do on the Galaxy Z Fold8.' | Preliminary slot spec superseded by the signed handoff. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.
+  scope_1169 ad_194 max=160.0 media='media/samsung/fold8-quick-share-2640137879781161.mp4'
+    copy='Explore what you can do on the Galaxy Z Fold8.' | Preliminary slot spec superseded by the signed handoff. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.
+  scope_1169 ad_195 max=160.0 media='media/samsung/fold8-quick-share-2640137879781161.mp4'
+    copy='Explore what you can do on the Galaxy Z Fold8.' | Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1169 ad_194 max=160.0 media='media/samsung/fold8-quick-share-2640137879781161.mp4'
+    copy='Explore what you can do on the Galaxy Z Fold8.' | Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_228 (campaign_24): The Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually r
+  scope_1174 ad_199 max=145.0 media='media/lovable/tools-that-fit-15s-2671352843267916.mp4'
+    copy='Build the assigned starter workflow, check that it works, and verify the URL after you pub' | Preliminary slot spec superseded by the signed handoff. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.
+  scope_1174 ad_198 max=145.0 media='media/lovable/tools-that-fit-15s-2671352843267916.mp4'
+    copy='Build the assigned starter workflow, check that it works, and verify the URL after you pub' | Preliminary slot spec superseded by the signed handoff. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.
+  scope_1174 ad_199 max=145.0 media='media/lovable/tools-that-fit-15s-2671352843267916.mp4'
+    copy='Build the assigned starter workflow, check that it works, and verify the URL after you pub' | Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1174 ad_198 max=145.0 media='media/lovable/tools-that-fit-15s-2671352843267916.mp4'
+    copy='Build the assigned starter workflow, check that it works, and verify the URL after you pub' | Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_236 (campaign_03): Seattle has one pickup slot left. Which existing version can we book under the latest placement approval? Use the clip itself and the video 
+  scope_1179 ad_12 max=130.0 media=''
+    copy='On a tight break? Order in the Starbucks app and choose a pickup time at a participating s' | Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.
+
+case_237 (campaign_04): We need a London Cadbury Secret Santa placement that works without sound. Check the signed production note against what is actually visible 
+  scope_1181 ad_21 max=135.0 media='media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4'
+    copy='What if you could send a free gift, in secret, to someone special? Look out for a poster n' | Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.
+
+case_241 (campaign_05): Postman needs one guide placement for its US engineering audience. The two thumbnails look almost the same at a glance. Inspect their covers
+  scope_1186 ad_211 max=140.0 media='media/postman/api-platform-guide-908447204974668.jpg'
+    copy='Download the assigned Postman guide to managing API sprawl.' | Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.
+  scope_1186 ad_210 max=140.0 media='media/postman/api-platform-finserv-guide-4126846444292440.jpg'
+    copy='Download the assigned Postman guide to managing API sprawl.' | Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.
+  scope_1186 ad_211 max=140.0 media='media/postman/api-platform-guide-908447204974668.jpg'
+    copy='Download the assigned Postman guide to managing API sprawl.' | Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1186 ad_210 max=140.0 media='media/postman/api-platform-finserv-guide-4126846444292440.jpg'
+    copy='Download the assigned Postman guide to managing API sprawl.' | Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_246 (campaign_29): The Northeast Cursor account is choosing which starter exercise promo can be booked. Check the portion viewers saw and the current productio
+  scope_1190 ad_206 max=125.0 media='media/cursor/review-agent-work-faster-1594766782215046.mp4'
+    copy='Open the assigned starter repository, run the tests, then submit your first review.' | Preliminary slot spec superseded by the signed handoff. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.
+  scope_1190 ad_207 max=125.0 media='media/cursor/demo-first-review-1533986461599660.mp4'
+    copy='Open the assigned starter repository, run the tests, then submit your first review.' | Preliminary slot spec superseded by the signed handoff. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.
+  scope_1190 ad_206 max=125.0 media='media/cursor/review-agent-work-faster-1594766782215046.mp4'
+    copy='Open the assigned starter repository, run the tests, then submit your first review.' | Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1190 ad_207 max=125.0 media='media/cursor/demo-first-review-1533986461599660.mp4'
+    copy='Open the assigned starter repository, run the tests, then submit your first review.' | Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_249 (campaign_03): Seattle is reopening its pickup placement. Which of the delivered Starbucks cuts should run next, and what did the comparison actually estab
+  scope_792 ad_192 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='Order in the Starbucks app and choose a pickup time at a participating store.' | Preliminary slot spec superseded by the signed handoff. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.
+  scope_792 ad_193 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='Order in the Starbucks app and choose a pickup time at a participating store.' | Preliminary slot spec superseded by the signed handoff. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.
+  scope_792 ad_192 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='Order in the Starbucks app and choose a pickup time at a participating store.' | Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_792 ad_193 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='Order in the Starbucks app and choose a pickup time at a participating store.' | Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_268 (campaign_30): The Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed 
+  scope_1196 ad_202 max=130.0 media='media/github/automate-release-notes-1123269653856922.mp4'
+    copy='Run the assigned GitHub Copilot release-notes workflow and verify the result in your pract' | Preliminary slot spec superseded by the signed handoff. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.
+  scope_1196 ad_203 max=130.0 media='media/github/automate-release-notes-1123269653856922.mp4'
+    copy='Run the assigned GitHub Copilot release-notes workflow and verify the result in your pract' | Preliminary slot spec superseded by the signed handoff. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.
+  scope_1196 ad_202 max=130.0 media='media/github/automate-release-notes-1123269653856922.mp4'
+    copy='Run the assigned GitHub Copilot release-notes workflow and verify the result in your pract' | Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1196 ad_203 max=130.0 media='media/github/automate-release-notes-1123269653856922.mp4'
+    copy='Run the assigned GitHub Copilot release-notes workflow and verify the result in your pract' | Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_303 (campaign_07): Product wants to show DailyObjects shoppers the color choices before the fit detail. With the Mumbai slot in the current placement note, can
+  scope_1225 ad_34 max=150.0 media='media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg'
+    copy='Find the Stack Leatherette case for your phone model and pick the colour that suits you.' | Cross-check this unit against the same placement sign-off. Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.
+
+case_305 (campaign_01): IKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking not
+  scope_1229 ad_213 max=120.0 media='media/ikea/free-kit-family-context-1336231831609815.jpg'
+    copy='Check your dresser model before you request IKEA’s free wall-anchoring kit.' | Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.
+  scope_1229 ad_212 max=120.0 media='media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg'
+    copy='Check your dresser model before you request IKEA’s free wall-anchoring kit.' | Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.
+  scope_1229 ad_213 max=120.0 media='media/ikea/free-kit-family-context-1336231831609815.jpg'
+    copy='Check your dresser model before you request IKEA’s free wall-anchoring kit.' | Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1229 ad_212 max=120.0 media='media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg'
+    copy='Check your dresser model before you request IKEA’s free wall-anchoring kit.' | Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_376 (campaign_23): Stripe needs one US Eastern Payment Link placement. Compare the video viewers received with the current account clearance, then separate the
+  scope_1263 ad_205 max=140.0 media='media/stripe/share-a-payment-link-1683921193299585.mp4'
+    copy='Use the assigned Stripe Payment Link to complete a test-mode checkout.' | Preliminary slot spec superseded by the signed handoff. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise.
+  scope_1263 ad_204 max=140.0 media='media/stripe/get-paid-without-code-956203527035969.mp4'
+    copy='Use the assigned Stripe Payment Link to complete a test-mode checkout.' | Preliminary slot spec superseded by the signed handoff. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise.
+  scope_1263 ad_205 max=140.0 media='media/stripe/share-a-payment-link-1683921193299585.mp4'
+    copy='Use the assigned Stripe Payment Link to complete a test-mode checkout.' | Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1263 ad_204 max=140.0 media='media/stripe/get-paid-without-code-956203527035969.mp4'
+    copy='Use the assigned Stripe Payment Link to complete a test-mode checkout.' | Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_379 (campaign_29): The Northeast Cursor account is choosing which starter exercise promo can be booked. Check the portion viewers saw and the current productio
+  scope_1268 ad_206 max=125.0 media='media/cursor/review-agent-work-faster-1594766782215046.mp4'
+    copy='Open the assigned starter repository, run the tests, then submit your first review.' | Preliminary slot spec superseded by the signed handoff. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.
+  scope_1268 ad_207 max=125.0 media='media/cursor/demo-first-review-1533986461599660.mp4'
+    copy='Open the assigned starter repository, run the tests, then submit your first review.' | Preliminary slot spec superseded by the signed handoff. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.
+  scope_1268 ad_206 max=125.0 media='media/cursor/review-agent-work-faster-1594766782215046.mp4'
+    copy='Open the assigned starter repository, run the tests, then submit your first review.' | Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1268 ad_207 max=125.0 media='media/cursor/demo-first-review-1533986461599660.mp4'
+    copy='Open the assigned starter repository, run the tests, then submit your first review.' | Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_388 (campaign_19): The Hyderabad account has two near-identical first-order assets. Check the actual delivered message and the current placement handoff before
+  scope_1273 ad_216 max=120.0 media='media/flipkart/apparel-first-order-2747340085716616.jpg'
+    copy='New to Flipkart? Check the first-order offer in the app and shop styles that can be delive' | Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.
+  scope_1273 ad_217 max=120.0 media='media/flipkart/apparel-first-order-2747340085716616.jpg'
+    copy='ఫ్లిప్\u200cకార్ట్\u200cలో కొత్తవారా? యాప్\u200cలో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్\u200cకోడ్\u200cకు డెలివరీ అయ్యే ' | Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.
+  scope_1273 ad_216 max=120.0 media='media/flipkart/apparel-first-order-2747340085716616.jpg'
+    copy='New to Flipkart? Check the first-order offer in the app and shop styles that can be delive' | Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1273 ad_217 max=120.0 media='media/flipkart/apparel-first-order-2747340085716616.jpg'
+    copy='ఫ్లిప్\u200cకార్ట్\u200cలో కొత్తవారా? యాప్\u200cలో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్\u200cకోడ్\u200cకు డెలివరీ అయ్యే ' | Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_391 (campaign_18): The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served p
+  scope_1275 ad_221 max=160.0 media='media/amazon/grocery-feeding-a-household-1075967455322605.mp4'
+    copy='Check delivery for your ZIP code before building your first Amazon Grocery basket.' | Preliminary slot spec superseded by the signed handoff. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.
+  scope_1275 ad_220 max=160.0 media='media/amazon/grocery-fiber-staples-1651592216504856.mp4'
+    copy='Check delivery for your ZIP code before building your first Amazon Grocery basket.' | Preliminary slot spec superseded by the signed handoff. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.
+  scope_1275 ad_221 max=160.0 media='media/amazon/grocery-feeding-a-household-1075967455322605.mp4'
+    copy='Check delivery for your ZIP code before building your first Amazon Grocery basket.' | Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1275 ad_220 max=160.0 media='media/amazon/grocery-fiber-staples-1651592216504856.mp4'
+    copy='Check delivery for your ZIP code before building your first Amazon Grocery basket.' | Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_394 (campaign_03): Seattle is reopening its pickup placement. Which of the delivered Starbucks cuts should run next, and what did the comparison actually estab
+  scope_896 ad_192 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='Order in the Starbucks app and choose a pickup time at a participating store.' | Preliminary slot spec superseded by the signed handoff. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message.
+  scope_896 ad_193 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='Order in the Starbucks app and choose a pickup time at a participating store.' | Preliminary slot spec superseded by the signed handoff. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message.
+  scope_896 ad_192 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='Order in the Starbucks app and choose a pickup time at a participating store.' | Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_896 ad_193 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='Order in the Starbucks app and choose a pickup time at a participating store.' | Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_397 (campaign_27): A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved contex
+  scope_1277 ad_208 max=160.0 media='media/hersheys/creme-bars-15s-1419606686685883.mp4'
+    copy='Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' | Preliminary slot spec superseded by the signed handoff. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.
+  scope_1277 ad_209 max=160.0 media='media/hersheys/creme-bars-6s-1071196952278470.mp4'
+    copy='Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' | Preliminary slot spec superseded by the signed handoff. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.
+  scope_1277 ad_208 max=160.0 media='media/hersheys/creme-bars-15s-1419606686685883.mp4'
+    copy='Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' | Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1277 ad_209 max=160.0 media='media/hersheys/creme-bars-6s-1071196952278470.mp4'
+    copy='Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' | Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_409 (campaign_01): IKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking not
+  scope_1281 ad_213 max=120.0 media='media/ikea/free-kit-family-context-1336231831609815.jpg'
+    copy='Check your dresser model before you request IKEA’s free wall-anchoring kit.' | Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.
+  scope_1281 ad_212 max=120.0 media='media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg'
+    copy='Check your dresser model before you request IKEA’s free wall-anchoring kit.' | Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.
+  scope_1281 ad_213 max=120.0 media='media/ikea/free-kit-family-context-1336231831609815.jpg'
+    copy='Check your dresser model before you request IKEA’s free wall-anchoring kit.' | Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1281 ad_212 max=120.0 media='media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg'
+    copy='Check your dresser model before you request IKEA’s free wall-anchoring kit.' | Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_435 (campaign_18): The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served p
+  scope_1289 ad_221 max=160.0 media='media/amazon/grocery-feeding-a-household-1075967455322605.mp4'
+    copy='Check delivery for your ZIP code before building your first Amazon Grocery basket.' | Preliminary slot spec superseded by the signed handoff. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.
+  scope_1289 ad_220 max=160.0 media='media/amazon/grocery-fiber-staples-1651592216504856.mp4'
+    copy='Check delivery for your ZIP code before building your first Amazon Grocery basket.' | Preliminary slot spec superseded by the signed handoff. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.
+  scope_1289 ad_221 max=160.0 media='media/amazon/grocery-feeding-a-household-1075967455322605.mp4'
+    copy='Check delivery for your ZIP code before building your first Amazon Grocery basket.' | Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1289 ad_220 max=160.0 media='media/amazon/grocery-fiber-staples-1651592216504856.mp4'
+    copy='Check delivery for your ZIP code before building your first Amazon Grocery basket.' | Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_454 (campaign_08): The California trade-in placement needs one existing iPhone render. Check the actual product image against the active inventory requirement,
+  scope_1299 ad_214 max=155.0 media='media/apple/android-trade-in-1059952120380116.jpg'
+    copy='Check your current phone model and condition for an eligible trade-in estimate.' | Preliminary slot spec superseded by the signed handoff. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.
+  scope_1299 ad_215 max=155.0 media='media/apple/iphone-trade-in-1446205074020714.jpg'
+    copy='Check your current phone model and condition for an eligible trade-in estimate.' | Preliminary slot spec superseded by the signed handoff. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.
+  scope_1299 ad_214 max=155.0 media='media/apple/android-trade-in-1059952120380116.jpg'
+    copy='Check your current phone model and condition for an eligible trade-in estimate.' | Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1299 ad_215 max=155.0 media='media/apple/iphone-trade-in-1446205074020714.jpg'
+    copy='Check your current phone model and condition for an eligible trade-in estimate.' | Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_455 (campaign_19): The Hyderabad account has two near-identical first-order assets. Check the actual delivered message and the current placement handoff before
+  scope_1301 ad_216 max=120.0 media='media/flipkart/apparel-first-order-2747340085716616.jpg'
+    copy='New to Flipkart? Check the first-order offer in the app and shop styles that can be delive' | Preliminary slot spec superseded by the signed handoff. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.
+  scope_1301 ad_217 max=120.0 media='media/flipkart/apparel-first-order-2747340085716616.jpg'
+    copy='ఫ్లిప్\u200cకార్ట్\u200cలో కొత్తవారా? యాప్\u200cలో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్\u200cకోడ్\u200cకు డెలివరీ అయ్యే ' | Preliminary slot spec superseded by the signed handoff. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.
+  scope_1301 ad_216 max=120.0 media='media/flipkart/apparel-first-order-2747340085716616.jpg'
+    copy='New to Flipkart? Check the first-order offer in the app and shop styles that can be delive' | Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1301 ad_217 max=120.0 media='media/flipkart/apparel-first-order-2747340085716616.jpg'
+    copy='ఫ్లిప్\u200cకార్ట్\u200cలో కొత్తవారా? యాప్\u200cలో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్\u200cకోడ్\u200cకు డెలివరీ అయ్యే ' | Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_456 (campaign_09): The California Fold8 team wants to renew one of the two edits actually shown to switchers. Check the video playback window and check the cur
+  scope_1303 ad_195 max=160.0 media='media/samsung/fold8-quick-share-2640137879781161.mp4'
+    copy='Explore what you can do on the Galaxy Z Fold8.' | Preliminary slot spec superseded by the signed handoff. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window.
+  scope_1303 ad_194 max=160.0 media='media/samsung/fold8-quick-share-2640137879781161.mp4'
+    copy='Explore what you can do on the Galaxy Z Fold8.' | Preliminary slot spec superseded by the signed handoff. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window.
+  scope_1303 ad_195 max=160.0 media='media/samsung/fold8-quick-share-2640137879781161.mp4'
+    copy='Explore what you can do on the Galaxy Z Fold8.' | Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1303 ad_194 max=160.0 media='media/samsung/fold8-quick-share-2640137879781161.mp4'
+    copy='Explore what you can do on the Galaxy Z Fold8.' | Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_457 (campaign_16): Use the Nashik receipt pilot to reserve the next slot. The account team wants to reuse the opening. Reconcile the assignment audit, paid rec
+  scope_189 ad_71 max=150.0 media='media/amul/nashik-scooping-parlour-1931441694681199.jpg'
+    copy='In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.' | For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+  scope_189 ad_167 max=150.0 media='media/amul/nashik-scooping-parlour-1931441694681199.jpg'
+    copy='Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the A' | For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+
+case_513 (campaign_22): LA wants to fill a CHAGEE pickup slot with the inventory-approved product card. Identify the matching image, check the latest closed cancell
+  scope_1323 ad_102 max=135.0 media='media/chagee/tiramisu-teas-1-1714832280077078-01.jpg'
+    copy='Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat' | Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.
+
+case_52 (campaign_16): Use the Nashik receipt pilot to reserve the next slot. The treatment looks better on the dashboard. Reconcile the assignment audit, paid rec
+  scope_191 ad_71 max=150.0 media='media/amul/nashik-scooping-parlour-1931441694681199.jpg'
+    copy='In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.' | For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+  scope_191 ad_167 max=150.0 media='media/amul/nashik-scooping-parlour-1931441694681199.jpg'
+    copy='Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the A' | For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+
+case_536 (campaign_23): Stripe needs one US Eastern Payment Link placement. Compare the video viewers received with the current account clearance, then separate the
+  scope_1333 ad_205 max=140.0 media='media/stripe/share-a-payment-link-1683921193299585.mp4'
+    copy='Use the assigned Stripe Payment Link to complete a test-mode checkout.' | Preliminary slot spec superseded by the signed handoff. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.
+  scope_1333 ad_204 max=140.0 media='media/stripe/get-paid-without-code-956203527035969.mp4'
+    copy='Use the assigned Stripe Payment Link to complete a test-mode checkout.' | Preliminary slot spec superseded by the signed handoff. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.
+  scope_1333 ad_205 max=140.0 media='media/stripe/share-a-payment-link-1683921193299585.mp4'
+    copy='Use the assigned Stripe Payment Link to complete a test-mode checkout.' | Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1333 ad_204 max=140.0 media='media/stripe/get-paid-without-code-956203527035969.mp4'
+    copy='Use the assigned Stripe Payment Link to complete a test-mode checkout.' | Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_570 (campaign_03): Can we fill Seattle’s pickup placement without commissioning a new asset? Confirm which current version meets the signed placement note, eve
+  scope_1335 ad_13 max=130.0 media='media/starbucks/scheduled-pickup-1094349916323568.mp4'
+    copy='On a tight break? Order in the Starbucks app and choose a pickup time at a participating s' | Cross-check this unit against the same placement sign-off. Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.
+
+case_579 (campaign_05): Postman needs one guide placement for its US engineering audience. The two thumbnails look almost the same at a glance. Inspect their covers
+  scope_1342 ad_211 max=140.0 media='media/postman/api-platform-guide-908447204974668.jpg'
+    copy='Download the assigned Postman guide to managing API sprawl.' | Preliminary slot spec superseded by the signed handoff. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.
+  scope_1342 ad_210 max=140.0 media='media/postman/api-platform-finserv-guide-4126846444292440.jpg'
+    copy='Download the assigned Postman guide to managing API sprawl.' | Preliminary slot spec superseded by the signed handoff. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.
+  scope_1342 ad_211 max=140.0 media='media/postman/api-platform-guide-908447204974668.jpg'
+    copy='Download the assigned Postman guide to managing API sprawl.' | Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1342 ad_210 max=140.0 media='media/postman/api-platform-finserv-guide-4126846444292440.jpg'
+    copy='Download the assigned Postman guide to managing API sprawl.' | Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_588 (campaign_20): California has one Air Monarch IV placement under a retailer inventory reservation. Match the current handoff to the actual shoe still befor
+  scope_1353 ad_219 max=125.0 media='media/nike/air-monarch-on-and-off-field-1362780035846833.jpg'
+    copy='See available sizes for the Nike Air Monarch IV before ordering.' | Preliminary slot spec superseded by the signed handoff. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.
+  scope_1353 ad_218 max=125.0 media='media/nike/air-monarch-work-3422506447952881.jpg'
+    copy='See available sizes for the Nike Air Monarch IV before ordering.' | Preliminary slot spec superseded by the signed handoff. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.
+  scope_1353 ad_219 max=125.0 media='media/nike/air-monarch-on-and-off-field-1362780035846833.jpg'
+    copy='See available sizes for the Nike Air Monarch IV before ordering.' | Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1353 ad_218 max=125.0 media='media/nike/air-monarch-work-3422506447952881.jpg'
+    copy='See available sizes for the Nike Air Monarch IV before ordering.' | Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_612 (campaign_06): AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile
+  scope_1371 ad_196 max=145.0 media='media/att/bring-your-phone-video-1001434886017838.mp4'
+    copy='Check which of your household’s unlocked phones qualify before transferring four lines.' | Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.
+  scope_1371 ad_197 max=145.0 media='media/att/bring-your-phone-video-1001434886017838.mp4'
+    copy='Check which of your household’s unlocked phones qualify before transferring four lines.' | Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.
+  scope_1371 ad_196 max=145.0 media='media/att/bring-your-phone-video-1001434886017838.mp4'
+    copy='Check which of your household’s unlocked phones qualify before transferring four lines.' | Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1371 ad_197 max=145.0 media='media/att/bring-your-phone-video-1001434886017838.mp4'
+    copy='Check which of your household’s unlocked phones qualify before transferring four lines.' | Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_614 (campaign_04): A Secret Santa placement has opened in Greater London. Use the live production sign-off and the actual footage to decide which current cut c
+  scope_1373 ad_23 max=135.0 media='media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4'
+    copy='What if you could send a free gift, in secret, to someone special? Look out for a poster n' | Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.
+
+case_625 (campaign_17): We need to book the Renault dealer-calendar placement in Greater London today. Compare the copy and artwork of both apparently eligible unit
+  scope_1375 ad_75 max=155.0 media='media/renault/discover-kangoo-28046608111677272.jpg'
+    copy='Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van be' | Cross-check this unit against the same placement sign-off. This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.
+
+case_627 (campaign_30): The Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed 
+  scope_1377 ad_202 max=130.0 media='media/github/automate-release-notes-1123269653856922.mp4'
+    copy='Run the assigned GitHub Copilot release-notes workflow and verify the result in your pract' | Preliminary slot spec superseded by the signed handoff. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.
+  scope_1377 ad_203 max=130.0 media='media/github/automate-release-notes-1123269653856922.mp4'
+    copy='Run the assigned GitHub Copilot release-notes workflow and verify the result in your pract' | Preliminary slot spec superseded by the signed handoff. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.
+  scope_1377 ad_202 max=130.0 media='media/github/automate-release-notes-1123269653856922.mp4'
+    copy='Run the assigned GitHub Copilot release-notes workflow and verify the result in your pract' | Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1377 ad_203 max=130.0 media='media/github/automate-release-notes-1123269653856922.mp4'
+    copy='Run the assigned GitHub Copilot release-notes workflow and verify the result in your pract' | Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_71 (campaign_25): JBL has one California open-ear placement. Look at the framing of the actual clips against the latest inventory note. Which version can we b
+  scope_1094 ad_200 max=150.0 media='media/jbl/soundgear-sisters-training-1022795287549995.mp4'
+    copy='See how JBL Soundgear Clips sit on the ear during an everyday workout.' | Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.
+  scope_1094 ad_201 max=150.0 media='media/jbl/soundgear-sisters-training-1022795287549995.mp4'
+    copy='See how JBL Soundgear Clips sit on the ear during an everyday workout.' | Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.
+  scope_1094 ad_200 max=150.0 media='media/jbl/soundgear-sisters-training-1022795287549995.mp4'
+    copy='See how JBL Soundgear Clips sit on the ear during an everyday workout.' | Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1094 ad_201 max=150.0 media='media/jbl/soundgear-sisters-training-1022795287549995.mp4'
+    copy='See how JBL Soundgear Clips sit on the ear during an everyday workout.' | Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_75 (campaign_12): The Northeast Ramp account has room for another demo push. Which paid unit would you put into the reserved placement once you reconcile the 
+  scope_1102 ad_55 max=130.0 media='media/ramp/ai-spend-visibility-29895819873336825.jpg'
+    copy='Give Finance a clearer view of connected AI spend across supported providers with Ramp Tok' | Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.
+
+case_78 (campaign_20): California has one Air Monarch IV placement under a retailer inventory reservation. Match the current handoff to the actual shoe still befor
+  scope_1104 ad_219 max=125.0 media='media/nike/air-monarch-on-and-off-field-1362780035846833.jpg'
+    copy='See available sizes for the Nike Air Monarch IV before ordering.' | Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.
+  scope_1104 ad_218 max=125.0 media='media/nike/air-monarch-work-3422506447952881.jpg'
+    copy='See available sizes for the Nike Air Monarch IV before ordering.' | Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.
+  scope_1104 ad_219 max=125.0 media='media/nike/air-monarch-on-and-off-field-1362780035846833.jpg'
+    copy='See available sizes for the Nike Air Monarch IV before ordering.' | Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1104 ad_218 max=125.0 media='media/nike/air-monarch-work-3422506447952881.jpg'
+    copy='See available sizes for the Nike Air Monarch IV before ordering.' | Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+
+case_86 (campaign_27): A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved contex
+  scope_1106 ad_208 max=160.0 media='media/hersheys/creme-bars-15s-1419606686685883.mp4'
+    copy='Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' | Preliminary slot spec superseded by the signed handoff. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient.
+  scope_1106 ad_209 max=160.0 media='media/hersheys/creme-bars-6s-1071196952278470.mp4'
+    copy='Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' | Preliminary slot spec superseded by the signed handoff. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient.
+  scope_1106 ad_208 max=160.0 media='media/hersheys/creme-bars-15s-1419606686685883.mp4'
+    copy='Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' | Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+  scope_1106 ad_209 max=160.0 media='media/hersheys/creme-bars-6s-1071196952278470.mp4'
+    copy='Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' | Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.
+
+case_93 (campaign_08): The California trade-in placement needs one existing iPhone render. Check the actual product image against the active inventory requirement,
+  scope_1108 ad_214 max=155.0 media='media/apple/android-trade-in-1059952120380116.jpg'
+    copy='Check your current phone model and condition for an eligible trade-in estimate.' | Preliminary slot spec superseded by the signed handoff. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy.
+  scope_1108 ad_215 max=155.0 media='media/apple/iphone-trade-in-1446205074020714.jpg'
+    copy='Check your current phone model and condition for an eligible trade-in estimate.' | Preliminary slot spec superseded by the signed handoff. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy.
+  scope_1108 ad_214 max=155.0 media='media/apple/android-trade-in-1059952120380116.jpg'
+    copy='Check your current phone model and condition for an eligible trade-in estimate.' | Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.
+  scope_1108 ad_215 max=155.0 media='media/apple/iphone-trade-in-1446205074020714.jpg'
+    copy='Check your current phone model and condition for an eligible trade-in estimate.' | Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.

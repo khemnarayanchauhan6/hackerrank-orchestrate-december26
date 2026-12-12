@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_501",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_501"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_501"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_501",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_501"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_501",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "spend_usd": 516.84,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 328
+        }
+      },
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "spend_usd": 516.84,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 321
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_164",
+        "element": "second sentence of the copy",
+        "proposed_change": "Test a clarified replacement for \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_164"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_501",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-08-30."
+        ],
+        "finding": "arm_01 (ad_63, deliveries=delivery_605): $516.84 spend, 78 outcomes ($6.63/outcome), secondary 3.66% (12/328, pass); arm_02 (ad_164, deliveries=delivery_606): $516.84 spend, 162 outcomes ($3.19/outcome), secondary 3.74% (12/321, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_164",
+          "ad_164 with second sentence of the copy edit"
+        ],
+        "varied": [
+          "second sentence of the copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and install_eligibility_rejection_rate remains at or below 5.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_501",
+        "detail": "Objective=cost_per_outcome, budget=$140.0, cutoff=2026-09-18, secondary=install_eligibility_rejection_rate <= 5.0%."
+      },
+      {
+        "source_id": "scope_181",
+        "detail": "Scope designated area A (Facebook), eligible=1, max_spend_usd=140.0."
+      },
+      {
+        "source_id": "scope_182",
+        "detail": "Scope designated area B (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_605",
+        "detail": "ad_63 in scope_181 on 2026-08-30: spend=$516.84, impressions=32430, clicks=1338."
+      },
+      {
+        "source_id": "outcome-report_1266",
+        "detail": "Qualifying outcome count=78 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_697",
+        "detail": "install_eligibility_rejection_rate=3.66% (12/328, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_606",
+        "detail": "ad_164 in scope_181 on 2026-08-30: spend=$516.84, impressions=32430, clicks=1500."
+      },
+      {
+        "source_id": "outcome-report_1268",
+        "detail": "Qualifying outcome count=162 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_698",
+        "detail": "install_eligibility_rejection_rate=3.74% (12/321, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_607",
+        "detail": "ad_64 in scope_182 on 2026-08-30: spend=$439.32, impressions=28958, clicks=2029."
+      },
+      {
+        "source_id": "outcome-report_1270",
+        "detail": "Qualifying outcome count=192 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_699",
+        "detail": "install_eligibility_rejection_rate=3.45% (18/522, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_501",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Ad catalog record for ad_63 (DraftKings, source=campaign, CTA=Install Now): \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fan\""
+      },
+      {
+        "source_id": "ad_164",
+        "detail": "Ad catalog record for ad_164 (DraftKings, source=campaign, CTA=Install Now): \"Eligible adults can open the fantasy app to see the Battle Royale format.\nWant t\""
+      }
+    ],
+    "rationale": "Allocated $140.0 to ad_164 in scope_181 ($140.0) based on settled cost_per_outcome and passing install_eligibility_rejection_rate (<= 5.0%) as of 2026-09-18; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

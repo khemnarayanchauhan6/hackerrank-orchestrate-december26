@@ -1,0 +1,170 @@
+{
+  "trace": {
+    "case_id": "case_188",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_188"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_188"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_188",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_188"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_188",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "allocation_usd": 118.0
+      }
+    ],
+    "unallocated_budget_usd": 32.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 424
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_188",
+        "detail": "Objective=cost_per_outcome, budget=$150.0, cutoff=2026-05-15, secondary=eligible_case_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1156",
+        "detail": "Scope Mumbai (Instagram), eligible=1, max_spend_usd=150.0."
+      },
+      {
+        "source_id": "scope_1157",
+        "detail": "Scope Delhi NCR (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_665",
+        "detail": "Active limit for ad_33 in scope_1156: $150.0 (Cross-check this unit against the same placement sign-off. The paid unit accepts exactly one image. Show a real hand hol)."
+      },
+      {
+        "source_id": "ad-limit_662",
+        "detail": "Active limit for ad_34 in scope_1156: $118.0 (The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. )."
+      },
+      {
+        "source_id": "delivery_2065",
+        "detail": "ad_33 in scope_1156 on 2025-12-30: spend=$539.52, impressions=86058, clicks=2416."
+      },
+      {
+        "source_id": "outcome-report_4340",
+        "detail": "Qualifying outcome count=128 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2119",
+        "detail": "eligible_case_return_rate=8.0% (32/400, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2066",
+        "detail": "ad_34 in scope_1156 on 2025-12-30: spend=$539.52, impressions=98048, clicks=2729."
+      },
+      {
+        "source_id": "outcome-report_4342",
+        "detail": "Qualifying outcome count=128 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2120",
+        "detail": "eligible_case_return_rate=7.55% (32/424, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2067",
+        "detail": "ad_153 in scope_1157 on 2025-12-16: spend=$657.2, impressions=111373, clicks=5021."
+      },
+      {
+        "source_id": "outcome-report_4344",
+        "detail": "Qualifying outcome count=176 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2121",
+        "detail": "eligible_case_return_rate=7.19% (80/1112, status=confirmed)."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Ad catalog record for ad_33 (DailyObjects, source=campaign, CTA=None): \"Find the Stack Leatherette case for your phone model and pick the colour that su\""
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Ad catalog record for ad_34 (DailyObjects, source=campaign, CTA=None): \"Find the Stack Leatherette case for your phone model and pick the colour that su\""
+      }
+    ],
+    "rationale": "Allocated $118.0 to ad_34 in scope_1156 ($118.0) based on settled cost_per_outcome and passing eligible_case_return_rate (<= 10.0%) as of 2026-05-15; left $32 unallocated."
+  }
+}

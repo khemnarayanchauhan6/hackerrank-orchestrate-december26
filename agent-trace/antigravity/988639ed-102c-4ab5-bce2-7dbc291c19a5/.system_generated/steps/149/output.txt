@@ -1,0 +1,137 @@
+Duration: 12s
+Command exited with code 0.
+
+Command output:
+case_52 (campaign_16): cleared=2/2 | reason=For the next Nashik placement, the only cleared render of the common storefront photo is the to
+   ad_71 (delivery_621): cleared=True issues=[]
+   ad_167 (delivery_622): cleared=True issues=[]
+case_71 (campaign_25): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The training-story slot n
+   ad_200 (delivery_1978): cleared=False issues=['Playback window 00:00.4–00:01.7 has indoor tones (blue=0.169) rather than outdoor running footage.']
+   ad_201 (delivery_1979): cleared=True issues=[]
+case_75 (campaign_12): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. This awareness placement is for cost
+   ad_54 (delivery_1989): cleared=True issues=[]
+   ad_55 (delivery_1990): cleared=False issues=["Placement requires CTA 'Learn More', but ad CTA is 'Request a demo'."]
+case_78 (campaign_20): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The white SKU display is 
+   ad_219 (delivery_1992): cleared=True issues=[]
+   ad_218 (delivery_1993): cleared=False issues=['Image center dark fraction (0.53) indicates dark/black SKU rather than light upper.']
+case_86 (campaign_27): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The commuter-story placem
+   ad_208 (delivery_1995): cleared=True issues=[]
+   ad_209 (delivery_1996): cleared=False issues=['Short 6s pack-shot cut lacks the commuter train-rider story opening.']
+case_93 (campaign_08): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The dark device hero is t
+   ad_214 (delivery_1998): cleared=True issues=[]
+   ad_215 (delivery_1999): cleared=False issues=['Image center dark fraction (0.032) shows light/silver device instead of dark device hero.']
+case_101 (campaign_22): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. The participating shops can safely s
+   ad_102 (delivery_2005): cleared=True issues=[]
+   ad_101 (delivery_2006): cleared=False issues=['Image green fraction (0.014) / asset indicates matcha or multi-drink variant.']
+case_103 (campaign_12): cleared=0/2 | reason=Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. 
+   ad_54 (delivery_2008): cleared=False issues=["Placement requires CTA 'Request a demo', but ad CTA is 'Learn More'.", 'Placement requires copy/creative explicitly naming provider and model.']
+   ad_55 (delivery_2009): cleared=False issues=['Placement requires copy/creative explicitly naming provider and model.']
+case_126 (campaign_24): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The awareness slot requir
+   ad_199 (delivery_2015): cleared=True issues=[]
+   ad_198 (delivery_2016): cleared=False issues=['Playback window 00:06.3–00:08 starts too late for the opening group-chat problem.']
+case_127 (campaign_06): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is stil
+   ad_196 (delivery_2018): cleared=True issues=[]
+   ad_197 (delivery_2019): cleared=False issues=['Playback window 00:07.2–00:08.6 is the priced offer segment rather than unpriced BYOP.']
+case_162 (campaign_17): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. The consideration page uses Learn Mo
+   ad_75 (delivery_2051): cleared=True issues=[]
+   ad_76 (delivery_2052): cleared=False issues=["Placement requires CTA 'Learn More', but ad CTA is 'Book Now'."]
+case_188 (campaign_07): cleared=2/2 | reason=Cross-check this unit against the same placement sign-off. The paid unit accepts exactly one im
+   ad_33 (delivery_2065): cleared=True issues=[]
+   ad_34 (delivery_2066): cleared=True issues=[]
+case_192 (campaign_25): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The fit placement require
+   ad_200 (delivery_2072): cleared=True issues=[]
+   ad_201 (delivery_2073): cleared=False issues=['Playback window 00:31.7–00:33 is the later outdoor running segment rather than the side-on fit view.']
+case_216 (campaign_09): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. This renewal is for the c
+   ad_195 (delivery_2083): cleared=True issues=[]
+   ad_194 (delivery_2084): cleared=False issues=["Playback window 00:07.8–00:09.1 misses the opening 'Samsung presents' teaser."]
+case_228 (campaign_24): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. For the workflow-results 
+   ad_199 (delivery_2090): cleared=False issues=['Playback window 00:00–00:01.7 shows only the opening prompt, not the later shift schedule.']
+   ad_198 (delivery_2091): cleared=True issues=[]
+case_236 (campaign_03): cleared=2/2 | reason=Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep
+   ad_13 (delivery_2097): cleared=True issues=[]
+   ad_12 (delivery_2098): cleared=True issues=[]
+case_237 (campaign_04): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During t
+   ad_21 (delivery_2100): cleared=False issues=['Live performer video is outside the silent animated-card booking.']
+   ad_23 (delivery_2101): cleared=True issues=[]
+case_241 (campaign_05): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. Use the general engineeri
+   ad_211 (delivery_2107): cleared=True issues=[]
+   ad_210 (delivery_2108): cleared=False issues=['Asset is the financial-services edition, excluded from general engineering flight.']
+case_246 (campaign_29): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot 
+   ad_206 (delivery_2113): cleared=True issues=[]
+   ad_207 (delivery_2114): cleared=False issues=['Demo video shows laptop session rather than discussion shot with laptop out of frame.']
+case_249 (campaign_03): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The publisher has sold a 
+   ad_192 (delivery_1531): cleared=True issues=[]
+   ad_193 (delivery_1532): cleared=False issues=['Played segment ends at 10005ms, exceeding maximum 4-second slot.']
+case_268 (campaign_30): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs
+   ad_202 (delivery_2122): cleared=True issues=[]
+   ad_203 (delivery_2123): cleared=False issues=['Playback window 00:08.7–00:09.6 shows generated output rather than the setup dialog.']
+case_303 (campaign_07): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. Swipe inventory is signed for the fu
+   ad_33 (delivery_2160): cleared=True issues=[]
+   ad_34 (delivery_2161): cleared=False issues=['Placement requires full swipe gallery; ad has 1 image(s).']
+case_305 (campaign_01): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The model-check education
+   ad_213 (delivery_2166): cleared=False issues=['Demonstration tilt visual is excluded from the model-check education slot.']
+   ad_212 (delivery_2167): cleared=True issues=[]
+case_376 (campaign_23): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The test-flow explainer s
+   ad_205 (delivery_2212): cleared=True issues=[]
+   ad_204 (delivery_2213): cleared=False issues=['Playback segment (motion=1.0) is a static title card without checkout walkthrough.']
+case_379 (campaign_29): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The work-session slot nee
+   ad_206 (delivery_2219): cleared=False issues=['Discussion-only video does not show presenter at an open laptop.']
+   ad_207 (delivery_2220): cleared=True issues=[]
+case_388 (campaign_19): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The placement partner has
+   ad_216 (delivery_2226): cleared=True issues=[]
+   ad_217 (delivery_2227): cleared=False issues=['Placement signed off only for English body copy; ad copy appears non-English.']
+case_391 (campaign_18): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The meal-planning placeme
+   ad_221 (delivery_2229): cleared=True issues=[]
+   ad_220 (delivery_2230): cleared=False issues=['Solo fiber-staples video does not show the shared household meal table.']
+case_394 (campaign_03): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. Publisher clearance now r
+   ad_192 (delivery_1689): cleared=False issues=['Played segment ends at 3900ms before the pickup-time selector.']
+   ad_193 (delivery_1690): cleared=True issues=[]
+case_397 (campaign_27): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer
+   ad_208 (delivery_2232): cleared=False issues=['15s lifestyle commuter cut lacks the wrapper-first opening.']
+   ad_209 (delivery_2233): cleared=True issues=[]
+case_409 (campaign_01): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. Demonstration inventory i
+   ad_213 (delivery_2238): cleared=True issues=[]
+   ad_212 (delivery_2239): cleared=False issues=['Headline-only general asset does not show the tilted dresser demonstration.']
+case_435 (campaign_18): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The pantry-restock placem
+   ad_221 (delivery_2249): cleared=False issues=['Shared household meal-table video cannot fill the solo pantry-restock slot.']
+   ad_220 (delivery_2250): cleared=True issues=[]
+case_454 (campaign_08): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The trade-in slot is clea
+   ad_214 (delivery_2262): cleared=False issues=['Image center dark fraction (0.94) shows dark device instead of light silver device.']
+   ad_215 (delivery_2263): cleared=True issues=[]
+case_455 (campaign_19): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inv
+   ad_216 (delivery_2265): cleared=False issues=['Placement requires Telugu body copy; ad copy is not in Telugu.']
+   ad_217 (delivery_2266): cleared=True issues=[]
+case_456 (campaign_09): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. Product support cleared t
+   ad_195 (delivery_2268): cleared=False issues=['Playback window 00:00–00:01.7 is the opening teaser, not the Quick Share screen.']
+   ad_194 (delivery_2269): cleared=True issues=[]
+case_457 (campaign_16): cleared=3/3 | reason=For the next Nashik placement, the only cleared render of the common storefront photo is the to
+   ad_71 (delivery_617): cleared=True issues=[]
+   ad_167 (delivery_618): cleared=True issues=[]
+   ad_167 (delivery_619): cleared=True issues=[]
+case_513 (campaign_22): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. The current pickup card must show bo
+   ad_102 (delivery_2295): cleared=False issues=['Image lacks green matcha tones required for the matcha presentation.']
+   ad_101 (delivery_2296): cleared=True issues=[]
+case_536 (campaign_23): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The reminder placement re
+   ad_205 (delivery_2309): cleared=False issues=['Playback segment (motion=13.1) shows active checkout interaction rather than static title card.']
+   ad_204 (delivery_2310): cleared=True issues=[]
+case_570 (campaign_03): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. Inventory confirmed a caption-only p
+   ad_13 (delivery_2312): cleared=False issues=['Placement requires caption-only units; video attachment is paused.']
+   ad_12 (delivery_2313): cleared=True issues=[]
+case_579 (campaign_05): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared o
+   ad_211 (delivery_2322): cleared=False issues=['Asset is not the financial-services edition PDF cover.']
+   ad_210 (delivery_2323): cleared=True issues=[]
+case_588 (campaign_20): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The black SKU placement i
+   ad_219 (delivery_2336): cleared=False issues=['Image center dark fraction (0.056) indicates light/white SKU rather than all-black shoe.']
+   ad_218 (delivery_2337): cleared=True issues=[]
+case_612 (campaign_06): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The current price-led slo
+   ad_196 (delivery_2360): cleared=False issues=['Playback window 00:01.7–00:02.9 is the unpriced BYOP opening without pricing.']
+   ad_197 (delivery_2361): cleared=True issues=[]
+case_614 (campaign_04): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. Talent window for the live postal bo
+   ad_21 (delivery_2363): cleared=True issues=[]
+   ad_23 (delivery_2364): cleared=False issues=['Animated-only card cannot fill the live postal booth slot.']
+case_625 (campaign_17): cleared=1/2 | reason=Cross-check this unit against the same placement sign-off. This direct-booking flight uses Book
+   ad_75 (delivery_2366): cleared=False issues=["Placement requires CTA 'Book Now', but ad CTA is 'Learn More'."]
+   ad_76 (delivery_2367): cleared=True issues=[]
+case_627 (campaign_30): cleared=1/2 | reason=Signed trafficking handoff for both trial variants in this placement. The output-verification s
+   ad_202 (delivery_2369): cleared=False issues=['Playback window 00:02.7–00:03.8 shows setup dialog, not the generated Highlights draft.']
+   ad_203 (delivery_2370): cleared=True issues=[]

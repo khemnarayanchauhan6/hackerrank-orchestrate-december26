@@ -1,0 +1,150 @@
+{
+  "trace": {
+    "case_id": "case_298",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_298"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_298"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_298",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_298"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_298",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 75.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "spend_usd": 115.66,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 108
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "spend_usd": 115.66,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_298",
+        "detail": "Objective=cost_per_outcome, budget=$150.0, cutoff=2026-05-13, secondary=eligible_case_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_477",
+        "detail": "Scope Mumbai (Instagram), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_101",
+        "detail": "Active limit for ad_34 in scope_477: $75.0 (Current approved ceiling for this delivery line.)."
+      },
+      {
+        "source_id": "delivery_1040",
+        "detail": "ad_33 in scope_477 on 2026-05-02: spend=$115.66, impressions=20089, clicks=636."
+      },
+      {
+        "source_id": "outcome-report_2152",
+        "detail": "Qualifying outcome count=None (status=pending)."
+      },
+      {
+        "source_id": "secondary-report_1109",
+        "detail": "eligible_case_return_rate=7.41% (8/108, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1041",
+        "detail": "ad_34 in scope_477 on 2026-05-02: spend=$115.66, impressions=21726, clicks=365."
+      },
+      {
+        "source_id": "outcome-report_2151",
+        "detail": "Qualifying outcome count=13 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1110",
+        "detail": "eligible_case_return_rate=8.0% (8/100, status=confirmed)."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Ad catalog record for ad_33 (DailyObjects, source=campaign, CTA=None): \"Find the Stack Leatherette case for your phone model and pick the colour that su\""
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Ad catalog record for ad_34 (DailyObjects, source=campaign, CTA=None): \"Find the Stack Leatherette case for your phone model and pick the colour that su\""
+      }
+    ],
+    "rationale": "Allocated $75.0 to ad_34 in scope_477 ($75.0) based on settled cost_per_outcome and passing eligible_case_return_rate (<= 10.0%) as of 2026-05-13; left $75 unallocated."
+  }
+}

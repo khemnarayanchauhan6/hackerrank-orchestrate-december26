@@ -1,0 +1,256 @@
+{
+  "trace": {
+    "case_id": "case_550",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_550"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_550"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_550",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_550"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_550",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 784
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Check holiday pickup availability for this Apple Watch before you order.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Check holiday pickup availability for this Apple Watch before you order",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_145"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Target control in Twin Cities. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…” The button reads “Shop Now”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-07."
+        ],
+        "finding": "arm_01 (ad_09, deliveries=delivery_529): $864.64 spend, 91 outcomes ($9.5/outcome), secondary 5.49% (35/637, pass); arm_02 (ad_145, deliveries=delivery_530): $864.64 spend, 154 outcomes ($5.61/outcome), secondary 5.36% (42/784, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_145",
+          "ad_145 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if max_confirmed_outcomes improves and late_gift_fulfillment_rate remains at or below 6.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_550",
+        "detail": "Objective=max_confirmed_outcomes, budget=$125.0, cutoff=2026-12-19, secondary=late_gift_fulfillment_rate <= 6.0%."
+      },
+      {
+        "source_id": "scope_131",
+        "detail": "Scope Twin Cities (Facebook), eligible=1, max_spend_usd=125.0."
+      },
+      {
+        "source_id": "scope_132",
+        "detail": "Scope Chicago (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_529",
+        "detail": "ad_09 in scope_131 on 2026-12-07: spend=$864.64, impressions=57641, clicks=1927."
+      },
+      {
+        "source_id": "outcome-report_1114",
+        "detail": "Qualifying outcome count=91 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_618",
+        "detail": "late_gift_fulfillment_rate=5.49% (35/637, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_530",
+        "detail": "ad_145 in scope_131 on 2026-12-07: spend=$864.64, impressions=57641, clicks=2013."
+      },
+      {
+        "source_id": "outcome-report_1116",
+        "detail": "Qualifying outcome count=154 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_619",
+        "detail": "late_gift_fulfillment_rate=5.36% (42/784, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_531",
+        "detail": "ad_11 in scope_132 on 2026-12-07: spend=$735.0, impressions=44147, clicks=2156."
+      },
+      {
+        "source_id": "outcome-report_1118",
+        "detail": "Qualifying outcome count=189 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_620",
+        "detail": "late_gift_fulfillment_rate=4.84% (39/806, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_550",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "delivery_722",
+        "detail": "Peer delivery ad_10 in scope_259 on 2026-12-08 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1046",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_723",
+        "detail": "Peer delivery ad_10 in scope_260 on 2026-12-08 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1048",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2024",
+        "detail": "Peer delivery ad_10 in scope_1124 on 2026-12-09 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4253",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2290",
+        "detail": "Peer delivery ad_10 in scope_1317 on 2026-12-09 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4810",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Ad catalog record for ad_09 (Target, source=campaign, CTA=Shop Now): \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions a\""
+      },
+      {
+        "source_id": "ad_145",
+        "detail": "Ad catalog record for ad_145 (Target, source=campaign, CTA=Shop Now): \"Check holiday pickup availability for this Apple Watch before you order.\nApple W\""
+      },
+      {
+        "source_id": "ad_10",
+        "detail": "Peer ad catalog record for ad_10 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $125.0 to ad_145 in scope_131 ($125.0) based on settled max_confirmed_outcomes and passing late_gift_fulfillment_rate (<= 6.0%) as of 2026-12-19; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

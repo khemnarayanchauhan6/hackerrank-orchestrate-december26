@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_200",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_200"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_200"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_200",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_200"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_200",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 678
+        }
+      },
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 528
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_81"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_200",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Amazon control in Atlanta. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”."
+        ],
+        "held_fixed": [
+          "The Amazon control ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "arm_01 (ad_81, deliveries=delivery_634): $790.32 spend, 78 outcomes ($10.13/outcome), secondary 8.85% (60/678, pass); arm_02 (ad_170, deliveries=delivery_635): $790.32 spend, 132 outcomes ($5.99/outcome), secondary pending",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_81",
+          "ad_81 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and substitution_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_200",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-07-04, secondary=substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_200",
+        "detail": "Scope Atlanta (Instagram), eligible=1, max_spend_usd=160.0."
+      },
+      {
+        "source_id": "scope_201",
+        "detail": "Scope Chicago (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_634",
+        "detail": "ad_81 in scope_200 on 2026-06-19: spend=$790.32, impressions=46948, clicks=2055."
+      },
+      {
+        "source_id": "outcome-report_1324",
+        "detail": "Qualifying outcome count=78 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_727",
+        "detail": "substitution_rate=8.85% (60/678, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_635",
+        "detail": "ad_170 in scope_200 on 2026-06-19: spend=$790.32, impressions=46948, clicks=2624."
+      },
+      {
+        "source_id": "outcome-report_1326",
+        "detail": "Qualifying outcome count=132 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_728",
+        "detail": "substitution_rate=None% (None/528, status=pending)."
+      },
+      {
+        "source_id": "delivery_636",
+        "detail": "ad_82 in scope_201 on 2026-06-19: spend=$671.82, impressions=52718, clicks=3496."
+      },
+      {
+        "source_id": "outcome-report_1328",
+        "detail": "Qualifying outcome count=162 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_730",
+        "detail": "substitution_rate=9.17% (66/720, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_200",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Ad catalog record for ad_81 (Amazon, source=campaign, CTA=Shop Now): \"Planning dinners for the week? Build your first Amazon Grocery basket and check \""
+      },
+      {
+        "source_id": "ad_170",
+        "detail": "Ad catalog record for ad_170 (Amazon, source=campaign, CTA=Shop Now): \"Check grocery delivery for your ZIP code before building a basket.\nPlanning dinn\""
+      }
+    ],
+    "rationale": "Allocated $160.0 to ad_81 in scope_200 ($160.0) based on settled cost_per_outcome and passing substitution_rate (<= 10.0%) as of 2026-07-04; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

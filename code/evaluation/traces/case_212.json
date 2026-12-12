@@ -1,0 +1,202 @@
+{
+  "trace": {
+    "case_id": "case_212",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_212"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_212"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_212",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_212"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_212",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "allocation_usd": 77.0
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 43.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "spend_usd": 1233.76,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 3386.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 756
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "spend_usd": 1233.76,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6158.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1056
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "spend_usd": 1310.87,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 1923.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 726
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_212",
+        "detail": "Objective=net_value, budget=$155.0, cutoff=2026-06-18, secondary=coastal_collection_return_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_772",
+        "detail": "Scope New York (Facebook), eligible=1, max_spend_usd=77.0."
+      },
+      {
+        "source_id": "scope_773",
+        "detail": "Scope Massachusetts (Facebook), eligible=1, max_spend_usd=35.0."
+      },
+      {
+        "source_id": "ad-limit_217",
+        "detail": "Active limit for ad_123 in scope_772: $77.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "ad-limit_216",
+        "detail": "Active limit for ad_124 in scope_772: $77.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "delivery_1496",
+        "detail": "ad_124 in scope_772 on 2026-06-03: spend=$1233.76, impressions=102856, clicks=2714."
+      },
+      {
+        "source_id": "outcome-report_3147",
+        "detail": "Qualifying outcome count=110 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1565",
+        "detail": "coastal_collection_return_rate=5.56% (42/756, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1497",
+        "detail": "ad_123 in scope_772 on 2026-06-03: spend=$1233.76, impressions=85315, clicks=3800."
+      },
+      {
+        "source_id": "outcome-report_3149",
+        "detail": "Qualifying outcome count=176 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1566",
+        "detail": "coastal_collection_return_rate=6.25% (66/1056, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1498",
+        "detail": "ad_124 in scope_773 on 2026-06-03: spend=$1310.87, impressions=96425, clicks=2931."
+      },
+      {
+        "source_id": "outcome-report_3151",
+        "detail": "Qualifying outcome count=77 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1567",
+        "detail": "coastal_collection_return_rate=4.55% (33/726, status=confirmed)."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Ad catalog record for ad_124 (Bose, source=campaign, CTA=Check availability): \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-e\""
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Ad catalog record for ad_123 (Bose, source=campaign, CTA=Shop Now): \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds \""
+      }
+    ],
+    "rationale": "Allocated $112.0 to ad_123 in scope_772 ($77.0), ad_124 in scope_773 ($35.0) based on settled net_value and passing coastal_collection_return_rate (<= 8.0%) as of 2026-06-18; left $43 unallocated."
+  }
+}

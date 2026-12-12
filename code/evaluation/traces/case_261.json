@@ -1,0 +1,202 @@
+{
+  "trace": {
+    "case_id": "case_261",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_261"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_261"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_261",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_261"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_261",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_805"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "spend_usd": 328.35,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 740
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "spend_usd": 328.35,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_805"
+        },
+        "spend_usd": 348.9,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 565
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_261",
+        "detail": "Objective=cost_per_outcome, budget=$120.0, cutoff=2026-01-28, secondary=kit_eligibility_rejection_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_804",
+        "detail": "Scope New York City (Google Ads), eligible=1, max_spend_usd=60.0."
+      },
+      {
+        "source_id": "scope_805",
+        "detail": "Scope Chicago (Google Ads), eligible=1, max_spend_usd=35.0."
+      },
+      {
+        "source_id": "ad-limit_234",
+        "detail": "Active limit for ad_01 in scope_804: $60.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "ad-limit_235",
+        "detail": "Active limit for ad_05 in scope_804: $60.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "delivery_1551",
+        "detail": "ad_01 in scope_804 on 2025-03-10: spend=$328.35, impressions=38509, clicks=2101."
+      },
+      {
+        "source_id": "outcome-report_3262",
+        "detail": "Qualifying outcome count=75 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1620",
+        "detail": "kit_eligibility_rejection_rate=9.46% (70/740, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1552",
+        "detail": "ad_05 in scope_804 on 2025-03-10: spend=$328.35, impressions=38315, clicks=1529."
+      },
+      {
+        "source_id": "outcome-report_3264",
+        "detail": "Qualifying outcome count=105 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1621",
+        "detail": "kit_eligibility_rejection_rate=9.38% (45/480, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1553",
+        "detail": "ad_05 in scope_805 on 2025-03-10: spend=$348.9, impressions=48112, clicks=1405."
+      },
+      {
+        "source_id": "outcome-report_3266",
+        "detail": "Qualifying outcome count=60 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1622",
+        "detail": "kit_eligibility_rejection_rate=9.73% (55/565, status=confirmed)."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Ad catalog record for ad_01 (IKEA, source=campaign, CTA=Learn More): \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your mode\""
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Ad catalog record for ad_05 (IKEA, source=campaign, CTA=Learn More): \"Anchoring furniture keeps homes safer Make your home safer Safer homes start her\""
+      }
+    ],
+    "rationale": "Allocated $95.0 to ad_05 in scope_804 ($60.0), ad_05 in scope_805 ($35.0) based on settled cost_per_outcome and passing kit_eligibility_rejection_rate (<= 12.0%) as of 2026-01-28; left $25 unallocated."
+  }
+}

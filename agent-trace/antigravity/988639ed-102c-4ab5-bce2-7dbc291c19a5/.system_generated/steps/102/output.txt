@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+=== Nike white vs black ===
+  media/nike/air-monarch-on-and-off-field-1362780035846833.jpg -> {'w': 600, 'h': 600, 'mean_rgb': [237.6, 238.0, 239.4], 'center_mean_rgb': [218.8, 219.7, 223.1], 'bright_frac': 0.897, 'dark_frac': 0.026, 'center_dark_frac': 0.056, 'purple_frac': 0.001, 'green_frac': 0.0, 'blue_frac': 0.031, 'edge_density': 0.031}
+  media/nike/air-monarch-work-3422506447952881.jpg -> {'w': 600, 'h': 600, 'mean_rgb': [208.2, 208.2, 208.2], 'center_mean_rgb': [132.5, 132.5, 132.5], 'bright_frac': 0.78, 'dark_frac': 0.181, 'center_dark_frac': 0.53, 'purple_frac': 0.0, 'green_frac': 0.0, 'blue_frac': 0.0, 'edge_density': 0.028}
+=== Apple dark vs silver ===
+  media/apple/android-trade-in-1059952120380116.jpg -> {'w': 600, 'h': 600, 'mean_rgb': [137.9, 137.9, 138.9], 'center_mean_rgb': [42.0, 42.0, 44.0], 'bright_frac': 0.447, 'dark_frac': 0.466, 'center_dark_frac': 0.94, 'purple_frac': 0.009, 'green_frac': 0.0, 'blue_frac': 0.008, 'edge_density': 0.028}
+  media/apple/iphone-trade-in-1446205074020714.jpg -> {'w': 600, 'h': 600, 'mean_rgb': [228.8, 228.8, 228.2], 'center_mean_rgb': [203.2, 203.2, 201.9], 'bright_frac': 0.882, 'dark_frac': 0.023, 'center_dark_frac': 0.032, 'purple_frac': 0.002, 'green_frac': 0.0, 'blue_frac': 0.003, 'edge_density': 0.02}
+=== CHAGEE oolong vs matcha ===
+  media/chagee/tiramisu-teas-1-1714832280077078-01.jpg -> {'w': 480, 'h': 600, 'mean_rgb': [186.4, 170.9, 162.0], 'center_mean_rgb': [129.6, 91.0, 67.5], 'bright_frac': 0.657, 'dark_frac': 0.174, 'center_dark_frac': 0.493, 'purple_frac': 0.0, 'green_frac': 0.0, 'blue_frac': 0.0, 'edge_density': 0.041}
+  media/chagee/tiramisu-teas-1-1714832280077078-02.jpg -> {'w': 480, 'h': 600, 'mean_rgb': [169.2, 160.1, 150.5], 'center_mean_rgb': [97.4, 77.2, 47.5], 'bright_frac': 0.594, 'dark_frac': 0.259, 'center_dark_frac': 0.639, 'purple_frac': 0.0, 'green_frac': 0.014, 'blue_frac': 0.0, 'edge_density': 0.048}
+  media/chagee/tiramisu-teas-1-1714832280077078-03.jpg -> {'w': 480, 'h': 600, 'mean_rgb': [182.8, 174.0, 167.1], 'center_mean_rgb': [97.5, 70.7, 50.5], 'bright_frac': 0.695, 'dark_frac': 0.204, 'center_dark_frac': 0.709, 'purple_frac': 0.0, 'green_frac': 0.006, 'blue_frac': 0.0, 'edge_density': 0.048}
+=== Stripe purple vs checkout ===
+  media/stripe/get-paid-without-code-954052993221562.jpg -> {'missing': True}
+  media/stripe/share-a-payment-link-1687311075498448.jpg -> {'missing': True}
+=== Ramp ownership vs visibility ===
+  media/ramp/ai-cost-ownership-2699190287187759.jpg -> {'w': 480, 'h': 600, 'mean_rgb': [127.5, 136.4, 124.5], 'center_mean_rgb': [162.6, 168.7, 166.9], 'bright_frac': 0.232, 'dark_frac': 0.004, 'center_dark_frac': 0.307, 'purple_frac': 0.0, 'green_frac': 0.412, 'blue_frac': 0.011, 'edge_density': 0.033}
+  media/ramp/ai-spend-visibility-2989588154829248.jpg -> {'missing': True}

@@ -1,0 +1,40 @@
+Duration: 35s
+Command exited with code 0.
+
+Command output:
+C:\Users\khemn\AppData\Roaming\Python\Python314\site-packages\pytest_asyncio\plugin.py:207: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session"
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-8.3.4, pluggy-1.6.0 -- C:\Program Files\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26
+plugins: anyio-4.14.2, asyncio-0.25.0, cov-5.0.0
+asyncio: mode=Mode.STRICT, asyncio_default_fixture_loop_scope=None
+collecting ... collected 16 items
+
+code/evaluation/test_constraints.py::test_verifier_rejects_negative_and_ineligible_and_over_cap PASSED [  6%]
+code/evaluation/test_constraints.py::test_operator_gte_secondary_constraint_enforced PASSED [ 12%]
+code/evaluation/test_decisions.py::test_tool_registry_executes_all_four_tools PASSED [ 18%]
+code/evaluation/test_decisions.py::test_sample_37_cases_match_worked_allocations PASSED [ 25%]
+code/evaluation/test_decisions.py::test_proposed_test_cost_and_deadline_feasibility PASSED [ 31%]
+code/evaluation/test_evidence.py::test_safe_div_avoids_zero_division PASSED [ 37%]
+code/evaluation/test_evidence.py::test_delayed_and_pending_reporting_respected PASSED [ 43%]
+code/evaluation/test_evidence.py::test_authoritative_outcome_supersedes_operational_export PASSED [ 50%]
+code/evaluation/test_evidence.py::test_funnel_clicks_not_equated_to_outcomes PASSED [ 56%]
+code/evaluation/test_evidence.py::test_ab_comparison_detects_non_poolable_deliveries PASSED [ 62%]
+code/evaluation/test_evidence.py::test_creative_inspection_handles_carousel_and_video_segments PASSED [ 68%]
+code/evaluation/test_output.py::test_output_csv_schema_and_coverage_if_present PASSED [ 75%]
+code/evaluation/test_retrieval.py::test_loads_all_500_scored_and_37_sample_requests PASSED [ 81%]
+code/evaluation/test_retrieval.py::test_missing_dataset_dir_raises_data_quality_error PASSED [ 87%]
+code/evaluation/test_retrieval.py::test_cutoff_excludes_future_ad_limits PASSED [ 93%]
+code/evaluation/test_retrieval.py::test_client_brief_constraints_retrieved PASSED [100%]
+
+============================== warnings summary ===============================
+code/evaluation/test_constraints.py::test_verifier_rejects_negative_and_ineligible_and_over_cap
+  C:\Users\khemn\AppData\Roaming\Python\Python314\site-packages\pytest_asyncio\plugin.py:1153: DeprecationWarning: 'asyncio.get_event_loop_policy' is deprecated and slated for removal in Python 3.16
+    return asyncio.get_event_loop_policy()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 16 passed, 1 warning in 26.44s ========================

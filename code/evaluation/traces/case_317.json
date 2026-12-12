@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_317",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_317"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_317"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_317",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_317"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_317",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 280
+        }
+      },
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 504
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Check all four devices before you start switching your household.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Check all four devices before you start switching your household",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_151"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-02-27."
+        ],
+        "finding": "arm_01 (ad_28, deliveries=delivery_555): $475.56 spend, 52 outcomes ($9.15/outcome), secondary 8.57% (24/280, pass); arm_02 (ad_151, deliveries=delivery_556): $475.56 spend, 108 outcomes ($4.4/outcome), secondary 8.73% (44/504, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_151",
+          "ad_151 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and number_transfer_failure_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_317",
+        "detail": "Objective=cost_per_outcome, budget=$145.0, cutoff=2026-03-14, secondary=number_transfer_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_148",
+        "detail": "Scope Dallas–Fort Worth (Instagram), eligible=1, max_spend_usd=145.0."
+      },
+      {
+        "source_id": "scope_149",
+        "detail": "Scope Houston (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_555",
+        "detail": "ad_28 in scope_148 on 2026-02-27: spend=$475.56, impressions=31488, clicks=1233."
+      },
+      {
+        "source_id": "outcome-report_1166",
+        "detail": "Qualifying outcome count=52 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_645",
+        "detail": "number_transfer_failure_rate=8.57% (24/280, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_556",
+        "detail": "ad_151 in scope_148 on 2026-02-27: spend=$475.56, impressions=31488, clicks=1346."
+      },
+      {
+        "source_id": "outcome-report_1168",
+        "detail": "Qualifying outcome count=108 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_646",
+        "detail": "number_transfer_failure_rate=8.73% (44/504, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_557",
+        "detail": "ad_29 in scope_149 on 2026-02-27: spend=$404.24, impressions=35743, clicks=1549."
+      },
+      {
+        "source_id": "outcome-report_1170",
+        "detail": "Qualifying outcome count=128 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_647",
+        "detail": "number_transfer_failure_rate=8.51% (32/376, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_317",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Ad catalog record for ad_28 (AT&T, source=campaign, CTA=Shop Now): \"Bring four eligible phones and see whether your household qualifies for the adve\""
+      },
+      {
+        "source_id": "ad_151",
+        "detail": "Ad catalog record for ad_151 (AT&T, source=campaign, CTA=Shop Now): \"Check all four devices before you start switching your household.\nBring four eli\""
+      }
+    ],
+    "rationale": "Allocated $145.0 to ad_151 in scope_148 ($145.0) based on settled cost_per_outcome and passing number_transfer_failure_rate (<= 10.0%) as of 2026-03-14; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

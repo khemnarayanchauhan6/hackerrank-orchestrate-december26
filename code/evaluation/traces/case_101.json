@@ -1,0 +1,190 @@
+{
+  "trace": {
+    "case_id": "case_101",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_101"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_101"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_101",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_101"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_101",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "spend_usd": 709.17,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 357
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "spend_usd": 709.17,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 406
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_101",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-07-24, secondary=paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1113",
+        "detail": "Scope Los Angeles (Facebook), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_1114",
+        "detail": "Scope Orange County (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_653",
+        "detail": "Active limit for ad_101 in scope_1113: $135.0 (Cross-check this unit against the same placement sign-off. The participating shops can safely show the Da Hong Pao with )."
+      },
+      {
+        "source_id": "ad-limit_650",
+        "detail": "Active limit for ad_102 in scope_1113: $135.0 (The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredie)."
+      },
+      {
+        "source_id": "delivery_2005",
+        "detail": "ad_102 in scope_1113 on 2026-07-09: spend=$709.17, impressions=62210, clicks=1928."
+      },
+      {
+        "source_id": "outcome-report_4213",
+        "detail": "Qualifying outcome count=161 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2068",
+        "detail": "paid_pickup_cancellation_rate=5.88% (21/357, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2006",
+        "detail": "ad_101 in scope_1113 on 2026-07-09: spend=$709.17, impressions=59630, clicks=1969."
+      },
+      {
+        "source_id": "outcome-report_4215",
+        "detail": "Qualifying outcome count=161 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2069",
+        "detail": "paid_pickup_cancellation_rate=5.17% (21/406, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2007",
+        "detail": "ad_106 in scope_1114 on 2026-06-25: spend=$842.17, impressions=55721, clicks=5106."
+      },
+      {
+        "source_id": "outcome-report_4217",
+        "detail": "Qualifying outcome count=203 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2070",
+        "detail": "paid_pickup_cancellation_rate=5.47% (49/896, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_740",
+        "detail": "Peer delivery ad_105 in scope_277 on 2026-07-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1082",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_741",
+        "detail": "Peer delivery ad_105 in scope_278 on 2026-07-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1084",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad catalog record for ad_102 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad catalog record for ad_101 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer ad catalog record for ad_105 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_102 in scope_1113 ($135.0) based on settled cost_per_outcome and passing paid_pickup_cancellation_rate (<= 8.0%) as of 2026-07-24; left $0 unallocated."
+  }
+}

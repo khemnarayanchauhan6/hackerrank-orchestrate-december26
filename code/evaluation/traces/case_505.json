@@ -1,0 +1,258 @@
+{
+  "trace": {
+    "case_id": "case_505",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_505"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_505"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_505",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_505"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_505",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 40.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 255
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 435
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "spend_usd": 623.7,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 604
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_505",
+        "detail": "Objective=cost_per_outcome, budget=$150.0, cutoff=2026-07-15, secondary=eligible_soundgear_clips_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_975",
+        "detail": "Scope California (Instagram), eligible=1, max_spend_usd=75.0."
+      },
+      {
+        "source_id": "scope_976",
+        "detail": "Scope Florida (Instagram), eligible=1, max_spend_usd=35.0."
+      },
+      {
+        "source_id": "ad-limit_397",
+        "detail": "Active limit for ad_117 in scope_975: $75.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "ad-limit_396",
+        "detail": "Active limit for ad_118 in scope_975: $75.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "delivery_1800",
+        "detail": "ad_118 in scope_975 on 2026-07-01: spend=$587.07, impressions=54430, clicks=1127."
+      },
+      {
+        "source_id": "outcome-report_3781",
+        "detail": "Qualifying outcome count=108 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1869",
+        "detail": "eligible_soundgear_clips_return_rate=6.67% (17/255, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1801",
+        "detail": "ad_117 in scope_975 on 2026-07-01: spend=$587.07, impressions=52224, clicks=1765."
+      },
+      {
+        "source_id": "outcome-report_3783",
+        "detail": "Qualifying outcome count=162 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1870",
+        "detail": "eligible_soundgear_clips_return_rate=7.59% (33/435, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1802",
+        "detail": "ad_118 in scope_976 on 2026-07-01: spend=$623.7, impressions=58570, clicks=2436."
+      },
+      {
+        "source_id": "outcome-report_3785",
+        "detail": "Qualifying outcome count=81 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1871",
+        "detail": "eligible_soundgear_clips_return_rate=7.28% (44/604, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_748",
+        "detail": "Peer delivery ad_122 in scope_285 on 2026-07-07 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1098",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_749",
+        "detail": "Peer delivery ad_122 in scope_286 on 2026-07-08 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1100",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2014",
+        "detail": "Peer delivery ad_122 in scope_1117 on 2026-07-07 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4232",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2203",
+        "detail": "Peer delivery ad_122 in scope_1254 on 2026-07-07 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4629",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_746",
+        "detail": "Peer delivery ad_119 in scope_283 on 2026-07-07 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1094",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_747",
+        "detail": "Peer delivery ad_119 in scope_284 on 2026-07-08 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1096",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Ad catalog record for ad_118 (JBL, source=campaign, CTA=Shop now): \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear \""
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Ad catalog record for ad_117 (JBL, source=campaign, CTA=Shop now): \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL S\""
+      },
+      {
+        "source_id": "ad_122",
+        "detail": "Peer ad catalog record for ad_122 cited as benchmark context."
+      },
+      {
+        "source_id": "ad_119",
+        "detail": "Peer ad catalog record for ad_119 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $110.0 to ad_117 in scope_975 ($75.0), ad_118 in scope_976 ($35.0) based on settled cost_per_outcome and passing eligible_soundgear_clips_return_rate (<= 10.0%) as of 2026-07-15; left $40 unallocated."
+  }
+}

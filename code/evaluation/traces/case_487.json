@@ -1,0 +1,150 @@
+{
+  "trace": {
+    "case_id": "case_487",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_487"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_487"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_487",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_487"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_487",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_576"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_576"
+        },
+        "spend_usd": 89.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 105
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_576"
+        },
+        "spend_usd": 89.35,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 81
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_487",
+        "detail": "Objective=cost_per_outcome, budget=$120.0, cutoff=2026-01-27, secondary=kit_eligibility_rejection_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_576",
+        "detail": "Scope New York City (Facebook), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_114",
+        "detail": "Active limit for ad_05 in scope_576: $60.0 (Current approved ceiling for this delivery line.)."
+      },
+      {
+        "source_id": "delivery_1190",
+        "detail": "ad_01 in scope_576 on 2026-01-16: spend=$89.35, impressions=7204, clicks=254."
+      },
+      {
+        "source_id": "outcome-report_2491",
+        "detail": "Qualifying outcome count=None (status=pending)."
+      },
+      {
+        "source_id": "secondary-report_1259",
+        "detail": "kit_eligibility_rejection_rate=9.52% (10/105, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1191",
+        "detail": "ad_05 in scope_576 on 2026-01-16: spend=$89.35, impressions=9420, clicks=303."
+      },
+      {
+        "source_id": "outcome-report_2490",
+        "detail": "Qualifying outcome count=11 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1260",
+        "detail": "kit_eligibility_rejection_rate=9.88% (8/81, status=confirmed)."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Ad catalog record for ad_01 (IKEA, source=campaign, CTA=Learn More): \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your mode\""
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Ad catalog record for ad_05 (IKEA, source=campaign, CTA=Learn More): \"Anchoring furniture keeps homes safer Make your home safer Safer homes start her\""
+      }
+    ],
+    "rationale": "Allocated $60.0 to ad_05 in scope_576 ($60.0) based on settled cost_per_outcome and passing kit_eligibility_rejection_rate (<= 12.0%) as of 2026-01-27; left $60 unallocated."
+  }
+}

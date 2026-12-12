@@ -1,0 +1,207 @@
+{
+  "trace": {
+    "case_id": "case_601",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_601"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_601"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_601",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_601"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_601",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 403
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_13"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_601",
+        "detail": "Objective=cost_per_outcome, budget=$130.0, cutoff=2026-06-06, secondary=seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1361",
+        "detail": "Scope Seattle (Facebook), eligible=1, max_spend_usd=130.0."
+      },
+      {
+        "source_id": "scope_1362",
+        "detail": "Scope Boston (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_2345",
+        "detail": "ad_13 in scope_1361 on 2026-05-26: spend=$732.72, impressions=57496, clicks=944."
+      },
+      {
+        "source_id": "outcome-report_4924",
+        "detail": "Qualifying outcome count=160 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2359",
+        "detail": "seven_day_uninstall_rate=6.52% (24/368, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2346",
+        "detail": "ad_12 in scope_1361 on 2026-05-26: spend=$732.72, impressions=42928, clicks=1038."
+      },
+      {
+        "source_id": "outcome-report_4926",
+        "detail": "Qualifying outcome count=128 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2360",
+        "detail": "seven_day_uninstall_rate=7.69% (31/403, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2347",
+        "detail": "ad_12 in scope_1362 on 2026-04-28: spend=$862.96, impressions=67237, clicks=2699."
+      },
+      {
+        "source_id": "outcome-report_4928",
+        "detail": "Qualifying outcome count=240 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2361",
+        "detail": "seven_day_uninstall_rate=7.87% (80/1016, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2348",
+        "detail": "ad_17 in scope_1360 on 2026-05-26: spend=$486.43, impressions=32242, clicks=1134."
+      },
+      {
+        "source_id": "outcome-report_4931",
+        "detail": "Qualifying outcome count=70 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_724",
+        "detail": "Peer delivery ad_17 in scope_261 on 2026-05-26 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1050",
+        "detail": "Peer qualifying outcome count=156 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_725",
+        "detail": "Peer delivery ad_17 in scope_262 on 2026-05-25 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1052",
+        "detail": "Peer qualifying outcome count=168 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2218",
+        "detail": "Peer delivery ad_17 in scope_1265 on 2026-05-26 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4662",
+        "detail": "Peer qualifying outcome count=80 (status=confirmed)."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Ad catalog record for ad_13 (Starbucks, source=campaign, CTA=Install Now): \"On a tight break? Order in the Starbucks app and choose a pickup time at a parti\""
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Ad catalog record for ad_12 (Starbucks, source=campaign, CTA=Install Now): \"On a tight break? Order in the Starbucks app and choose a pickup time at a parti\""
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Peer ad catalog record for ad_17 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $130.0 to ad_13 in scope_1361 ($130.0) based on settled cost_per_outcome and passing seven_day_uninstall_rate (<= 10.0%) as of 2026-06-06; left $0 unallocated."
+  }
+}

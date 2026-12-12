@@ -1,0 +1,158 @@
+{
+  "trace": {
+    "case_id": "case_468",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_468"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_468"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_468",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_468"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_468",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_947"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_947"
+        },
+        "spend_usd": 804.1,
+        "qualifying_outcomes": 253,
+        "primary": {
+          "name": "net_value",
+          "value": 9821.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_948"
+        },
+        "spend_usd": 804.1,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "net_value",
+          "value": 7049.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 253
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_468",
+        "detail": "Objective=net_value, budget=$155.0, cutoff=2026-06-18, secondary=coastal_collection_return_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_947",
+        "detail": "Scope New York (Instagram), eligible=1, max_spend_usd=155.0."
+      },
+      {
+        "source_id": "scope_948",
+        "detail": "Scope Massachusetts (Instagram), eligible=1, max_spend_usd=125.0."
+      },
+      {
+        "source_id": "ad-limit_365",
+        "detail": "Active limit for ad_123 in scope_947: $155.0 (Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be tr)."
+      },
+      {
+        "source_id": "ad-limit_367",
+        "detail": "Active limit for ad_124 in scope_948: $77.0 (Approved local backup capacity.)."
+      },
+      {
+        "source_id": "delivery_1764",
+        "detail": "ad_123 in scope_947 on 2026-06-02: spend=$804.1, impressions=53763, clicks=1540."
+      },
+      {
+        "source_id": "outcome-report_3707",
+        "detail": "Qualifying outcome count=253 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1833",
+        "detail": "coastal_collection_return_rate=4.76% (16/336, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1765",
+        "detail": "ad_124 in scope_948 on 2026-06-02: spend=$804.1, impressions=53715, clicks=1540."
+      },
+      {
+        "source_id": "outcome-report_3709",
+        "detail": "Qualifying outcome count=187 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1834",
+        "detail": "coastal_collection_return_rate=4.35% (11/253, status=confirmed)."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Ad catalog record for ad_123 (Bose, source=campaign, CTA=Shop Now): \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds \""
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Ad catalog record for ad_124 (Bose, source=campaign, CTA=Check availability): \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-e\""
+      }
+    ],
+    "rationale": "Allocated $155.0 to ad_123 in scope_947 ($155.0) based on settled net_value and passing coastal_collection_return_rate (<= 8.0%) as of 2026-06-18; left $0 unallocated."
+  }
+}

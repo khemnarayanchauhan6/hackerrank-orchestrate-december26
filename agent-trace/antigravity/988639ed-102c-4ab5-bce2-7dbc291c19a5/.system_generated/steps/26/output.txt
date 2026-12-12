@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    import pandas as pd, sqlite3, glob, os, json
+ModuleNotFoundError: No module named 'pandas'

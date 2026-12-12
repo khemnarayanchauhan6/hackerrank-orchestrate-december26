@@ -1,0 +1,240 @@
+{
+  "trace": {
+    "case_id": "case_435",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_435"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_435"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_435",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_435"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_435",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video opening segment",
+        "proposed_change": "Test opening with the high-engagement segment (00:08.9–00:10.5) while holding copy, CTA, and audience fixed.",
+        "reference": "00:08.9–00:10.5",
+        "reason": "Later segment drew 0.98 CTA clicks per 100 starts vs 0.46 in the opening (00:04.9–00:06.7).",
+        "source_id": "video-segment_626"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_435",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_221, deliveries=delivery_2249): $664.08 spend, 82 outcomes ($8.1/outcome), secondary 6.38% (24/376, pass); arm_02 (ad_220, deliveries=delivery_2250): $664.08 spend, 110 outcomes ($6.04/outcome), secondary 7.41% (32/432, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_220",
+          "ad_220 with video opening segment edit"
+        ],
+        "varied": [
+          "video opening segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and substitution_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_435",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-07-03, secondary=substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1289",
+        "detail": "Scope Atlanta (Instagram), eligible=1, max_spend_usd=160.0."
+      },
+      {
+        "source_id": "scope_1290",
+        "detail": "Scope Chicago (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_946",
+        "detail": "Active limit for ad_220 in scope_1289: $160.0 (Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kit)."
+      },
+      {
+        "source_id": "ad-limit_945",
+        "detail": "Active limit for ad_221 in scope_1289: $160.0 (Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kit)."
+      },
+      {
+        "source_id": "delivery_2249",
+        "detail": "ad_221 in scope_1289 on 2026-04-08: spend=$664.08, impressions=48383, clicks=1415."
+      },
+      {
+        "source_id": "outcome-report_5276",
+        "detail": "Qualifying outcome count=82 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2275",
+        "detail": "substitution_rate=6.38% (24/376, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2250",
+        "detail": "ad_220 in scope_1289 on 2026-04-08: spend=$664.08, impressions=47400, clicks=1671."
+      },
+      {
+        "source_id": "outcome-report_5277",
+        "detail": "Qualifying outcome count=110 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2276",
+        "detail": "substitution_rate=7.41% (32/432, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2251",
+        "detail": "ad_83 in scope_1290 on 2026-04-11: spend=$520.26, impressions=43714, clicks=2147."
+      },
+      {
+        "source_id": "outcome-report_4731",
+        "detail": "Qualifying outcome count=150 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2277",
+        "detail": "substitution_rate=7.75% (60/774, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_435",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_221",
+        "detail": "Ad catalog record for ad_221 (Amazon, source=campaign, CTA=Shop Now): \"Check delivery for your ZIP code before building your first Amazon Grocery baske\""
+      },
+      {
+        "source_id": "ad_220",
+        "detail": "Ad catalog record for ad_220 (Amazon, source=campaign, CTA=Shop Now): \"Check delivery for your ZIP code before building your first Amazon Grocery baske\""
+      },
+      {
+        "source_id": "video-segment_626",
+        "detail": "Video segment evidence for the video opening segment recommendation on ad_220."
+      },
+      {
+        "source_id": "video-segment_624",
+        "detail": "Video segment 00:04.9–00:06.7 for ad_220: 0.46 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_625",
+        "detail": "Video segment 00:06.7–00:08.9 for ad_220: 0.96 CTA clicks per 100 starts."
+      }
+    ],
+    "rationale": "Allocated $160.0 to ad_220 in scope_1289 ($160.0) based on settled cost_per_outcome and passing substitution_rate (<= 10.0%) as of 2026-07-03; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

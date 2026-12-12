@@ -1,0 +1,238 @@
+{
+  "trace": {
+    "case_id": "case_201",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_201"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_201"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_201",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_201"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_201",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 45.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1190
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 1024
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "spend_usd": 1320.16,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 16.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 1035
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_201",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-03-25, secondary=eligible_fold8_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_760",
+        "detail": "Scope California (Instagram), eligible=1, max_spend_usd=80.0."
+      },
+      {
+        "source_id": "scope_761",
+        "detail": "Scope Texas (Instagram), eligible=1, max_spend_usd=35.0."
+      },
+      {
+        "source_id": "ad-limit_208",
+        "detail": "Active limit for ad_41 in scope_760: $80.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "ad-limit_209",
+        "detail": "Active limit for ad_42 in scope_760: $80.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "delivery_1476",
+        "detail": "ad_41 in scope_760 on 2026-03-11: spend=$1242.56, impressions=82882, clicks=4467."
+      },
+      {
+        "source_id": "outcome-report_3105",
+        "detail": "Qualifying outcome count=224 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1545",
+        "detail": "eligible_fold8_return_rate=7.06% (84/1190, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1477",
+        "detail": "ad_42 in scope_760 on 2026-03-11: spend=$1242.56, impressions=102656, clicks=4525."
+      },
+      {
+        "source_id": "outcome-report_3107",
+        "detail": "Qualifying outcome count=128 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1546",
+        "detail": "eligible_fold8_return_rate=6.25% (64/1024, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1478",
+        "detail": "ad_42 in scope_761 on 2026-03-11: spend=$1320.16, impressions=89092, clicks=3432."
+      },
+      {
+        "source_id": "outcome-report_3109",
+        "detail": "Qualifying outcome count=80 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1547",
+        "detail": "eligible_fold8_return_rate=7.25% (75/1035, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_728",
+        "detail": "Peer delivery ad_44 in scope_265 on 2026-03-19 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1058",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_729",
+        "detail": "Peer delivery ad_44 in scope_266 on 2026-03-18 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1060",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2064",
+        "detail": "Peer delivery ad_44 in scope_1153 on 2026-03-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4338",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2143",
+        "detail": "Peer delivery ad_44 in scope_1209 on 2026-03-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4501",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Ad catalog record for ad_41 (Samsung, source=campaign, CTA=Learn More): \"Curious what happens to your group chats when you switch? See how conversations \""
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Ad catalog record for ad_42 (Samsung, source=campaign, CTA=Learn More): \"Share photos with your friends on different phones. See how Quick Share works on\""
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Peer ad catalog record for ad_44 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $115.0 to ad_41 in scope_760 ($80.0), ad_42 in scope_761 ($35.0) based on settled cost_per_outcome and passing eligible_fold8_return_rate (<= 10.0%) as of 2026-03-25; left $45 unallocated."
+  }
+}

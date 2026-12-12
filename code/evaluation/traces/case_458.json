@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_458",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_458"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_458"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_458",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_458"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_458",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "net_value",
+          "value": 1819.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 43,
+          "denominator": 602
+        }
+      },
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "net_value",
+          "value": 3457.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 678
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Check when the Cozy Cottage playset can arrive before ordering.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Check when the Cozy Cottage playset can arrive before ordering",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_159"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_458",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Barnes & Noble control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery…” The button reads “Shop now”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble control ran on Instagram feed in Northeast on 2026-12-02."
+        ],
+        "finding": "arm_01 (ad_50, deliveries=delivery_587): $728.28 spend, 98 outcomes ($7.43/outcome), secondary 7.14% (43/602, pass); arm_02 (ad_159, deliveries=delivery_588): $728.28 spend, 161 outcomes ($4.52/outcome), secondary 7.08% (48/678, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_159",
+          "ad_159 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if net_value improves and late_gift_delivery_rate remains at or below 8.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_458",
+        "detail": "Objective=net_value, budget=$125.0, cutoff=2026-12-19, secondary=late_gift_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_169",
+        "detail": "Scope Northeast (Instagram), eligible=1, max_spend_usd=125.0."
+      },
+      {
+        "source_id": "scope_170",
+        "detail": "Scope Midwest (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_587",
+        "detail": "ad_50 in scope_169 on 2026-12-02: spend=$728.28, impressions=44026, clicks=1759."
+      },
+      {
+        "source_id": "outcome-report_1230",
+        "detail": "Qualifying outcome count=98 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_678",
+        "detail": "late_gift_delivery_rate=7.14% (43/602, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_588",
+        "detail": "ad_159 in scope_169 on 2026-12-02: spend=$728.28, impressions=44026, clicks=1929."
+      },
+      {
+        "source_id": "outcome-report_1232",
+        "detail": "Qualifying outcome count=161 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_679",
+        "detail": "late_gift_delivery_rate=7.08% (48/678, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_589",
+        "detail": "ad_51 in scope_170 on 2026-12-02: spend=$619.08, impressions=46567, clicks=2047."
+      },
+      {
+        "source_id": "outcome-report_1234",
+        "detail": "Qualifying outcome count=196 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_680",
+        "detail": "late_gift_delivery_rate=6.98% (42/602, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_458",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Ad catalog record for ad_50 (Barnes & Noble, source=campaign, CTA=Shop now): \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage plays\""
+      },
+      {
+        "source_id": "ad_159",
+        "detail": "Ad catalog record for ad_159 (Barnes & Noble, source=campaign, CTA=Shop now): \"Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a C\""
+      }
+    ],
+    "rationale": "Allocated $125.0 to ad_159 in scope_169 ($125.0) based on settled net_value and passing late_gift_delivery_rate (<= 8.0%) as of 2026-12-19; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

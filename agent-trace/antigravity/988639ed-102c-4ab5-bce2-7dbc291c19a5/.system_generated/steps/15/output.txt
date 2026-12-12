@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 7
+    tables = [r[0] for r in cur.execute(" SELECT name FROM sqlite_master WHERE type=table\).fetchall()]
+                                        ^
+SyntaxError: unterminated string literal (detected at line 7)

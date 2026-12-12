@@ -1,0 +1,202 @@
+{
+  "trace": {
+    "case_id": "case_575",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_575"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_575"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_575",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_575"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_575",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 40.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 1060
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "spend_usd": 553.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 108,
+          "denominator": 1392
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_575",
+        "detail": "Objective=cost_per_outcome, budget=$150.0, cutoff=2026-05-14, secondary=eligible_case_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1029",
+        "detail": "Scope Mumbai (Instagram), eligible=1, max_spend_usd=75.0."
+      },
+      {
+        "source_id": "scope_1030",
+        "detail": "Scope Delhi NCR (Instagram), eligible=1, max_spend_usd=35.0."
+      },
+      {
+        "source_id": "ad-limit_451",
+        "detail": "Active limit for ad_33 in scope_1029: $75.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "ad-limit_450",
+        "detail": "Active limit for ad_34 in scope_1029: $75.0 (Placement approval for this variant and segment.)."
+      },
+      {
+        "source_id": "delivery_1877",
+        "detail": "ad_34 in scope_1029 on 2025-11-10: spend=$521.36, impressions=98755, clicks=3254."
+      },
+      {
+        "source_id": "outcome-report_3946",
+        "detail": "Qualifying outcome count=160 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1946",
+        "detail": "eligible_case_return_rate=8.51% (32/376, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1878",
+        "detail": "ad_33 in scope_1029 on 2025-11-10: spend=$521.36, impressions=121338, clicks=4096."
+      },
+      {
+        "source_id": "outcome-report_3948",
+        "detail": "Qualifying outcome count=112 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1947",
+        "detail": "eligible_case_return_rate=7.55% (80/1060, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1879",
+        "detail": "ad_34 in scope_1030 on 2025-11-10: spend=$553.92, impressions=152272, clicks=5428."
+      },
+      {
+        "source_id": "outcome-report_3950",
+        "detail": "Qualifying outcome count=88 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1948",
+        "detail": "eligible_case_return_rate=7.76% (108/1392, status=confirmed)."
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Ad catalog record for ad_34 (DailyObjects, source=campaign, CTA=None): \"Find the Stack Leatherette case for your phone model and pick the colour that su\""
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Ad catalog record for ad_33 (DailyObjects, source=campaign, CTA=None): \"Find the Stack Leatherette case for your phone model and pick the colour that su\""
+      }
+    ],
+    "rationale": "Allocated $110.0 to ad_34 in scope_1029 ($75.0), ad_34 in scope_1030 ($35.0) based on settled cost_per_outcome and passing eligible_case_return_rate (<= 10.0%) as of 2026-05-14; left $40 unallocated."
+  }
+}

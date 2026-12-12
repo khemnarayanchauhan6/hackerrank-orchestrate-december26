@@ -1,0 +1,231 @@
+{
+  "trace": {
+    "case_id": "case_224",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_224"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_224"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_224",
+          "count": 3
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_224"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_224",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "allocation_usd": 45.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1399"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 48,
+          "denominator": 320
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1399"
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 518
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current rollout creative",
+          "Single-element creative edit"
+        ],
+        "varied": [
+          "single creative element"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and seven_day_uninstall_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_224",
+        "detail": "Objective=cost_per_outcome, budget=$130.0, cutoff=2026-10-14, secondary=seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1398",
+        "detail": "Scope Colorado (Instagram), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_1399",
+        "detail": "Scope Texas (Instagram), eligible=1, max_spend_usd=110.0."
+      },
+      {
+        "source_id": "ad-limit_522",
+        "detail": "Active limit for ad_97 in scope_1398: $45.0 (Current signed spend clearance for this placement.)."
+      },
+      {
+        "source_id": "ad-limit_523",
+        "detail": "Active limit for ad_98 in scope_1399: $75.0 (Current signed spend clearance for this placement.)."
+      },
+      {
+        "source_id": "delivery_2397",
+        "detail": "ad_97 in scope_1398 on 2026-10-03: spend=$880.64, impressions=56290, clicks=1154."
+      },
+      {
+        "source_id": "outcome-report_5030",
+        "detail": "Qualifying outcome count=160 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2408",
+        "detail": "seven_day_uninstall_rate=7.69% (24/312, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2399",
+        "detail": "ad_99 in scope_1398 on 2026-10-03: spend=$880.64, impressions=54870, clicks=1170."
+      },
+      {
+        "source_id": "outcome-report_5034",
+        "detail": "Qualifying outcome count=224 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2410",
+        "detail": "seven_day_uninstall_rate=15.0% (48/320, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2398",
+        "detail": "ad_98 in scope_1399 on 2026-10-03: spend=$880.64, impressions=59473, clicks=1737."
+      },
+      {
+        "source_id": "outcome-report_5032",
+        "detail": "Qualifying outcome count=104 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2409",
+        "detail": "seven_day_uninstall_rate=6.76% (35/518, status=confirmed)."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Ad catalog record for ad_97 (PUMA, source=campaign, CTA=Install Now): \"Looking for early-access drops? Check what’s available in the PUMA app before pl\""
+      },
+      {
+        "source_id": "ad_99",
+        "detail": "Ad catalog record for ad_99 (PUMA, source=campaign, CTA=Install Now): \"Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App\""
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Ad catalog record for ad_98 (PUMA, source=campaign, CTA=Install Now): \"Shopping PUMA on your phone? Open the app to browse what’s available and place y\""
+      }
+    ],
+    "rationale": "Allocated $120.0 to ad_97 in scope_1398 ($45.0), ad_98 in scope_1399 ($75.0) based on settled cost_per_outcome and passing seven_day_uninstall_rate (<= 10.0%) as of 2026-10-14; left $10 unallocated. Included 1 comparison record(s) from available test/slot evidence."
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "trace": {
+    "case_id": "case_361",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_361"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_361"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_361",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_361"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_361",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_513"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_513"
+        },
+        "spend_usd": 708.62,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 87,
+          "denominator": 870
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_513"
+        },
+        "spend_usd": 708.62,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1100
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_361",
+        "detail": "Objective=cost_per_outcome, budget=$120.0, cutoff=2026-11-21, secondary=first_order_delivery_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_513",
+        "detail": "Scope Hyderabad (Facebook), eligible=1, max_spend_usd=120.0."
+      },
+      {
+        "source_id": "scope_514",
+        "detail": "Scope Pune (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1095",
+        "detail": "ad_85 in scope_513 on 2026-09-29: spend=$708.62, impressions=141602, clicks=3061."
+      },
+      {
+        "source_id": "outcome-report_2276",
+        "detail": "Qualifying outcome count=187 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1164",
+        "detail": "first_order_delivery_failure_rate=10.0% (87/870, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1096",
+        "detail": "ad_86 in scope_513 on 2026-09-29: spend=$708.62, impressions=192008, clicks=5481."
+      },
+      {
+        "source_id": "outcome-report_2278",
+        "detail": "Qualifying outcome count=132 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1165",
+        "detail": "first_order_delivery_failure_rate=8.0% (88/1100, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1097",
+        "detail": "ad_85 in scope_514 on 2026-09-17: spend=$885.72, impressions=200663, clicks=3533."
+      },
+      {
+        "source_id": "outcome-report_2280",
+        "detail": "Qualifying outcome count=253 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1166",
+        "detail": "first_order_delivery_failure_rate=9.0% (90/1000, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_734",
+        "detail": "Peer delivery ad_88 in scope_271 on 2026-11-12 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1070",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_735",
+        "detail": "Peer delivery ad_88 in scope_272 on 2026-11-11 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1072",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_736",
+        "detail": "Peer delivery ad_91 in scope_273 on 2026-11-12 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1074",
+        "detail": "Peer qualifying outcome count=13 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_737",
+        "detail": "Peer delivery ad_91 in scope_274 on 2026-11-10 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1076",
+        "detail": "Peer qualifying outcome count=45 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1984",
+        "detail": "Peer delivery ad_91 in scope_1096 on 2026-11-10 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4170",
+        "detail": "Peer qualifying outcome count=154 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2187",
+        "detail": "Peer delivery ad_91 in scope_1242 on 2026-11-10 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4595",
+        "detail": "Peer qualifying outcome count=44 (status=confirmed)."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Ad catalog record for ad_85 (Flipkart, source=campaign, CTA=Shop Now): \"New to Flipkart? Check the first-order offer in the app and shop styles that can\""
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Ad catalog record for ad_86 (Flipkart, source=campaign, CTA=Shop Now): \"Start with something for your home. Check delivery to your PIN code and review t\""
+      },
+      {
+        "source_id": "ad_88",
+        "detail": "Peer ad catalog record for ad_88 cited as benchmark context."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer ad catalog record for ad_91 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $120.0 to ad_85 in scope_513 ($120.0) based on settled cost_per_outcome and passing first_order_delivery_failure_rate (<= 10.0%) as of 2026-11-21; left $0 unallocated."
+  }
+}

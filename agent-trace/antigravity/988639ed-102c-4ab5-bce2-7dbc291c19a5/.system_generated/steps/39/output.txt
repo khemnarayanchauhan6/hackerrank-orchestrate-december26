@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+mr count: 500 smr count: 37
+Overlap case_ids: 0
+Objectives mr: Counter({'cost_per_outcome': 418, 'net_value': 52, 'max_confirmed_outcomes': 30})
+Operators mr: Counter({'<=': 490, '>=': 10})
+outcome_value_usd non-empty mr: 36
+incentive_cost_usd non-empty mr: 10
+campaigns mr: 30 ['campaign_01', 'campaign_02', 'campaign_03', 'campaign_04', 'campaign_05']
+ads count: 221 ad_source: Counter({'campaign': 207, 'peer': 14})
+missing media: 6 ['media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg', 'media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg', 'media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg', 'media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg', 'media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg']
+media exts: Counter({'.jpg': 121, '.mp4': 92, '': 8})
+case_scopes count: 1239 eligible: Counter({1: 726, 0: 468, None: 45})
+case_scopes max_spend_usd None: 593 ==0: 29
+cases in mr without scopes: 0
+delivery_report count: 2155
+outcome_reports count: 4571 stages: Counter({'funnel': 2289, 'outcome': 2282})
+outcome count None: 62 ==0: 40
+outcome settles_on not None: 62
+outcome measurement_definition not None: 522
+secondary_reports count: 2193 num None: 77 den==0: 0
+secondary settles_on not None: 77
+ad_limits count: 792 max_spend None: 0 rem_cap not None: 18
+ab_tests rows: 210 distinct comparison_id: 98
+video_segment_metrics rows: 594

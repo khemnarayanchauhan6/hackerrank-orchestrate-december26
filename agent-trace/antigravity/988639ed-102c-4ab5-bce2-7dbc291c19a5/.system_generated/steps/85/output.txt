@@ -1,0 +1,52 @@
+Command exited with code 0.
+
+Command output:
+=== case_11 ===
+  allocations: [{"ad_variant_id":"ad_47","scope":{"scope_id":"scope_17"},"allocation_usd":78},{"ad_variant_id":"ad_48","scope":{"scope_id":"scope_96"},"allocation_usd":66}]
+  unallocated: 56
+  decision_metrics: [{"ad_variant_id":"ad_47","scope":{"scope_id":"scope_17"},"spend_usd":56.0,"qualifying_outcomes":15,"primary":{"name":"cost_per_outcome","unit":"USD","value":3.73,"status":"confirmed"},"secondary":{"name":"ai_factory_guide_delivery_success_rate","unit":"percent","value":93.75,"status":"confirmed","limit":92.0,"operator":">=","meets_limit":true}},{"ad_variant_id":"ad_49","scope":{"scope_id":"scope_17"},"spend_usd":68.0,"qualifying_outcomes":10,"primary":{"name":"cost_per_outcome","unit":"USD","va
+  creative_recs: []
+  comparisons: []
+  rationale: The Northeast’s volume leader, ad_48, delivered 20 of 25 guides successfully. That’s 80%, below the 92% floor. Use ad_47 there, which cleared it at 15 of 16.
+=== case_12 ===
+  allocations: [{"ad_variant_id":"ad_53","scope":{"scope_id":"scope_101"},"allocation_usd":75},{"ad_variant_id":"ad_53","scope":{"scope_id":"scope_46"},"allocation_usd":50}]
+  unallocated: 0
+  decision_metrics: [{"ad_variant_id":"ad_51","scope":{"scope_id":"scope_46"},"spend_usd":58.0,"qualifying_outcomes":19,"primary":{"name":"net_value","unit":"USD","value":436.0,"status":"confirmed"},"secondary":{"name":"playset_return_rate","unit":"percent","value":17.39,"status":"confirmed","limit":13.0,"operator":"<=","meets_limit":false}},{"ad_variant_id":"ad_53","scope":{"scope_id":"scope_46"},"spend_usd":73.0,"qualifying_outcomes":16,"primary":{"name":"net_value","unit":"USD","value":343.0,"status":"confirmed"
+  creative_recs: []
+  comparisons: []
+  rationale: Book the Midwest first. It produced less total net value than the Northeast, but more per dollar of spend ($5.39 versus $4.70).
+=== case_13 ===
+  allocations: []
+  unallocated: 200
+  decision_metrics: [{"ad_variant_id":"ad_57","scope":{"scope_id":"scope_105"},"spend_usd":75.0,"qualifying_outcomes":16,"primary":{"name":"cost_per_outcome","unit":"USD","value":4.69,"status":"confirmed"},"secondary":{"name":"qualified_demo_no_show_rate","unit":"percent","value":25.0,"status":"confirmed","limit":15.0,"operator":"<=","meets_limit":false}},{"ad_variant_id":"ad_56","scope":{"scope_id":"scope_105"},"spend_usd":65.0,"qualifying_outcomes":8,"primary":{"name":"cost_per_outcome","unit":"USD","value":8.12,
+  creative_recs: []
+  comparisons: []
+  rationale: Hold the spend. The settled Northeast option misses the no-show limit. Revisit ad_56 once its Jan 20 report lands if it meets the 15% cap. The West Coast report arrives Jan 23, a day after the booking deadline.
+=== case_14 ===
+  allocations: [{"ad_variant_id":"ad_59","scope":{"scope_id":"scope_57"},"allocation_usd":69},{"ad_variant_id":"ad_60","scope":{"scope_id":"scope_14"},"allocation_usd":88}]
+  unallocated: 3
+  decision_metrics: [{"ad_variant_id":"ad_62","scope":{"scope_id":"scope_14"},"spend_usd":55.0,"qualifying_outcomes":9,"primary":{"name":"cost_per_outcome","unit":"USD","value":6.11,"status":"confirmed"},"secondary":{"name":"two_channel_publish_success_rate","unit":"percent","value":90.0,"status":"confirmed","limit":89.0,"operator":">=","meets_limit":true}},{"ad_variant_id":"ad_59","scope":{"scope_id":"scope_57"},"spend_usd":73.0,"qualifying_outcomes":17,"primary":{"name":"cost_per_outcome","unit":"USD","value":4.2
+  creative_recs: []
+  comparisons: []
+  rationale: Pacific ad_58 has 20 verified publishes, but its 80% review rate misses the 89% floor. Use ad_59 in the Pacific at 17 of 18 and ad_60 in the East at 16 of 17.
+=== case_27 ===
+  allocations: [{"ad_variant_id":"ad_124","scope":{"scope_id":"scope_26"},"allocation_usd":84},{"ad_variant_id":"ad_123","scope":{"scope_id":"scope_07"},"allocation_usd":86}]
+  unallocated: 27
+  decision_metrics: [{"ad_variant_id":"ad_126","scope":{"scope_id":"scope_26"},"spend_usd":71.0,"qualifying_outcomes":19,"primary":{"name":"net_value","unit":"USD","value":727.0,"status":"confirmed"},"secondary":{"name":"coastal_collection_return_rate","unit":"percent","value":17.39,"status":"confirmed","limit":7.0,"operator":"<=","meets_limit":false}},{"ad_variant_id":"ad_125","scope":{"scope_id":"scope_26"},"spend_usd":75.0,"qualifying_outcomes":10,"primary":{"name":"net_value","unit":"USD","value":345.0,"status"
+  creative_recs: []
+  comparisons: []
+  rationale: New York ad_124 and Massachusetts ad_123 produced $620 and $536 net. Each has $42 at stake if one credited order is reversed. Keep each buy inside its stock limit.
+=== case_636 ===
+  allocations: [{"ad_variant_id":"ad_139","scope":{"scope_id":"scope_327"},"allocation_usd":90}]
+  unallocated: 60
+  decision_metrics: [{"ad_variant_id":"ad_139","scope":{"scope_id":"scope_327"},"spend_usd":80,"qualifying_outcomes":19,"primary":{"name":"cost_per_outcome","unit":"USD","value":4.21,"status":"confirmed"},"secondary":{"name":"workflow_verification_failure_rate","unit":"percent","value":5.0,"numerator":1,"denominator":20,"status":"confirmed","limit":6,"operator":"<=","meets_limit":true}},{"ad_variant_id":"ad_142","scope":{"scope_id":"scope_327"},"spend_usd":80,"qualifying_outcomes":22,"primary":{"name":"cost_per_out
+  creative_recs: [{"ad_variant_id":"ad_139","element":"second sentence of the copy","reference":"Run the assigned steps and check the result in your practice organization.","proposed_change":"Replace the second sentence with “In your practice organization, compare the generated release notes with the expected output.”","reason":"Name the exact check users need to complete.","source_id":"ad_139"}]
+  comparisons: [{"status":"proposed","comparison_id":null,"arms":["A: ad_139 with its current verification instruction","B: ad_139 with the second sentence spelling out the expected-output check"],"varied":["Wording of the verification instruction in the second sentence"],"held_fixed":["Opening line","Release-notes video","Download CTA","Assigned workflow","Northeast iOS Facebook Feed audience","Dates","Media budget per arm"],"estimated_cost_usd":50,"available_for_test_usd":60,"fits_budget":true,"decision_rule":"Split the eligible audience at random. Once results settle, switch to B if verified workflows cost less and verification failures stay at or below 6%. Keep A if the result is unclear."}]
+  rationale: Keep ad_139. It passes the 6% verification failure limit, while cheaper ad_142 fails at 8.33%. The signed rollout cap leaves enough for two $25 test arms and $10 to spare.
+=== case_637 ===
+  allocations: [{"ad_variant_id":"ad_139","scope":{"scope_id":"scope_328"},"allocation_usd":120}]
+  unallocated: 30
+  decision_metrics: [{"ad_variant_id":"ad_139","scope":{"scope_id":"scope_328"},"spend_usd":80,"qualifying_outcomes":19,"primary":{"name":"cost_per_outcome","unit":"USD","value":4.21,"status":"confirmed"},"secondary":{"name":"workflow_verification_failure_rate","unit":"percent","value":5.0,"numerator":1,"denominator":20,"status":"confirmed","limit":6,"operator":"<=","meets_limit":true}},{"ad_variant_id":"ad_142","scope":{"scope_id":"scope_328"},"spend_usd":80,"qualifying_outcomes":22,"primary":{"name":"cost_per_out
+  creative_recs: [{"ad_variant_id":"ad_139","element":"second sentence of the copy","reference":"Run the assigned steps and check the result in your practice organization.","proposed_change":"Replace the second sentence with “In your practice organization, compare the generated release notes with the expected output.”","reason":"Name the exact check users need to complete.","source_id":"ad_139"}]
+  comparisons: [{"status":"proposed","comparison_id":null,"arms":["A: ad_139 with its current verification instruction","B: ad_139 with the second sentence spelling out the expected-output check"],"varied":["Wording of the verification instruction in the second sentence"],"held_fixed":["Opening line","Release-notes video","Download CTA","Assigned workflow","Northeast iOS Facebook Feed audience","Dates","Media budget per arm"],"estimated_cost_usd":50,"available_for_test_usd":30,"fits_budget":false,"decision_rule":"Split the eligible audience at random. Once results settle, switch to B if verified workflows cost less and verification failures stay at or below 6%. Keep A if the result is unclear."}]
+  rationale: Keep ad_139. Cheaper ad_142 misses the 6% verification failure limit at 8.33%. Defer the test because its two arms cost $20 more than the balance after rollout.

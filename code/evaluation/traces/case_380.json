@@ -1,0 +1,194 @@
+{
+  "trace": {
+    "case_id": "case_380",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_380"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_380"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_380",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_380"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_380",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "spend_usd": 538.79,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 85.0,
+          "meets_limit": true,
+          "numerator": 106,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "spend_usd": 538.79,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 81.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 85.0,
+          "meets_limit": false,
+          "numerator": 98,
+          "denominator": 120
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_380",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-12-11, secondary=approved_poster_share_of_qr_entries >= 85.0%."
+      },
+      {
+        "source_id": "scope_521",
+        "detail": "Scope Greater London (YouTube), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_522",
+        "detail": "Scope Dublin (YouTube), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1107",
+        "detail": "ad_21 in scope_521 on 2026-11-25: spend=$538.79, impressions=52718, clicks=1710."
+      },
+      {
+        "source_id": "outcome-report_2306",
+        "detail": "Qualifying outcome count=56 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2513",
+        "detail": "approved_poster_share_of_qr_entries=88.33% (106/120, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1108",
+        "detail": "ad_23 in scope_521 on 2026-11-25: spend=$538.79, impressions=63383, clicks=2027."
+      },
+      {
+        "source_id": "outcome-report_2305",
+        "detail": "Qualifying outcome count=84 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2514",
+        "detail": "approved_poster_share_of_qr_entries=81.67% (98/120, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1109",
+        "detail": "ad_21 in scope_522 on 2026-11-25: spend=$538.79, impressions=75725, clicks=2179."
+      },
+      {
+        "source_id": "outcome-report_2308",
+        "detail": "Qualifying outcome count=161 (status=confirmed)."
+      },
+      {
+        "source_id": "delivery_726",
+        "detail": "Peer delivery ad_20 in scope_263 on 2026-12-01 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1054",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_727",
+        "detail": "Peer delivery ad_20 in scope_264 on 2026-12-03 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1056",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2050",
+        "detail": "Peer delivery ad_20 in scope_1143 on 2026-12-02 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4308",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2096",
+        "detail": "Peer delivery ad_20 in scope_1176 on 2026-12-02 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4404",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Ad catalog record for ad_21 (Cadbury, source=campaign, CTA=Learn More): \"What if you could send a free gift, in secret, to someone special? Look out for \""
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Ad catalog record for ad_23 (Cadbury, source=campaign, CTA=Learn More): \"What if you could send a free gift, in secret, to someone special? Look out for \""
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Peer ad catalog record for ad_20 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_21 in scope_521 ($135.0) based on settled cost_per_outcome and passing approved_poster_share_of_qr_entries (>= 85.0%) as of 2026-12-11; left $0 unallocated."
+  }
+}

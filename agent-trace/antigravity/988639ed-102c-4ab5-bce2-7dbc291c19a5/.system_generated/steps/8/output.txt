@@ -1,0 +1,133 @@
+Command exited with code 0.
+
+Command output:
+
+
+    Directory: D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\dataset
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        12-12-2026  06.34 PM                campaign_briefs                                                      
+d-----        12-12-2026  06.34 PM                media                                                                
+-a----        12-12-2026  06.34 PM         221184 ab_tests.sqlite                                                      
+-a----        12-12-2026  06.34 PM          81920 ads.sqlite                                                           
+-a----        12-12-2026  06.34 PM         184320 ad_limits.sqlite                                                     
+-a----        12-12-2026  06.34 PM         217088 case_scopes.sqlite                                                   
+-a----        12-12-2026  06.34 PM         204800 delivery_report.sqlite                                               
+-a----        12-12-2026  06.34 PM         264084 marketing_requests.csv                                               
+-a----        12-12-2026  06.34 PM         921600 outcome_reports.sqlite                                               
+-a----        12-12-2026  06.34 PM            147 output.csv                                                           
+-a----        12-12-2026  06.34 PM           4568 output_json.md                                                       
+-a----        12-12-2026  06.34 PM          20306 sample_marketing_requests.csv                                        
+-a----        12-12-2026  06.34 PM         204678 sample_output.csv                                                    
+-a----        12-12-2026  06.34 PM         417792 secondary_reports.sqlite                                             
+-a----        12-12-2026  06.34 PM         106496 video_segment_metrics.sqlite                                         
+
+
+    Directory: D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\dataset\campaign_briefs
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        12-12-2026  06.34 PM            656 amazon.md                                                            
+-a----        12-12-2026  06.34 PM            657 amul.md                                                              
+-a----        12-12-2026  06.34 PM            722 apple.md                                                             
+-a----        12-12-2026  06.34 PM           1102 att.md                                                               
+-a----        12-12-2026  06.34 PM            829 barnes-and-noble.md                                                  
+-a----        12-12-2026  06.34 PM            726 bose.md                                                              
+-a----        12-12-2026  06.34 PM           1076 cadbury.md                                                           
+-a----        12-12-2026  06.34 PM            696 chagee.md                                                            
+-a----        12-12-2026  06.34 PM            718 cursor.md                                                            
+-a----        12-12-2026  06.34 PM            702 dailyobjects.md                                                      
+-a----        12-12-2026  06.34 PM            688 draftkings.md                                                        
+-a----        12-12-2026  06.34 PM            722 fanout.md                                                            
+-a----        12-12-2026  06.34 PM            674 flipkart.md                                                          
+-a----        12-12-2026  06.34 PM            773 github.md                                                            
+-a----        12-12-2026  06.34 PM            713 hersheys.md                                                          
+-a----        12-12-2026  06.34 PM            665 ikea.md                                                              
+-a----        12-12-2026  06.34 PM            641 jbl.md                                                               
+-a----        12-12-2026  06.34 PM            699 linkedin.md                                                          
+-a----        12-12-2026  06.34 PM            679 lovable.md                                                           
+-a----        12-12-2026  06.34 PM            672 nike.md                                                              
+-a----        12-12-2026  06.34 PM            707 nvidia.md                                                            
+-a----        12-12-2026  06.34 PM           1028 postman.md                                                           
+-a----        12-12-2026  06.34 PM            701 puma.md                                                              
+-a----        12-12-2026  06.34 PM            752 ramp.md                                                              
+-a----        12-12-2026  06.34 PM            657 red-bull.md                                                          
+-a----        12-12-2026  06.34 PM            680 renault.md                                                           
+-a----        12-12-2026  06.34 PM            768 samsung.md                                                           
+-a----        12-12-2026  06.34 PM           1101 starbucks.md                                                         
+-a----        12-12-2026  06.34 PM            711 stripe.md                                                            
+-a----        12-12-2026  06.34 PM            925 target.md                                                            
+
+
+    Directory: D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\dataset\media
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        12-12-2026  06.34 PM                amazon                                                               
+d-----        12-12-2026  06.34 PM                amul                                                                 
+d-----        12-12-2026  06.34 PM                anker-soundcore                                                      
+d-----        12-12-2026  06.34 PM                apple                                                                
+d-----        12-12-2026  06.34 PM                att                                                                  
+d-----        12-12-2026  06.34 PM                barnes-and-noble                                                     
+d-----        12-12-2026  06.34 PM                best-buy                                                             
+d-----        12-12-2026  06.34 PM                bose                                                                 
+d-----        12-12-2026  06.34 PM                cadbury                                                              
+d-----        12-12-2026  06.34 PM                chagee                                                               
+d-----        12-12-2026  06.34 PM                cursor                                                               
+d-----        12-12-2026  06.34 PM                dailyobjects                                                         
+d-----        12-12-2026  06.34 PM                draftkings                                                           
+d-----        12-12-2026  06.34 PM                dunkin                                                               
+d-----        12-12-2026  06.34 PM                flipkart                                                             
+d-----        12-12-2026  06.34 PM                ford-pro-uk                                                          
+d-----        12-12-2026  06.34 PM                github                                                               
+d-----        12-12-2026  06.34 PM                gong-cha-vietnam                                                     
+d-----        12-12-2026  06.34 PM                google-pixel                                                         
+d-----        12-12-2026  06.34 PM                hersheys                                                             
+d-----        12-12-2026  06.34 PM                ikea                                                                 
+d-----        12-12-2026  06.34 PM                jbl                                                                  
+d-----        12-12-2026  06.34 PM                lindt                                                                
+d-----        12-12-2026  06.34 PM                linkedin                                                             
+d-----        12-12-2026  06.34 PM                lovable                                                              
+d-----        12-12-2026  06.34 PM                meesho                                                               
+d-----        12-12-2026  06.34 PM                new-balance                                                          
+d-----        12-12-2026  06.34 PM                nike                                                                 
+d-----        12-12-2026  06.34 PM                nvidia                                                               
+d-----        12-12-2026  06.34 PM                postman                                                              
+d-----        12-12-2026  06.34 PM                puma                                                                 
+d-----        12-12-2026  06.34 PM                ramp                                                                 
+d-----        12-12-2026  06.34 PM                red-bull                                                             
+d-----        12-12-2026  06.34 PM                renault                                                              
+d-----        12-12-2026  06.34 PM                samsung                                                              
+d-----        12-12-2026  06.34 PM                square                                                               
+d-----        12-12-2026  06.34 PM                starbucks                                                            
+d-----        12-12-2026  06.34 PM                stripe                                                               
+d-----        12-12-2026  06.34 PM                target                                                               
+--- CODE ---
+
+
+    Directory: D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\code
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        12-12-2026  06.34 PM                evaluation                                                           
+-a----        12-12-2026  06.34 PM              0 main.py                                                              
+
+
+    Directory: D:\hackerrank-orchestrate-december26\hackerrank-orchestrate-december26\code\evaluation
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        12-12-2026  06.34 PM              0 evaluation.md                                                        
+-a----        12-12-2026  06.34 PM              0 main.py                                                              
+-a----        12-12-2026  06.34 PM              0 usage_report.md                                                      
+--- PYTHON ---
+Python 3.14.3
+Python 3.14.3
+
+

@@ -1,0 +1,220 @@
+{
+  "trace": {
+    "case_id": "case_166",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_166"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_166"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_166",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_166"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_166",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_179",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 99,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 99,
+          "denominator": 1125
+        }
+      },
+      {
+        "ad_variant_id": "ad_179",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 738
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_179",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Run the required workflow before publishing your first project.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Run the required workflow before publishing your first project",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_179"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_166",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Lovable control in Northeast. The caption opens with “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable control ran on YouTube in feed in Northeast on 2025-12-03."
+        ],
+        "finding": "arm_01 (ad_113, deliveries=delivery_669): $1050.3 spend, 99 outcomes ($10.61/outcome), secondary 8.8% (99/1125, pass); arm_02 (ad_179, deliveries=delivery_670): $1050.3 spend, 225 outcomes ($4.67/outcome), secondary 8.54% (63/738, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_179",
+          "ad_179 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and post_publish_verification_failure_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_166",
+        "detail": "Objective=cost_per_outcome, budget=$145.0, cutoff=2026-02-07, secondary=post_publish_verification_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_223",
+        "detail": "Scope Northeast (YouTube), eligible=1, max_spend_usd=145.0."
+      },
+      {
+        "source_id": "scope_224",
+        "detail": "Scope West Coast (YouTube), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_669",
+        "detail": "ad_113 in scope_223 on 2025-12-03: spend=$1050.3, impressions=97365, clicks=3743."
+      },
+      {
+        "source_id": "outcome-report_1394",
+        "detail": "Qualifying outcome count=99 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_764",
+        "detail": "post_publish_verification_failure_rate=8.8% (99/1125, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_670",
+        "detail": "ad_179 in scope_223 on 2025-12-03: spend=$1050.3, impressions=97365, clicks=4198."
+      },
+      {
+        "source_id": "outcome-report_1396",
+        "detail": "Qualifying outcome count=225 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_765",
+        "detail": "post_publish_verification_failure_rate=8.54% (63/738, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_671",
+        "detail": "ad_114 in scope_224 on 2025-12-03: spend=$892.71, impressions=72678, clicks=3515."
+      },
+      {
+        "source_id": "outcome-report_1398",
+        "detail": "Qualifying outcome count=270 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_766",
+        "detail": "post_publish_verification_failure_rate=8.62% (90/1044, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_166",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Ad catalog record for ad_113 (Lovable, source=campaign, CTA=None): \"Ready to share your first Lovable project? Verify that the required workflow wor\""
+      },
+      {
+        "source_id": "ad_179",
+        "detail": "Ad catalog record for ad_179 (Lovable, source=campaign, CTA=None): \"Run the required workflow before publishing your first project.\nReady to share y\""
+      }
+    ],
+    "rationale": "Allocated $145.0 to ad_179 in scope_223 ($145.0) based on settled cost_per_outcome and passing post_publish_verification_failure_rate (<= 10.0%) as of 2026-02-07; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

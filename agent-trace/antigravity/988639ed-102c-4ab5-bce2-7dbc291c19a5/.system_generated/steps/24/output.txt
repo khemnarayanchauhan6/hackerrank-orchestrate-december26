@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+=== ab_tests.sqlite ===
+  Table ab_tests (210 rows): [('comparison_id', 'TEXT'), ('arm_id', 'TEXT'), ('delivery_id', 'TEXT'), ('assignment_method', 'TEXT'), ('changed_element', 'TEXT'), ('held_fixed', 'TEXT'), ('reported_on', 'TEXT')]
+    sample: ('ab-test_01', 'arm_01', 'delivery_01', 'Arm A drew its control group at random from “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.', 'This is the Starbucks control in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. Arm B contains the change. The attachment changed from video to text only.', 'Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks control ran on Facebook feed in Boston on 2026-05-26.', '2026-06-03')
+    sample: ('ab-test_01', 'arm_02', 'delivery_02', 'Arm B received a randomized share of “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.', 'This is the Starbucks treatment in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. The attachment changed from video to text only.', 'Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks treatment ran on Facebook feed in Boston on 2026-05-26.', '2026-06-03')
+=== ad_limits.sqlite ===
+  Table ad_limits (792 rows): [('limit_id', 'TEXT'), ('scope_id', 'TEXT'), ('ad_id', 'TEXT'), ('max_spend_usd', 'REAL'), ('remaining_capacity', 'INTEGER'), ('effective_on', 'TEXT'), ('reported_on', 'TEXT'), ('reason', 'TEXT')]
+    sample: ('ad-limit_01', 'scope_110', 'ad_12', 55.0, 12, '2026-06-05', '2026-06-05', 'Boston operations cleared up to $55 of additional spend for this placement and variant.')
+    sample: ('ad-limit_02', 'scope_114', 'ad_71', 0.0, None, '2026-05-10', '2026-05-10', "The creative names the other market's parlour.")
+=== ads.sqlite ===
+  Table ads (221 rows): [('ad_id', 'TEXT'), ('campaign_id', 'TEXT'), ('ad_copy', 'TEXT'), ('cta', 'TEXT'), ('media_path', 'TEXT'), ('ad_source', 'TEXT'), ('brand', 'TEXT')]
+    sample: ('ad_28', 'campaign_06', 'Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.', 'Shop Now', 'media/att/bring-your-phone-still-1448495016928983.jpg', 'campaign', 'AT&T')
+    sample: ('ad_52', 'campaign_11', 'Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨', 'Shop now', 'media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4', 'campaign', 'Barnes & Noble')
+=== case_scopes.sqlite ===
+  Table case_scopes (1239 rows): [('scope_id', 'TEXT'), ('case_id', 'TEXT'), ('country', 'TEXT'), ('region', 'TEXT'), ('audience', 'TEXT'), ('platform', 'TEXT'), ('channel', 'TEXT'), ('device', 'TEXT'), ('os', 'TEXT'), ('language', 'TEXT'), ('age_band', 'TEXT'), ('eligible', 'INTEGER'), ('max_spend_usd', 'REAL')]
+    sample: ('scope_01', 'case_10', 'KR', 'Seoul', 'working professionals considering a foldable phone', 'Facebook', 'facebook_feed', 'mobile', 'iOS', 'ko-KR', '25–44', 0, None)
+    sample: ('scope_02', 'case_06', 'US', 'United States', 'platform engineering leads', 'Facebook', 'facebook_feed', 'mobile', 'iOS', 'en-US', '18+', 1, 74.0)
+=== delivery_report.sqlite ===
+  Table delivery_report (2155 rows): [('delivery_id', 'TEXT'), ('scope_id', 'TEXT'), ('delivery_date', 'TEXT'), ('impressions', 'INTEGER'), ('clicks', 'INTEGER'), ('interactions', 'INTEGER'), ('video_starts', 'INTEGER'), ('spend_usd', 'REAL'), ('ad_id', 'TEXT')]
+    sample: ('delivery_01', 'scope_110', '2026-05-26', 6400, 168, 245, 1040, 72.0, 'ad_13')
+    sample: ('delivery_02', 'scope_110', '2026-05-26', 6400, 132, 164, None, 72.0, 'ad_12')
+=== outcome_reports.sqlite ===
+  Table outcome_reports (4571 rows): [('report_id', 'TEXT'), ('delivery_id', 'TEXT'), ('event', 'TEXT'), ('stage', 'TEXT'), ('count', 'INTEGER'), ('reported_on', 'TEXT'), ('settles_on', 'TEXT'), ('measurement_definition', 'TEXT')]
+    sample: ('outcome-report_01', 'delivery_01', 'attributed_new_install', 'funnel', 25, '2026-05-29', None, None)
+    sample: ('outcome-report_02', 'delivery_01', 'first_fulfilled_attributed_app_order', 'outcome', 12, '2026-05-29', None, None)
+=== secondary_reports.sqlite ===
+  Table secondary_reports (2193 rows): [('report_id', 'TEXT'), ('delivery_id', 'TEXT'), ('metric', 'TEXT'), ('numerator', 'INTEGER'), ('denominator', 'INTEGER'), ('window_days', 'INTEGER'), ('reported_on', 'TEXT'), ('settles_on', 'TEXT')]
+    sample: ('secondary-report_01', 'delivery_01', 'seven_day_uninstall_rate', 3, 25, 7, '2026-06-03', None)
+    sample: ('secondary-report_02', 'delivery_02', 'seven_day_uninstall_rate', 1, 25, 7, '2026-06-03', None)
+=== video_segment_metrics.sqlite ===
+  Table video_segment_metrics (594 rows): [('segment_report_id', 'TEXT'), ('delivery_id', 'TEXT'), ('segment_start_ms', 'INTEGER'), ('segment_end_ms', 'INTEGER'), ('playbacks_at_start', 'INTEGER'), ('playbacks_at_end', 'INTEGER'), ('cta_clicks', 'INTEGER'), ('reported_on', 'TEXT')]
+    sample: ('video-segment_01', 'delivery_03', 0, 3000, 1180, 690, 14, '2026-05-28')
+    sample: ('video-segment_02', 'delivery_03', 3000, 4000, 690, 580, 36, '2026-05-28')

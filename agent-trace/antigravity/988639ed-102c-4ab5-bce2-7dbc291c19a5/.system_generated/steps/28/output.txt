@@ -1,0 +1,6 @@
+Duration: 15s
+Command exited with code 0.
+
+Command output:
+C:\Program Files\Python314\python.exe
+core imports ok

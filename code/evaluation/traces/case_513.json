@@ -1,0 +1,182 @@
+{
+  "trace": {
+    "case_id": "case_513",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_513"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_513"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_513",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_513"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_513",
+    "allocations_json": [],
+    "unallocated_budget_usd": 135.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 31,
+          "denominator": 348
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_513",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-07-24, secondary=paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1323",
+        "detail": "Scope Los Angeles (Facebook), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_1324",
+        "detail": "Scope Orange County (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_656",
+        "detail": "Active limit for ad_101 in scope_1323: $135.0 (The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolon)."
+      },
+      {
+        "source_id": "ad-limit_659",
+        "detail": "Active limit for ad_102 in scope_1323: $135.0 (Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations t)."
+      },
+      {
+        "source_id": "delivery_2295",
+        "detail": "ad_102 in scope_1323 on 2026-07-09: spend=$736.08, impressions=51846, clicks=1290."
+      },
+      {
+        "source_id": "outcome-report_4821",
+        "detail": "Qualifying outcome count=138 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2314",
+        "detail": "paid_pickup_cancellation_rate=5.88% (18/306, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2296",
+        "detail": "ad_101 in scope_1323 on 2026-07-09: spend=$736.08, impressions=44007, clicks=1308."
+      },
+      {
+        "source_id": "outcome-report_4823",
+        "detail": "Qualifying outcome count=138 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2499",
+        "detail": "paid_pickup_cancellation_rate=8.91% (31/348, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2297",
+        "detail": "ad_106 in scope_1324 on 2026-06-25: spend=$874.14, impressions=62405, clicks=3396."
+      },
+      {
+        "source_id": "outcome-report_4825",
+        "detail": "Qualifying outcome count=174 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2316",
+        "detail": "paid_pickup_cancellation_rate=5.47% (42/768, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_740",
+        "detail": "Peer delivery ad_105 in scope_277 on 2026-07-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1082",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_741",
+        "detail": "Peer delivery ad_105 in scope_278 on 2026-07-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1084",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad catalog record for ad_102 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad catalog record for ad_101 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer ad catalog record for ad_105 cited as benchmark context."
+      }
+    ],
+    "rationale": "Left full $135.0 unallocated as of 2026-07-24. Excluded ad_102 in scope_1323: creative clearance failed (Image lacks green matcha tones required for the matcha presentation.).; Excluded ad_101 in scope_1323: secondary metric status='confirmed', meets_limit=False."
+  }
+}

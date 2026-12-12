@@ -1,0 +1,66 @@
+Command exited with code 0.
+
+Command output:
+--- case_scopes eligible=None sample ---
+{'scope_id': 'scope_259', 'case_id': None, 'country': 'US', 'region': 'Twin Cities', 'audience': 'eligible holiday gift shoppers', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en', 'age_band': '18+', 'eligible': None, 'max_spend_usd': None}
+{'scope_id': 'scope_260', 'case_id': None, 'country': 'US', 'region': 'Chicago', 'audience': 'eligible holiday gift shoppers', 'platform': 'Instagram', 'channel': 'instagram_feed', 'device': 'mobile', 'os': 'Android', 'language': 'en', 'age_band': '18+', 'eligible': None, 'max_spend_usd': None}
+{'scope_id': 'scope_261', 'case_id': None, 'country': 'US', 'region': 'Boston', 'audience': 'new eligible iPhone customers', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en', 'age_band': '18+', 'eligible': None, 'max_spend_usd': None}
+{'scope_id': 'scope_262', 'case_id': None, 'country': 'US', 'region': 'Providence', 'audience': 'new eligible iPhone customers', 'platform': 'Instagram', 'channel': 'instagram_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en', 'age_band': '18+', 'eligible': None, 'max_spend_usd': None}
+{'scope_id': 'scope_263', 'case_id': None, 'country': 'GB', 'region': 'Greater London', 'audience': 'adult seasonal gift shoppers', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en', 'age_band': '18+', 'eligible': None, 'max_spend_usd': None}
+--- case_scopes max_spend_usd=None where eligible=1 ---
+80
+{'scope_id': 'scope_329', 'case_id': 'case_38', 'country': 'GB', 'region': 'Greater London', 'audience': 'Shoppers adding drinks to a festive grocery order', 'platform': 'YouTube', 'channel': 'youtube_in_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en-GB', 'age_band': '18-24', 'eligible': 1, 'max_spend_usd': None} case: Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the st
+{'scope_id': 'scope_342', 'case_id': 'case_60', 'country': 'IN', 'region': 'Parbhani', 'audience': 'People searching for directions to a participating parlour', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'tablet', 'os': 'iPadOS', 'language': 'en-IN', 'age_band': '25-34', 'eligible': 1, 'max_spend_usd': None} case: Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and ca
+{'scope_id': 'scope_345', 'case_id': 'case_63', 'country': 'US', 'region': 'Dallas–Fort Worth', 'audience': 'Shoppers checking whether all four phones can switch together', 'platform': 'Instagram', 'channel': 'instagram_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en-US', 'age_band': '35-54', 'eligible': 1, 'max_spend_usd': None} case: AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before 
+{'scope_id': 'scope_351', 'case_id': 'case_70', 'country': 'US', 'region': 'California', 'audience': 'Air Monarch IV visitors who opened the size guide', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en-US', 'age_band': '55+', 'eligible': 1, 'max_spend_usd': None} case: Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the 
+{'scope_id': 'scope_352', 'case_id': 'case_74', 'country': 'US', 'region': 'Northeast', 'audience': 'Chocolate shoppers who used the Creme Bars store finder', 'platform': 'Instagram', 'channel': 'instagram_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en-US', 'age_band': '18-24', 'eligible': 1, 'max_spend_usd': None} case: Can we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan bef
+--- ad_limits distinct reasons (sample 25) ---
+  [68] Placement approval for this variant and segment.
+  [68] Current signed spend clearance for this placement.
+  [60] Current approved ceiling for this delivery line.
+  [34] Approved local backup capacity.
+  [34] Earlier provisional allocation limit.
+  [34] Next allocation window after the current booking closes.
+  [20] Provisional clearance before the placement review.
+  [20] Revised placement clearance after the next inventory check.
+  [16] Signed placement clearance for the current rollout.
+  [10] Earlier provisional booking quote. The signed quote supersedes it.
+  [4] For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.
+  [3] The creative names the other market's parlour.
+  [2] Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.
+  [2] Signed Northeast rollout clearance for the workflow-led ad.
+  [2] Provisional allocation before review of worker slots for the assigned tests and review exercise.
+  [2] Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred.
+  [2] Next release for worker slots for the assigned tests and review exercise.
+  [2] Provisional allocation before review of eligible SKU units with a holiday pickup promise.
+  [2] Updated operations approval for eligible SKU units with a holiday pickup promise. Availability is local and cannot be transferred.
+  [2] Next release for eligible SKU units with a holiday pickup promise.
+  [2] Provisional allocation before review of verified response capacity for the assigned guide.
+  [2] Updated operations approval for verified response capacity for the assigned guide. Availability is local and cannot be transferred.
+  [2] Next release for verified response capacity for the assigned guide.
+  [2] Provisional allocation before review of Soundgear Clips stock in the eligible delivery zone.
+  [2] Updated operations approval for Soundgear Clips stock in the eligible delivery zone. Availability is local and cannot be transferred.
+--- outcome_reports measurement_definition sample ---
+  [60] Qualification review still open for this cohort.
+  [60] Final unique qualifying outcomes after reconciliation.
+  [60] Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.
+  [28] Tracked starts of the next step in the peer exercise.
+  [20] Dashboard placeholder. The signed qualifying outcome report controls the decision.
+  [19] Session denominator for this dashboard. The final day is incomplete.
+  [7] Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09.
+  [4] A paid eligible AeroClip order remained after the return window.
+  [4] Attributed new Copilot app installations.
+  [4] A first assigned workflow completed after an attributed new install and verified against the exercise output.
+  [4] Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort.
+  [4] Paid outbound clicks. Reporting window 2026-09-10 through 2026-09-16.
+  [4] Paid outbound clicks. Reporting window 2026-10-08 through 2026-10-14.
+  [3] Eligible first delivery attempts for the PDF linked in this ad.
+  [3] First successfully delivered intended PDF per eligible person within 48 hours of the assigned ad click.
+Multiple deliveries per (scope_id, ad_id): 10
+  multi delivery: scope_135 ad_146 2 [{'delivery_id': 'delivery_536', 'scope_id': 'scope_135', 'delivery_date': '2025-11-24', 'impressions': 39023, 'clicks': 2222, 'interactions': 2790, 'video_starts': 4408, 'spend_usd': 528.08, 'ad_id': 'ad_146'}, {'delivery_id': 'delivery_537', 'scope_id': 'scope_135', 'delivery_date': '2025-11-24', 'impressions': 26018, 'clicks': 1935, 'interactions': 2435, 'video_starts': 3288, 'spend_usd': 352.08, 'ad_id': 'ad_146'}]
+  multi delivery: scope_160 ad_156 2 [{'delivery_id': 'delivery_574', 'scope_id': 'scope_160', 'delivery_date': '2026-03-13', 'impressions': 25500, 'clicks': 1383, 'interactions': 1814, 'video_starts': 3136, 'spend_usd': 349.44, 'ad_id': 'ad_156'}, {'delivery_id': 'delivery_575', 'scope_id': 'scope_160', 'delivery_date': '2026-03-13', 'impressions': 16997, 'clicks': 840, 'interactions': 1178, 'video_starts': 2568, 'spend_usd': 233.04, 'ad_id': 'ad_156'}]
+  multi delivery: scope_189 ad_167 2 [{'delivery_id': 'delivery_618', 'scope_id': 'scope_189', 'delivery_date': '2026-03-21', 'impressions': 36109, 'clicks': 1428, 'interactions': 1706, 'video_starts': None, 'spend_usd': 211.32, 'ad_id': 'ad_167'}, {'delivery_id': 'delivery_619', 'scope_id': 'scope_189', 'delivery_date': '2026-03-21', 'impressions': 24074, 'clicks': 1178, 'interactions': 1424, 'video_starts': None, 'spend_usd': 140.91, 'ad_id': 'ad_167'}]
+  multi delivery: scope_206 ad_173 2 [{'delivery_id': 'delivery_644', 'scope_id': 'scope_206', 'delivery_date': '2026-09-07', 'impressions': 27785, 'clicks': 2062, 'interactions': 2378, 'video_starts': None, 'spend_usd': 383.35, 'ad_id': 'ad_173'}, {'delivery_id': 'delivery_645', 'scope_id': 'scope_206', 'delivery_date': '2026-09-07', 'impressions': 18527, 'clicks': 1450, 'interactions': 1672, 'video_starts': None, 'spend_usd': 255.5, 'ad_id': 'ad_173'}]
+  multi delivery: scope_208 ad_173 2 [{'delivery_id': 'delivery_648', 'scope_id': 'scope_208', 'delivery_date': '2026-09-06', 'impressions': 27785, 'clicks': 2062, 'interactions': 2378, 'video_starts': None, 'spend_usd': 383.35, 'ad_id': 'ad_173'}, {'delivery_id': 'delivery_649', 'scope_id': 'scope_208', 'delivery_date': '2026-09-06', 'impressions': 18527, 'clicks': 1450, 'interactions': 1672, 'video_starts': None, 'spend_usd': 255.5, 'ad_id': 'ad_173'}]
+ab_tests multi-row arms or >2 rows: 14
+  comp: ab-test_412 3 [('arm_01', 'delivery_535'), ('arm_02', 'delivery_536'), ('arm_02', 'delivery_537')]

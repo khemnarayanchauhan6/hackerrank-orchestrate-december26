@@ -1,0 +1,276 @@
+{
+  "trace": {
+    "case_id": "case_216",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_216"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_216"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_216",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_216"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_216",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 427
+        }
+      },
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 536
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "video opening segment",
+        "proposed_change": "Test opening with the high-engagement segment (00:03.7–00:05.2) while holding copy, CTA, and audience fixed.",
+        "reference": "00:03.7–00:05.2",
+        "reason": "Later segment drew 0.84 CTA clicks per 100 starts vs 0.4 in the opening (00:00–00:01.7).",
+        "source_id": "video-segment_524"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_216",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_194, deliveries=delivery_2084): $775.44 spend, 69 outcomes ($11.24/outcome), secondary 7.46% (40/536, pass); arm_02 (ad_195, deliveries=delivery_2083): $775.44 spend, 93 outcomes ($8.34/outcome), secondary 6.56% (28/427, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_195",
+          "ad_195 with video opening segment edit"
+        ],
+        "varied": [
+          "video opening segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and eligible_fold8_return_rate remains at or below 10.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_216",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-03-26, secondary=eligible_fold8_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1169",
+        "detail": "Scope California (Facebook), eligible=1, max_spend_usd=160.0."
+      },
+      {
+        "source_id": "scope_1170",
+        "detail": "Scope Texas (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "ad-limit_784",
+        "detail": "Active limit for ad_194 in scope_1169: $160.0 (Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the te)."
+      },
+      {
+        "source_id": "ad-limit_783",
+        "detail": "Active limit for ad_195 in scope_1169: $160.0 (Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the te)."
+      },
+      {
+        "source_id": "delivery_2083",
+        "detail": "ad_195 in scope_1169 on 2026-03-06: spend=$775.44, impressions=51646, clicks=1574."
+      },
+      {
+        "source_id": "outcome-report_5222",
+        "detail": "Qualifying outcome count=93 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2134",
+        "detail": "eligible_fold8_return_rate=6.56% (28/427, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2084",
+        "detail": "ad_194 in scope_1169 on 2026-03-06: spend=$775.44, impressions=64860, clicks=1832."
+      },
+      {
+        "source_id": "outcome-report_5223",
+        "detail": "Qualifying outcome count=69 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2135",
+        "detail": "eligible_fold8_return_rate=7.46% (40/536, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2085",
+        "detail": "ad_45 in scope_1170 on 2026-02-20: spend=$898.47, impressions=74710, clicks=3550."
+      },
+      {
+        "source_id": "outcome-report_4381",
+        "detail": "Qualifying outcome count=162 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2136",
+        "detail": "eligible_fold8_return_rate=7.77% (72/927, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_216",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "delivery_728",
+        "detail": "Peer delivery ad_44 in scope_265 on 2026-03-19 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1058",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_729",
+        "detail": "Peer delivery ad_44 in scope_266 on 2026-03-18 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1060",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2064",
+        "detail": "Peer delivery ad_44 in scope_1153 on 2026-03-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4338",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2143",
+        "detail": "Peer delivery ad_44 in scope_1209 on 2026-03-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4501",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_195",
+        "detail": "Ad catalog record for ad_195 (Samsung, source=campaign, CTA=Learn More): \"Explore what you can do on the Galaxy Z Fold8.\""
+      },
+      {
+        "source_id": "ad_194",
+        "detail": "Ad catalog record for ad_194 (Samsung, source=campaign, CTA=Learn More): \"Explore what you can do on the Galaxy Z Fold8.\""
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Peer ad catalog record for ad_44 cited as benchmark context."
+      },
+      {
+        "source_id": "video-segment_524",
+        "detail": "Video segment evidence for the video opening segment recommendation on ad_195."
+      },
+      {
+        "source_id": "video-segment_522",
+        "detail": "Video segment 00:00–00:01.7 for ad_195: 0.4 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_523",
+        "detail": "Video segment 00:01.7–00:03.7 for ad_195: 0.83 CTA clicks per 100 starts."
+      }
+    ],
+    "rationale": "Allocated $160.0 to ad_195 in scope_1169 ($160.0) based on settled cost_per_outcome and passing eligible_fold8_return_rate (<= 10.0%) as of 2026-03-26; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

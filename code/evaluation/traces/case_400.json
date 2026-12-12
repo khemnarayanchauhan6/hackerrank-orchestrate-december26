@@ -1,0 +1,158 @@
+{
+  "trace": {
+    "case_id": "case_400",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_400"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_400"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_400",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_400"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_400",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_902"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_902"
+        },
+        "spend_usd": 631.86,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_903"
+        },
+        "spend_usd": 631.86,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 576
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_400",
+        "detail": "Objective=cost_per_outcome, budget=$120.0, cutoff=2026-08-20, secondary=failed_guide_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_902",
+        "detail": "Scope Northeast (LinkedIn), eligible=1, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_903",
+        "detail": "Scope West Coast (LinkedIn), eligible=1, max_spend_usd=95.0."
+      },
+      {
+        "source_id": "ad-limit_325",
+        "detail": "Active limit for ad_46 in scope_902: $120.0 (Updated operations approval for verified response capacity for the assigned guide. Availability is local and cannot be t)."
+      },
+      {
+        "source_id": "ad-limit_327",
+        "detail": "Active limit for ad_47 in scope_903: $60.0 (Approved local backup capacity.)."
+      },
+      {
+        "source_id": "delivery_1698",
+        "detail": "ad_46 in scope_902 on 2025-12-06: spend=$631.86, impressions=44384, clicks=1184."
+      },
+      {
+        "source_id": "outcome-report_3569",
+        "detail": "Qualifying outcome count=108 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1767",
+        "detail": "failed_guide_delivery_rate=5.56% (24/432, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1699",
+        "detail": "ad_47 in scope_903 on 2025-12-06: spend=$631.86, impressions=50558, clicks=1584."
+      },
+      {
+        "source_id": "outcome-report_3571",
+        "detail": "Qualifying outcome count=72 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1768",
+        "detail": "failed_guide_delivery_rate=5.73% (33/576, status=confirmed)."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Ad catalog record for ad_46 (NVIDIA, source=campaign, CTA=Learn more): \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems\""
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Ad catalog record for ad_47 (NVIDIA, source=campaign, CTA=Download): \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost an\""
+      }
+    ],
+    "rationale": "Allocated $120.0 to ad_46 in scope_902 ($120.0) based on settled cost_per_outcome and passing failed_guide_delivery_rate (<= 8.0%) as of 2026-08-20; left $0 unallocated."
+  }
+}

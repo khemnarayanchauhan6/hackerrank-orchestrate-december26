@@ -1,0 +1,202 @@
+{
+  "trace": {
+    "case_id": "case_602",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_602"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_602"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_602",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_602"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_602",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 205
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 584
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_602",
+        "detail": "Objective=cost_per_outcome, budget=$120.0, cutoff=2026-08-28, secondary=first_sandbox_publish_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1047",
+        "detail": "Scope Texas (Facebook), eligible=1, max_spend_usd=120.0."
+      },
+      {
+        "source_id": "scope_1048",
+        "detail": "Scope Texas (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_1049",
+        "detail": "Scope New York (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1905",
+        "detail": "ad_131 in scope_1047 on 2026-04-16: spend=$384.1, impressions=28861, clicks=1152."
+      },
+      {
+        "source_id": "outcome-report_4006",
+        "detail": "Qualifying outcome count=110 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1974",
+        "detail": "first_sandbox_publish_failure_rate=4.88% (10/205, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1906",
+        "detail": "ad_132 in scope_1047 on 2026-04-16: spend=$384.1, impressions=44000, clicks=1776."
+      },
+      {
+        "source_id": "outcome-report_4008",
+        "detail": "Qualifying outcome count=70 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1975",
+        "detail": "first_sandbox_publish_failure_rate=7.53% (44/584, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1907",
+        "detail": "ad_131 in scope_1048 on 2026-04-16: spend=$384.1, impressions=33199, clicks=2134."
+      },
+      {
+        "source_id": "outcome-report_4010",
+        "detail": "Qualifying outcome count=65 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1976",
+        "detail": "first_sandbox_publish_failure_rate=7.85% (60/764, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1908",
+        "detail": "ad_132 in scope_1048 on 2026-04-16: spend=$384.1, impressions=32548, clicks=542."
+      },
+      {
+        "source_id": "outcome-report_4012",
+        "detail": "Qualifying outcome count=130 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1977",
+        "detail": "first_sandbox_publish_failure_rate=7.14% (10/140, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1909",
+        "detail": "ad_131 in scope_1049 on 2026-04-16: spend=$1024.25, impressions=75616, clicks=3543."
+      },
+      {
+        "source_id": "outcome-report_4014",
+        "detail": "Qualifying outcome count=125 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1978",
+        "detail": "first_sandbox_publish_failure_rate=8.09% (70/865, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1910",
+        "detail": "ad_132 in scope_1049 on 2026-04-16: spend=$725.5, impressions=50956, clicks=2601."
+      },
+      {
+        "source_id": "outcome-report_4016",
+        "detail": "Qualifying outcome count=170 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1979",
+        "detail": "first_sandbox_publish_failure_rate=7.05% (55/780, status=confirmed)."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad catalog record for ad_131 (LinkedIn, source=campaign, CTA=Learn More): \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first ca\""
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad catalog record for ad_132 (LinkedIn, source=campaign, CTA=Try the campaign exercise): \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\""
+      }
+    ],
+    "rationale": "Allocated $120.0 to ad_131 in scope_1047 ($120.0) based on settled cost_per_outcome and passing first_sandbox_publish_failure_rate (<= 10.0%) as of 2026-08-28; left $0 unallocated."
+  }
+}

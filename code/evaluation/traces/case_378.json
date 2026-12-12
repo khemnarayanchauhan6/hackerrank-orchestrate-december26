@@ -1,0 +1,240 @@
+{
+  "trace": {
+    "case_id": "case_378",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_378"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_378"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_378",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_378"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_378",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 530
+        }
+      },
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 540
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_175",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Picking up one tiramisu tea? Check which drinks your shop has available.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Picking up one tiramisu tea? Check which drinks your shop has available",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_175"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_378",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12."
+        ],
+        "finding": "arm_01 (ad_102, deliveries=delivery_657): $637.14 spend, 78 outcomes ($8.17/outcome), secondary 6.6% (35/530, pass); arm_02 (ad_175, deliveries=delivery_658): $637.14 spend, 162 outcomes ($3.93/outcome), secondary 7.41% (40/540, pass)",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_175",
+          "ad_175 with primary copy edit"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch only if cost_per_outcome improves and paid_pickup_cancellation_rate remains at or below 8.0% once both arms settle.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_378",
+        "detail": "Objective=cost_per_outcome, budget=$135.0, cutoff=2026-07-25, secondary=paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_215",
+        "detail": "Scope Los Angeles (Instagram), eligible=1, max_spend_usd=135.0."
+      },
+      {
+        "source_id": "scope_216",
+        "detail": "Scope Orange County (Instagram), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_657",
+        "detail": "ad_102 in scope_215 on 2026-07-12: spend=$637.14, impressions=32753, clicks=1532."
+      },
+      {
+        "source_id": "outcome-report_1370",
+        "detail": "Qualifying outcome count=78 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_752",
+        "detail": "paid_pickup_cancellation_rate=6.6% (35/530, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_658",
+        "detail": "ad_175 in scope_215 on 2026-07-12: spend=$637.14, impressions=32753, clicks=1654."
+      },
+      {
+        "source_id": "outcome-report_1372",
+        "detail": "Qualifying outcome count=162 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_753",
+        "detail": "paid_pickup_cancellation_rate=7.41% (40/540, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_659",
+        "detail": "ad_101 in scope_216 on 2026-07-12: spend=$541.56, impressions=43792, clicks=2502."
+      },
+      {
+        "source_id": "outcome-report_1374",
+        "detail": "Qualifying outcome count=192 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_754",
+        "detail": "paid_pickup_cancellation_rate=6.93% (42/606, status=confirmed)."
+      },
+      {
+        "source_id": "ab-test_378",
+        "detail": "Completed A/B comparison across arms ['arm_01', 'arm_02']."
+      },
+      {
+        "source_id": "delivery_740",
+        "detail": "Peer delivery ad_105 in scope_277 on 2026-07-15 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1082",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_741",
+        "detail": "Peer delivery ad_105 in scope_278 on 2026-07-16 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1084",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad catalog record for ad_102 (CHAGEE, source=campaign, CTA=None): \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a \""
+      },
+      {
+        "source_id": "ad_175",
+        "detail": "Ad catalog record for ad_175 (CHAGEE, source=campaign, CTA=None): \"Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich t\""
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer ad catalog record for ad_105 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $135.0 to ad_175 in scope_215 ($135.0) based on settled cost_per_outcome and passing paid_pickup_cancellation_rate (<= 8.0%) as of 2026-07-25; left $0 unallocated. Included 2 comparison record(s) from available test/slot evidence."
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "trace": {
+    "case_id": "case_94",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_94"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_94"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_94",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_94"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_94",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_692"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_690"
+        },
+        "spend_usd": 492.75,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 430
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_692"
+        },
+        "spend_usd": 492.75,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 765
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_94",
+        "detail": "Objective=cost_per_outcome, budget=$150.0, cutoff=2026-05-22, secondary=invalid_campaign_code_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_690",
+        "detail": "Scope Parbhani (Facebook), eligible=1, max_spend_usd=150.0."
+      },
+      {
+        "source_id": "scope_692",
+        "detail": "Scope Nashik (Facebook), eligible=1, max_spend_usd=150.0."
+      },
+      {
+        "source_id": "scope_689",
+        "detail": "Scope Parbhani (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "scope_691",
+        "detail": "Scope Nashik (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_1371",
+        "detail": "ad_72 in scope_690 on 2026-03-08: spend=$492.75, impressions=88484, clicks=2171."
+      },
+      {
+        "source_id": "outcome-report_2887",
+        "detail": "Qualifying outcome count=40 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1440",
+        "detail": "invalid_campaign_code_rate=8.14% (35/430, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1373",
+        "detail": "ad_71 in scope_692 on 2026-03-08: spend=$492.75, impressions=123024, clicks=3556."
+      },
+      {
+        "source_id": "outcome-report_2891",
+        "detail": "Qualifying outcome count=70 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1442",
+        "detail": "invalid_campaign_code_rate=7.84% (60/765, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1370",
+        "detail": "ad_72 in scope_689 on 2026-03-08: spend=$492.75, impressions=87545, clicks=2751."
+      },
+      {
+        "source_id": "outcome-report_2885",
+        "detail": "Qualifying outcome count=80 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1439",
+        "detail": "invalid_campaign_code_rate=7.59% (30/395, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_1372",
+        "detail": "ad_71 in scope_691 on 2026-03-08: spend=$492.75, impressions=99389, clicks=1745."
+      },
+      {
+        "source_id": "outcome-report_2889",
+        "detail": "Qualifying outcome count=55 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_1441",
+        "detail": "invalid_campaign_code_rate=6.76% (25/370, status=confirmed)."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Ad catalog record for ad_72 (Amul, source=campaign, CTA=Learn more): \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and tre\""
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Ad catalog record for ad_71 (Amul, source=campaign, CTA=Learn more): \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the \""
+      }
+    ],
+    "rationale": "Allocated $150.0 to ad_71 in scope_692 ($150.0) based on settled cost_per_outcome and passing invalid_campaign_code_rate (<= 10.0%) as of 2026-05-22; left $0 unallocated."
+  }
+}

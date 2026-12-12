@@ -1,0 +1,207 @@
+{
+  "trace": {
+    "case_id": "case_176",
+    "provider_mode": "local-deterministic-fallback",
+    "model": "local-deterministic-fallback",
+    "tool_calls": [
+      {
+        "name": "retrieve_client_brief",
+        "arguments": {
+          "case_id": "case_176"
+        }
+      },
+      {
+        "name": "retrieve_campaign_performance",
+        "arguments": {
+          "case_id": "case_176"
+        }
+      },
+      {
+        "name": "inspect_creative",
+        "arguments": {
+          "case_id": "case_176",
+          "count": 2
+        }
+      },
+      {
+        "name": "analyze_ab_comparisons",
+        "arguments": {
+          "case_id": "case_176"
+        }
+      }
+    ],
+    "constraint_violations": [],
+    "used_fallback": true
+  },
+  "plan": {
+    "case_id": "case_176",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 507
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "primary copy",
+        "proposed_change": "Test a clarified replacement for \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" that spells out the exact action and qualifying result, holding audience, placement, offer, and CTA fixed.",
+        "reference": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8",
+        "reason": "The request asks for a testable copy change; this is the exact current line from the ad copy to vary.",
+        "source_id": "ad_41"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_176",
+        "detail": "Objective=cost_per_outcome, budget=$160.0, cutoff=2026-03-28, secondary=eligible_fold8_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1154",
+        "detail": "Scope California (Facebook), eligible=1, max_spend_usd=160.0."
+      },
+      {
+        "source_id": "scope_1155",
+        "detail": "Scope Texas (Facebook), eligible=0, max_spend_usd=None."
+      },
+      {
+        "source_id": "delivery_2061",
+        "detail": "ad_41 in scope_1154 on 2026-03-17: spend=$1205.36, impressions=91429, clicks=2574."
+      },
+      {
+        "source_id": "outcome-report_4331",
+        "detail": "Qualifying outcome count=195 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2116",
+        "detail": "eligible_fold8_return_rate=7.69% (39/507, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2062",
+        "detail": "ad_42 in scope_1154 on 2026-03-17: spend=$1205.36, impressions=97165, clicks=2763."
+      },
+      {
+        "source_id": "outcome-report_4333",
+        "detail": "Qualifying outcome count=143 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2117",
+        "detail": "eligible_fold8_return_rate=7.94% (55/693, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2063",
+        "detail": "ad_42 in scope_1155 on 2026-02-17: spend=$1419.6, impressions=92012, clicks=2304."
+      },
+      {
+        "source_id": "outcome-report_4335",
+        "detail": "Qualifying outcome count=325 (status=confirmed)."
+      },
+      {
+        "source_id": "secondary-report_2118",
+        "detail": "eligible_fold8_return_rate=7.69% (48/624, status=confirmed)."
+      },
+      {
+        "source_id": "delivery_2064",
+        "detail": "ad_44 in scope_1153 on 2026-03-17: spend=$1531.2, impressions=141135, clicks=3045."
+      },
+      {
+        "source_id": "outcome-report_4338",
+        "detail": "Qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_728",
+        "detail": "Peer delivery ad_44 in scope_265 on 2026-03-19 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1058",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_729",
+        "detail": "Peer delivery ad_44 in scope_266 on 2026-03-18 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_1060",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "delivery_2143",
+        "detail": "Peer delivery ad_44 in scope_1209 on 2026-03-17 (benchmark context, not eligible for this client's allocation)."
+      },
+      {
+        "source_id": "outcome-report_4501",
+        "detail": "Peer qualifying outcome count=None (status=unavailable)."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Ad catalog record for ad_41 (Samsung, source=campaign, CTA=Learn More): \"Curious what happens to your group chats when you switch? See how conversations \""
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Ad catalog record for ad_42 (Samsung, source=campaign, CTA=Learn More): \"Share photos with your friends on different phones. See how Quick Share works on\""
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Peer ad catalog record for ad_44 cited as benchmark context."
+      }
+    ],
+    "rationale": "Allocated $160.0 to ad_41 in scope_1154 ($160.0) based on settled cost_per_outcome and passing eligible_fold8_return_rate (<= 10.0%) as of 2026-03-28; left $0 unallocated."
+  }
+}
